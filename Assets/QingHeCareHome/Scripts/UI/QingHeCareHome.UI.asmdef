@@ -1,0 +1,18 @@
+{
+    "name": "QingHeCareHome.UI",
+    "rootNamespace": "QingHeCareHome.UI",
+    "references": [
+        "QingHeCareHome.Core",
+        "QingHeCareHome.Bridge",
+        "QingHeCareHome.World"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

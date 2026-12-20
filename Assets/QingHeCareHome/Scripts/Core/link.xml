@@ -1,0 +1,5 @@
+<linker>
+    <assembly fullname="QingHeCareHome.Core">
+        <type fullname="QingHeCareHome.Core.*Dto" preserve="all" />
+    </assembly>
+</linker>

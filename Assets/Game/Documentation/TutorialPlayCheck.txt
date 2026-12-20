@@ -1,0 +1,25 @@
+TUTORIAL ACTUAL PLAY MODE • 2026-09-27T03:17:34
+PASS: Tutorial scene contains FullDemoManager.
+PASS: Tutorial starts paused on day one inside the player's home.
+PASS: Tutorial gives the fixed office job, blowdart and medicine loadout.
+PASS: Tutorial freezes the game clock while movement and UI remain active.
+PASS: Scripted night places the wrong worker under the anonymous night appearance.
+PASS: Killing the wrong worker advances to corpse inspection and creates a case.
+PASS: Inspecting and looting the wrong body spawns the hidden police witness behind the player.
+PASS: Looting the police witness advances to day two inside the home and opens the investigation lesson.
+PASS: Tutorial reports both victims with public victim identity while leaving the killer unannounced.
+PASS: Reading intelligence identifies the H2 key and advances to the home search.
+PASS: Searching H2 reveals the resident name and advances to the mortuary.
+PASS: Mortuary identification spawns the two fleeing civilian witnesses.
+PASS: Fleeing witnesses add only daytime circumstantial evidence, not a fabricated murder sighting.
+PASS: Refreshing generated testimony preserves authored and mortuary evidence.
+PASS: Refreshing a case cannot apply the same testimony suspicion twice.
+PASS: The second journal review advances to the scripted final vote.
+PASS: Tutorial majority verdict ends the run instead of entering an unusable night.
+FAIL: System.Exception: No runtime Console errors occur during the complete tutorial flow.
+  at BattleCity.Editor.FullDemoPlayCheck.Check (System.Boolean okay, System.String text) [0x0001f] in E:\City\Assets\Game\Editor\FullDemoPlayCheck.cs:83 
+  at BattleCity.Editor.FullDemoPlayCheck+<TutorialChecks>d__27.MoveNext () [0x006b9] in E:\City\Assets\Game\Editor\FullDemoPlayCheck.cs:112 
+  at BattleCity.Editor.FullDemoPlayCheck.Tick () [0x0006d] in E:\City\Assets\Game\Editor\FullDemoPlayCheck.cs:68 
+Runtime Console errors: 1
+Assets\Game\Editor\FullDemoAutoRunner.cs(22,19): error CS0246: The type or namespace name 'UnauthorizedAccessException' could not be found (are you missing a using directive or an assembly reference?)
+

@@ -1,0 +1,72 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <!-- Abolished full-width SaaS white bar: Two airy floating corner Swiss x Washi Paper-Craft Islands -->
+    <ui:VisualElement name="top-bar-host" class="qh-top-bar-host" picking-mode="Ignore">
+
+        <!-- TOP-LEFT ISLAND: QingHe Seal Emblem + Compact Experiment Arm & Data Source -->
+        <ui:VisualElement name="top-capsule" class="qh-paper-surface qh-top-island qh-top-island--left" picking-mode="Position">
+            <ui:VisualElement class="qh-brand-mark" picking-mode="Ignore">
+                <ui:VisualElement name="brand-seal-host" class="qh-brand-seal-host" picking-mode="Ignore" />
+                <ui:VisualElement class="qh-brand-text-col" picking-mode="Ignore">
+                    <ui:Label text="青禾养老院" class="qh-brand-title" picking-mode="Ignore" />
+                    <ui:Label text="120 单间 · 白模疗愈绘本" class="qh-brand-sub" picking-mode="Ignore" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="qh-v-divider" />
+
+            <ui:VisualElement name="arm-switcher" class="qh-segment-well">
+                <ui:Button name="btn-arm-baseline" text="Baseline" class="qh-segment-btn" />
+                <ui:Button name="btn-arm-nocue" text="无记忆卡" class="qh-segment-btn" />
+                <ui:Button name="btn-arm-direction-a" text="方向 A" class="qh-segment-btn qh-segment-btn--sage-active qh-segment-btn--last" />
+            </ui:VisualElement>
+
+            <ui:Button name="btn-arm-regime2" text="R2" class="qh-btn-outline qh-regime-chip" />
+
+            <ui:VisualElement name="mode-switcher" class="qh-segment-well qh-mode-well">
+                <ui:Button name="btn-mode-replay" text="回放" class="qh-segment-btn qh-segment-btn--active" />
+                <ui:Button name="btn-mode-live" text="实时" class="qh-segment-btn qh-segment-btn--last" />
+                <ui:VisualElement name="conn-status-dot" class="qh-conn-dot" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- TOP-RIGHT ISLAND: Collapsible Academic Telemetry Pill + V4.0 Immersive Modes + Atmosphere & Photo -->
+        <ui:VisualElement name="top-island-right" class="qh-paper-surface qh-top-island qh-top-island--right" picking-mode="Position">
+            <!-- Collapsible Telemetry Pill (1-glance KPI + 480m conservation status -> opens paper-card drawer) -->
+            <ui:Button name="btn-telemetry-pill" class="qh-mode-pill qh-telemetry-pill">
+                <ui:VisualElement name="icon-telemetry-host" class="qh-pill-icon-host" picking-mode="Ignore" />
+                <ui:Label name="lbl-telemetry-summary" text="遥测 · 有效沟通 13.8m · ε&lt;1e-9" class="qh-telemetry-pill-text" picking-mode="Ignore" />
+                <ui:Label name="lbl-telemetry-chevron" text="▼" class="qh-telemetry-pill-chevron" picking-mode="Ignore" />
+            </ui:Button>
+
+            <ui:VisualElement class="qh-v-divider" />
+
+            <!-- V4.0 Hero Experience Mode Pills -->
+            <ui:Button name="btn-mode-roleplay" class="qh-mode-pill qh-mode-pill--roleplay">
+                <ui:VisualElement name="icon-roleplay-host" class="qh-pill-icon-host" picking-mode="Ignore" />
+                <ui:Label text="走进青禾" class="qh-mode-pill-label" picking-mode="Ignore" />
+            </ui:Button>
+
+            <ui:Button name="btn-mode-dreamscape" class="qh-mode-pill qh-mode-pill--dreamscape">
+                <ui:VisualElement name="icon-dreamscape-host" class="qh-pill-icon-host" picking-mode="Ignore" />
+                <ui:Label text="夜间织梦" class="qh-mode-pill-label" picking-mode="Ignore" />
+            </ui:Button>
+
+            <ui:VisualElement class="qh-v-divider" />
+
+            <!-- Atmosphere & Cinema Director Popover Trigger + Sound + Photo Mode -->
+            <ui:Button name="btn-atmosphere-popover" class="qh-mode-pill qh-atmosphere-btn">
+                <ui:VisualElement name="icon-atmosphere-host" class="qh-pill-icon-host" picking-mode="Ignore" />
+                <ui:Label name="lbl-atmosphere-btn" text="光影" class="qh-mode-pill-label" picking-mode="Ignore" />
+            </ui:Button>
+
+            <ui:Button name="btn-sound-toggle" class="qh-icon-only-btn">
+                <ui:VisualElement name="icon-sound-host" class="qh-pill-icon-host" picking-mode="Ignore" />
+            </ui:Button>
+
+            <ui:Button name="btn-photo-mode" class="qh-icon-only-btn qh-icon-only-btn--last">
+                <ui:VisualElement name="icon-photo-host" class="qh-pill-icon-host" picking-mode="Ignore" />
+            </ui:Button>
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>

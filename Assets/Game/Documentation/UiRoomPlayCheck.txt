@@ -1,0 +1,6 @@
+PASS: Room uses the supplied furniture and floor atlases.
+PASS: Left wall blocks continuous WASD movement.
+PASS: Walking through the doorway automatically returns to the city.
+PASS: A safety collider seals the room behind the exit trigger.
+PASS: Six actual rendered title, room, inventory and shop screenshots captured at two sizes.
+Runtime Console errors: 0

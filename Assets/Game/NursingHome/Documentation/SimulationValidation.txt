@@ -1,0 +1,211 @@
+CARE HOME AGENT VERIFICATION 2026-10-21T21:34:26
+PASS: 62 independent profiles across resident, caregiver, nurse, care lead, manager, device and family roles
+PASS: All 61 human agents have individual four-direction art, and every spawned actor uses its new idle frame
+PASS: Device assistant portrait is importable
+PASS: 24 call points, 18 room environment shells and 10 bed sensors are visible
+PASS: Runtime parameters and 58 device entities load
+PASS: 12 resident personality presets instantiated
+PASS: Caregiver grades 1 through 5 available
+PASS: Scenario A/B use identical seeded initial resident states
+PASS: Scenario B keeps the same two early-shift caregivers for a controlled sensor comparison
+PASS: Scenario A starts with two early-shift caregivers
+PASS: Scenario A keeps passive sensors visibly inactive while call buttons remain available
+PASS: Active and historical task lookup resolves the exact registered task object
+PASS: A resident cannot create duplicate pending requests
+PASS: A legal non-default task choice changes actual task ownership
+PASS: Selected task, not a prewritten outcome, controls the caregiver
+PASS: Two caregivers cannot reserve the same task
+PASS: Off-duty or unrecruited caregivers cannot claim tasks
+PASS: Busy caregivers cannot claim a second task
+PASS: Round interval and shift planning create explicit intervention records before taking effect
+PASS: Staff work focus changes legal task ranking without assigning the task automatically
+PASS: Responsibility zone and existing facility capacities are configurable and audited
+PASS: Unknown model actions are rejected
+PASS: Model may choose a legal option different from rule ranking
+PASS: Exhausted budget makes zero requests and explicitly reports local fallback
+PASS: Starting a new scenario clears the previous task index
+PASS: The 24-hour main observation window is explicitly marked complete
+PASS: Autonomous 24-hour run completes at least 20 tasks (actual 104)
+PASS: Task timestamps follow creation, claim, arrival and completion order
+PASS: Resident-facing services require explicit resident feedback or a recorded no-response outcome
+PASS: Any need spoken during a real round creates a traceable task rather than a hidden omniscient assignment
+PASS: Only night-shift caregivers and nurses claim new tasks during the night
+PASS: Device observations and human verification remain separate
+PASS: Verified device clues retain who checked them and the limited observed finding
+PASS: Family calls or ratings create independent records
+PASS: Service results update resident-caregiver trust
+PASS: All stress checks consumed zero API calls
+PASS: Profiles, task states, decision records and CSV metrics persist to disk
+PASS: An intact previous snapshot remains available after atomic replacement
+PASS: API secrets are absent from exported profiles
+PASS: Entering the pilot clears historical main-scene task lookup
+PASS: Six-person archive starts with only the pilot profiles and one pilot metric row
+PASS: CSV includes rounds, visits and device verification columns
+PASS: Expanded experiment metrics have the same number of CSV headers and values
+PASS: 16:9 canvas inside (1600.00, 900.00) dock mode 0
+PASS: Map viewport remains inside landscape canvas
+PASS: 16:9 canvas inside (1600.00, 900.00) dock mode 1
+PASS: Map viewport remains inside landscape canvas
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: 16:9 canvas inside (1600.00, 900.00) dock mode 2
+PASS: Map viewport remains inside landscape canvas
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: 16:9 canvas inside (1920.00, 1080.00) dock mode 0
+PASS: Map viewport remains inside landscape canvas
+PASS: 16:9 canvas inside (1920.00, 1080.00) dock mode 1
+PASS: Map viewport remains inside landscape canvas
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: 16:9 canvas inside (1920.00, 1080.00) dock mode 2
+PASS: Map viewport remains inside landscape canvas
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: 16:9 canvas inside (1280.00, 720.00) dock mode 0
+PASS: Map viewport remains inside landscape canvas
+PASS: 16:9 canvas inside (1280.00, 720.00) dock mode 1
+PASS: Map viewport remains inside landscape canvas
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: 16:9 canvas inside (1280.00, 720.00) dock mode 2
+PASS: Map viewport remains inside landscape canvas
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: 16:9 canvas inside (2560.00, 1080.00) dock mode 0
+PASS: Map viewport remains inside landscape canvas
+PASS: 16:9 canvas inside (2560.00, 1080.00) dock mode 1
+PASS: Map viewport remains inside landscape canvas
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: 16:9 canvas inside (2560.00, 1080.00) dock mode 2
+PASS: Map viewport remains inside landscape canvas
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: 16:9 canvas inside (1080.00, 1920.00) dock mode 0
+PASS: Map viewport remains inside landscape canvas
+PASS: 16:9 canvas inside (1080.00, 1920.00) dock mode 1
+PASS: Map viewport remains inside landscape canvas
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: 16:9 canvas inside (1080.00, 1920.00) dock mode 2
+PASS: Map viewport remains inside landscape canvas
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Unknown task kinds cannot silently become device checks
+PASS: Only authorized on-duty care staff can claim institution tasks
+PASS: Null API endpoint is rejected without crashing
+PASS: API endpoint fragments are rejected
+PASS: Request budget scales with payload bytes instead of a fixed token guess
+PASS: Disabling device rejects an in-flight alert and prevents future choices
+PASS: Manual policy wins over stale manager response until the next planning boundary
+PASS: Cancelling transport releases every agent's pending state
+PASS: Task reservation invalidates an older pending caregiver request
+PASS: Late response cannot steal or duplicate a reserved job
+PASS: Unreachable target leaves ownership available and does not strand the caregiver
+PASS: Idle caregiver can choose the nurses station
+PASS: A new job interrupts station travel or waiting immediately
+PASS: Bathroom reserves two slots while walking and rejects a third independent resident
+PASS: Replacing an activity with a service request releases its facility reservation
+PASS: Caregiver can start feedback lifecycle fixture
+PASS: A resident awaiting feedback cannot receive a second personal request that a recheck would overwrite
+PASS: Recheck preserves sole task ownership and clears stale feedback from the previous attempt
+PASS: Caregiver can start a no-response service fixture
+PASS: No resident response closes as unknown without awarding satisfaction or caregiver trust
+PASS: An early-index caregiver can enter a newly assigned night shift
+PASS: Reassigned night caregiver finds an existing rest room after the morning handover
+PASS: Resident chooses a quiet rest
+PASS: Quiet rest actually reduces tiredness
+PASS: Expired decision is rejected and pending state is released
+PASS: Accepted AI plan is executed with current facts and no repeated API call
+PASS: Waiting-first policy measurably raises an old task's priority
+PASS: Resident can withdraw a pending request while its device observation remains unverified
+PASS: Escalated device observation replaces a cancelled linked task with a reachable human verification task
+PASS: Family profiles have four contact patterns with different visit opportunities
+PASS: Device agent reports an offline sensor without treating missing observations as normal
+PASS: A cautious family member may leave a direct contact unrated
+PASS: Manager explicitly answers a family concern using observed facts
+PASS: One direct contact cannot repeatedly submit the same concern after the manager replies
+PASS: A newly connected call does not reset the follow-up limit before actual conversation
+PASS: A completed twelve-minute call creates new direct contact and resets the one-follow-up limit
+PASS: A phone-preferring family can autonomously defer an in-person visit
+PASS: A due visit creates one decision opportunity per four-hour window
+PASS: An overdue visit does not wake the family agent every simulated minute
+PASS: Deferring a visit moves the next opportunity without disabling phone contact
+PASS: An unreachable family visit does not consume the weekly opportunity or strand a visible character
+PASS: Manager requests and senior nurse performs coordination without pretending the service finished
+PASS: Senior nurse coordination time does not count as restorative staff rest
+PASS: Caregiver can perform a scheduled room contact
+PASS: Low-hearing resident creates a real nurse clarification job rather than an invented request
+PASS: Nurse must arrive and spend time clarifying before a concrete care request is recorded
+PASS: Nurse can accept an in-person support assessment
+PASS: Nurse observes and proposes a change; senior nurse alone authorizes the support-plan update
+PASS: Scenario A never creates passive-sensor signals or omniscient device position checks
+PASS: 48-hour autonomous scenario 0: 184 services completed; no duplicate ownership, stuck travel or blocked pending state
+PASS: Passive observations enter only sensor-enabled scenarios B and C
+PASS: 48-hour autonomous scenario 1: 188 services completed; no duplicate ownership, stuck travel or blocked pending state
+PASS: Passive observations enter only sensor-enabled scenarios B and C
+PASS: 48-hour autonomous scenario 2: 185 services completed; no duplicate ownership, stuck travel or blocked pending state
+PASS: Regression and six simulated days spent zero API requests
+PASS: Resident can explicitly request a familiar caregiver
+PASS: Other staff cannot bypass the resident's temporary familiar-care preference
+PASS: In-progress service is not misreported to the family or UI as waiting for a familiar caregiver
+PASS: Family receives a direct account before giving feedback
+PASS: Family feedback is grounded in observed distress and an actual waiting request
+PASS: Manager proposes an alternative without forcing resident consent
+PASS: Resident independently accepts another caregiver and changes actual ownership
+PASS: Delivered service waits for the resident before changing caregiver trust
+PASS: Resident feedback changes trust and closes the delivered service
+PASS: A family member who actually reached the room can choose a nonclinical companionship task
+PASS: Family help consumes real time and waits for resident feedback instead of closing on selection
+PASS: Familiar-care wait is bounded and releases automatically
+PASS: Invitation reserves two lounge places without moving the invited resident
+PASS: Invitation alone neither establishes attendance nor fulfils a wish
+PASS: Invited resident can accept through the same legal action path as the model
+PASS: Acceptance alone does not award friendship
+PASS: Both agents arrive and converse for 20 minutes before mutual friendship increases
+PASS: Completed shared activity fulfils both wishes once and releases reservations
+PASS: Completed wishes are not awarded repeatedly
+PASS: Declining an invitation releases places without imaginary relationship gains
+PASS: Late acceptance cannot revive a declined invitation
+PASS: Unanswered invitation times out without trapping either person
+PASS: New care need interrupts a meeting and releases both reservations
+PASS: Three invitations fill six lounge places; fourth pair is rejected
+PASS: Reading respects places reserved for accepted or pending meetings
+PASS: Reading event offers an actual reachable activity
+PASS: Reading wish requires actual travel and a completed reading duration
+PASS: Reading event reports actual participant completion
+PASS: Family defers a call while resident sleeps; no false wish completion
+PASS: A connected call has not yet fulfilled a social wish
+PASS: A completed family call fulfils the wish and resolves the phone event
+PASS: Night has a distinct wakeful event and does not open reading sessions
+PASS: Wakeful resident can choose quiet rest
+PASS: Night event resolves through completed rest
+PASS: Invalid or absent model wish is transparently replaced by a legal rule wish
+PASS: Life-system regression makes zero API calls
+PASS: 48-hour life run: 52 fulfilled wishes, 2 completed meetings, day and night events
+PASS: Relationships, wishes, invitation states and events persist without API secrets
+PASS: Captured frame contains visible scene detail
+PASS: No runtime errors during the simulation checks
+PASS: Simulation camera preview captured
+PASS: Quit and destroy callbacks persist one final metric instead of duplicating the same exit state

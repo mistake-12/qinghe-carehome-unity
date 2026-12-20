@@ -1,0 +1,29 @@
+* text=auto
+
+# Unity YAML / Scripts
+*.cs text diff=csharp
+*.shader text
+*.cginc text
+*.hlsl text
+*.uxml text
+*.uss text
+*.json text
+*.md text
+*.unity text merge=unityyamlmerge eol=lf
+*.prefab text merge=unityyamlmerge eol=lf
+*.mat text merge=unityyamlmerge eol=lf
+*.asset text merge=unityyamlmerge eol=lf
+*.meta text eol=lf
+
+# Binary Assets
+*.fbx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tga binary
+*.psd binary
+*.otf binary
+*.ttf binary
+*.wav binary
+*.mp3 binary
+*.ogg binary

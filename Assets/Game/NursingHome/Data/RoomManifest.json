@@ -1,0 +1,1126 @@
+{
+    "rooms": [
+        {
+            "id": "R01",
+            "title": "老人房 01",
+            "kind": "Resident",
+            "description": "单人居住房 · 独立床位、衣柜、座椅与呼叫点。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": -48.0,
+                "y": 25.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": -41.0,
+                "y": 25.0
+            },
+            "servicePoint": {
+                "x": -41.0,
+                "y": 29.5
+            },
+            "bedsidePoint": {
+                "x": -43.5,
+                "y": 29.0
+            },
+            "residentIndex": 0,
+            "capacity": 1,
+            "bedPoints": [
+                {
+                    "x": -43.5,
+                    "y": 29.0
+                }
+            ]
+        },
+        {
+            "id": "R02",
+            "title": "老人房 02",
+            "kind": "Resident",
+            "description": "双人居住房 · 两个独立床位、床旁呼叫和隐私设施。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": -34.0,
+                "y": 25.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": -27.0,
+                "y": 25.0
+            },
+            "servicePoint": {
+                "x": -27.0,
+                "y": 29.5
+            },
+            "bedsidePoint": {
+                "x": -29.5,
+                "y": 29.0
+            },
+            "residentIndex": 1,
+            "capacity": 2,
+            "bedPoints": [
+                {
+                    "x": -29.5,
+                    "y": 29.0
+                },
+                {
+                    "x": -24.5,
+                    "y": 29.0
+                }
+            ]
+        },
+        {
+            "id": "R03",
+            "title": "电影室",
+            "kind": "Cinema",
+            "description": "电影室 · 每周活动与预约使用。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": -20.0,
+                "y": 25.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": -13.0,
+                "y": 25.0
+            },
+            "servicePoint": {
+                "x": -13.0,
+                "y": 29.5
+            },
+            "bedsidePoint": {
+                "x": -15.5,
+                "y": 29.0
+            },
+            "residentIndex": -1,
+            "capacity": 0,
+            "bedPoints": []
+        },
+        {
+            "id": "R04",
+            "title": "老人房 04",
+            "kind": "Resident",
+            "description": "单人居住房 · 独立床位、衣柜、座椅与呼叫点。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 6.0,
+                "y": 25.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": 13.0,
+                "y": 25.0
+            },
+            "servicePoint": {
+                "x": 13.0,
+                "y": 29.5
+            },
+            "bedsidePoint": {
+                "x": 10.5,
+                "y": 29.0
+            },
+            "residentIndex": 3,
+            "capacity": 1,
+            "bedPoints": [
+                {
+                    "x": 10.5,
+                    "y": 29.0
+                }
+            ]
+        },
+        {
+            "id": "R05",
+            "title": "老人房 05",
+            "kind": "Resident",
+            "description": "单人居住房 · 独立床位、衣柜、座椅与呼叫点。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 20.0,
+                "y": 25.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": 27.0,
+                "y": 25.0
+            },
+            "servicePoint": {
+                "x": 27.0,
+                "y": 29.5
+            },
+            "bedsidePoint": {
+                "x": 24.5,
+                "y": 29.0
+            },
+            "residentIndex": 4,
+            "capacity": 1,
+            "bedPoints": [
+                {
+                    "x": 24.5,
+                    "y": 29.0
+                }
+            ]
+        },
+        {
+            "id": "R06",
+            "title": "老人房 06",
+            "kind": "Resident",
+            "description": "双人居住房 · 两个独立床位、床旁呼叫和隐私设施。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 34.0,
+                "y": 25.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": 41.0,
+                "y": 25.0
+            },
+            "servicePoint": {
+                "x": 41.0,
+                "y": 29.5
+            },
+            "bedsidePoint": {
+                "x": 38.5,
+                "y": 29.0
+            },
+            "residentIndex": 5,
+            "capacity": 2,
+            "bedPoints": [
+                {
+                    "x": 38.5,
+                    "y": 29.0
+                },
+                {
+                    "x": 43.5,
+                    "y": 29.0
+                }
+            ]
+        },
+        {
+            "id": "R07",
+            "title": "老人房 07",
+            "kind": "Resident",
+            "description": "单人居住房 · 独立床位、衣柜、座椅与呼叫点。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": -48.0,
+                "y": 11.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": -41.0,
+                "y": 20.0
+            },
+            "servicePoint": {
+                "x": -41.0,
+                "y": 15.5
+            },
+            "bedsidePoint": {
+                "x": -43.5,
+                "y": 15.0
+            },
+            "residentIndex": 7,
+            "capacity": 1,
+            "bedPoints": [
+                {
+                    "x": -43.5,
+                    "y": 15.0
+                }
+            ]
+        },
+        {
+            "id": "R08",
+            "title": "老人房 08",
+            "kind": "Resident",
+            "description": "单人居住房 · 独立床位、衣柜、座椅与呼叫点。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": -34.0,
+                "y": 11.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": -27.0,
+                "y": 20.0
+            },
+            "servicePoint": {
+                "x": -27.0,
+                "y": 15.5
+            },
+            "bedsidePoint": {
+                "x": -29.5,
+                "y": 15.0
+            },
+            "residentIndex": 8,
+            "capacity": 1,
+            "bedPoints": [
+                {
+                    "x": -29.5,
+                    "y": 15.0
+                }
+            ]
+        },
+        {
+            "id": "R09",
+            "title": "老人房 09",
+            "kind": "Resident",
+            "description": "双人居住房 · 两个独立床位、床旁呼叫和隐私设施。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": -20.0,
+                "y": 11.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": -13.0,
+                "y": 20.0
+            },
+            "servicePoint": {
+                "x": -13.0,
+                "y": 15.5
+            },
+            "bedsidePoint": {
+                "x": -15.5,
+                "y": 15.0
+            },
+            "residentIndex": 9,
+            "capacity": 2,
+            "bedPoints": [
+                {
+                    "x": -15.5,
+                    "y": 15.0
+                },
+                {
+                    "x": -10.5,
+                    "y": 15.0
+                }
+            ]
+        },
+        {
+            "id": "R10",
+            "title": "平层舞台",
+            "kind": "Stage",
+            "description": "平层舞台 · 每周活动与预约使用。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 6.0,
+                "y": 11.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": 13.0,
+                "y": 20.0
+            },
+            "servicePoint": {
+                "x": 13.0,
+                "y": 15.5
+            },
+            "bedsidePoint": {
+                "x": 10.5,
+                "y": 15.0
+            },
+            "residentIndex": -1,
+            "capacity": 0,
+            "bedPoints": []
+        },
+        {
+            "id": "R11",
+            "title": "老人房 11",
+            "kind": "Resident",
+            "description": "单人居住房 · 独立床位、衣柜、座椅与呼叫点。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 20.0,
+                "y": 11.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": 27.0,
+                "y": 20.0
+            },
+            "servicePoint": {
+                "x": 27.0,
+                "y": 15.5
+            },
+            "bedsidePoint": {
+                "x": 24.5,
+                "y": 15.0
+            },
+            "residentIndex": 11,
+            "capacity": 1,
+            "bedPoints": [
+                {
+                    "x": 24.5,
+                    "y": 15.0
+                }
+            ]
+        },
+        {
+            "id": "R12",
+            "title": "老人房 12",
+            "kind": "Resident",
+            "description": "单人居住房 · 独立床位、衣柜、座椅与呼叫点。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 34.0,
+                "y": 11.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": 41.0,
+                "y": 20.0
+            },
+            "servicePoint": {
+                "x": 41.0,
+                "y": 15.5
+            },
+            "bedsidePoint": {
+                "x": 38.5,
+                "y": 15.0
+            },
+            "residentIndex": 12,
+            "capacity": 1,
+            "bedPoints": [
+                {
+                    "x": 38.5,
+                    "y": 15.0
+                }
+            ]
+        },
+        {
+            "id": "R13",
+            "title": "老人房 13",
+            "kind": "Resident",
+            "description": "双人居住房 · 两个独立床位、床旁呼叫和隐私设施。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": -48.0,
+                "y": -20.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": -41.0,
+                "y": -20.0
+            },
+            "servicePoint": {
+                "x": -41.0,
+                "y": -15.5
+            },
+            "bedsidePoint": {
+                "x": -43.5,
+                "y": -16.0
+            },
+            "residentIndex": 13,
+            "capacity": 2,
+            "bedPoints": [
+                {
+                    "x": -43.5,
+                    "y": -16.0
+                },
+                {
+                    "x": -38.5,
+                    "y": -16.0
+                }
+            ]
+        },
+        {
+            "id": "R14",
+            "title": "老人房 14",
+            "kind": "Resident",
+            "description": "单人居住房 · 独立床位、衣柜、座椅与呼叫点。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": -34.0,
+                "y": -20.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": -27.0,
+                "y": -20.0
+            },
+            "servicePoint": {
+                "x": -27.0,
+                "y": -15.5
+            },
+            "bedsidePoint": {
+                "x": -29.5,
+                "y": -16.0
+            },
+            "residentIndex": 15,
+            "capacity": 1,
+            "bedPoints": [
+                {
+                    "x": -29.5,
+                    "y": -16.0
+                }
+            ]
+        },
+        {
+            "id": "R15",
+            "title": "家属探访室",
+            "kind": "Visiting",
+            "description": "家属探访室 · 每周活动与预约使用。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": -20.0,
+                "y": -20.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": -13.0,
+                "y": -20.0
+            },
+            "servicePoint": {
+                "x": -13.0,
+                "y": -15.5
+            },
+            "bedsidePoint": {
+                "x": -15.5,
+                "y": -16.0
+            },
+            "residentIndex": -1,
+            "capacity": 0,
+            "bedPoints": []
+        },
+        {
+            "id": "R16",
+            "title": "老人房 16",
+            "kind": "Resident",
+            "description": "单人居住房 · 独立床位、衣柜、座椅与呼叫点。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 6.0,
+                "y": -20.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": 13.0,
+                "y": -20.0
+            },
+            "servicePoint": {
+                "x": 13.0,
+                "y": -15.5
+            },
+            "bedsidePoint": {
+                "x": 10.5,
+                "y": -16.0
+            },
+            "residentIndex": 16,
+            "capacity": 1,
+            "bedPoints": [
+                {
+                    "x": 10.5,
+                    "y": -16.0
+                }
+            ]
+        },
+        {
+            "id": "R17",
+            "title": "音乐活动室",
+            "kind": "Music",
+            "description": "音乐活动室 · 每周活动与预约使用。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 20.0,
+                "y": -20.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": 27.0,
+                "y": -20.0
+            },
+            "servicePoint": {
+                "x": 27.0,
+                "y": -15.5
+            },
+            "bedsidePoint": {
+                "x": 24.5,
+                "y": -16.0
+            },
+            "residentIndex": -1,
+            "capacity": 0,
+            "bedPoints": []
+        },
+        {
+            "id": "R18",
+            "title": "老人房 18",
+            "kind": "Resident",
+            "description": "双人居住房 · 两个独立床位、床旁呼叫和隐私设施。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 34.0,
+                "y": -20.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": 41.0,
+                "y": -20.0
+            },
+            "servicePoint": {
+                "x": 41.0,
+                "y": -15.5
+            },
+            "bedsidePoint": {
+                "x": 38.5,
+                "y": -16.0
+            },
+            "residentIndex": 17,
+            "capacity": 2,
+            "bedPoints": [
+                {
+                    "x": 38.5,
+                    "y": -16.0
+                },
+                {
+                    "x": 43.5,
+                    "y": -16.0
+                }
+            ]
+        },
+        {
+            "id": "R19",
+            "title": "老人房 19",
+            "kind": "Resident",
+            "description": "单人居住房 · 独立床位、衣柜、座椅与呼叫点。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": -48.0,
+                "y": -34.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": -41.0,
+                "y": -25.0
+            },
+            "servicePoint": {
+                "x": -41.0,
+                "y": -29.5
+            },
+            "bedsidePoint": {
+                "x": -43.5,
+                "y": -30.0
+            },
+            "residentIndex": 19,
+            "capacity": 1,
+            "bedPoints": [
+                {
+                    "x": -43.5,
+                    "y": -30.0
+                }
+            ]
+        },
+        {
+            "id": "R20",
+            "title": "手工活动室",
+            "kind": "Workshop",
+            "description": "手工活动室 · 每周活动与预约使用。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": -34.0,
+                "y": -34.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": -27.0,
+                "y": -25.0
+            },
+            "servicePoint": {
+                "x": -27.0,
+                "y": -29.5
+            },
+            "bedsidePoint": {
+                "x": -29.5,
+                "y": -30.0
+            },
+            "residentIndex": -1,
+            "capacity": 0,
+            "bedPoints": []
+        },
+        {
+            "id": "R21",
+            "title": "老人房 21",
+            "kind": "Resident",
+            "description": "单人居住房 · 独立床位、衣柜、座椅与呼叫点。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": -20.0,
+                "y": -34.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": -13.0,
+                "y": -25.0
+            },
+            "servicePoint": {
+                "x": -13.0,
+                "y": -29.5
+            },
+            "bedsidePoint": {
+                "x": -15.5,
+                "y": -30.0
+            },
+            "residentIndex": 20,
+            "capacity": 1,
+            "bedPoints": [
+                {
+                    "x": -15.5,
+                    "y": -30.0
+                }
+            ]
+        },
+        {
+            "id": "R22",
+            "title": "老人房 22",
+            "kind": "Resident",
+            "description": "双人居住房 · 两个独立床位、床旁呼叫和隐私设施。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 6.0,
+                "y": -34.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": 13.0,
+                "y": -25.0
+            },
+            "servicePoint": {
+                "x": 13.0,
+                "y": -29.5
+            },
+            "bedsidePoint": {
+                "x": 10.5,
+                "y": -30.0
+            },
+            "residentIndex": 21,
+            "capacity": 2,
+            "bedPoints": [
+                {
+                    "x": 10.5,
+                    "y": -30.0
+                },
+                {
+                    "x": 15.5,
+                    "y": -30.0
+                }
+            ]
+        },
+        {
+            "id": "R23",
+            "title": "老人房 23",
+            "kind": "Resident",
+            "description": "单人居住房 · 独立床位、衣柜、座椅与呼叫点。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 20.0,
+                "y": -34.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": 27.0,
+                "y": -25.0
+            },
+            "servicePoint": {
+                "x": 27.0,
+                "y": -29.5
+            },
+            "bedsidePoint": {
+                "x": 24.5,
+                "y": -30.0
+            },
+            "residentIndex": 23,
+            "capacity": 1,
+            "bedPoints": [
+                {
+                    "x": 24.5,
+                    "y": -30.0
+                }
+            ]
+        },
+        {
+            "id": "R24",
+            "title": "安静阅读室",
+            "kind": "Quiet",
+            "description": "安静阅读室 · 每周活动与预约使用。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 34.0,
+                "y": -34.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": 41.0,
+                "y": -25.0
+            },
+            "servicePoint": {
+                "x": 41.0,
+                "y": -29.5
+            },
+            "bedsidePoint": {
+                "x": 38.5,
+                "y": -30.0
+            },
+            "residentIndex": -1,
+            "capacity": 0,
+            "bedPoints": []
+        },
+        {
+            "id": "P01",
+            "title": "餐厅",
+            "kind": "Dining",
+            "description": "共用餐厅 · 24 个用餐座位，保留中间通道。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": -48.0,
+                "y": 2.0,
+                "width": 20.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": -38.0,
+                "y": 2.0
+            },
+            "servicePoint": {
+                "x": -38.0,
+                "y": 6.5
+            },
+            "bedsidePoint": {
+                "x": -43.5,
+                "y": 6.0
+            },
+            "residentIndex": -1,
+            "capacity": 0,
+            "bedPoints": []
+        },
+        {
+            "id": "P02",
+            "title": "娱乐室",
+            "kind": "Lounge",
+            "description": "阅读、交谈、桌面活动与休闲。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": -28.0,
+                "y": 2.0,
+                "width": 22.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": -17.0,
+                "y": 2.0
+            },
+            "servicePoint": {
+                "x": -17.0,
+                "y": 6.5
+            },
+            "bedsidePoint": {
+                "x": -23.5,
+                "y": 6.0
+            },
+            "residentIndex": -1,
+            "capacity": 0,
+            "bedPoints": []
+        },
+        {
+            "id": "P03",
+            "title": "护士站",
+            "kind": "Nurse",
+            "description": "位于中央通道旁；预留值班、调度与物品准备位置。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 6.0,
+                "y": 2.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": 13.0,
+                "y": 2.0
+            },
+            "servicePoint": {
+                "x": 13.0,
+                "y": 6.5
+            },
+            "bedsidePoint": {
+                "x": 10.5,
+                "y": 6.0
+            },
+            "residentIndex": -1,
+            "capacity": 0,
+            "bedPoints": []
+        },
+        {
+            "id": "P04",
+            "title": "浴室",
+            "kind": "Bath",
+            "description": "共用洗浴与卫生设施，设分隔区域及等候空间。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 20.0,
+                "y": 2.0,
+                "width": 16.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": 28.0,
+                "y": 2.0
+            },
+            "servicePoint": {
+                "x": 28.0,
+                "y": 6.5
+            },
+            "bedsidePoint": {
+                "x": 24.5,
+                "y": 6.0
+            },
+            "residentIndex": -1,
+            "capacity": 0,
+            "bedPoints": []
+        },
+        {
+            "id": "P05",
+            "title": "洗衣间",
+            "kind": "Laundry",
+            "description": "洗衣设备、布草柜和清洁用品。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 36.0,
+                "y": 2.0,
+                "width": 12.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": 42.0,
+                "y": 2.0
+            },
+            "servicePoint": {
+                "x": 42.0,
+                "y": 6.5
+            },
+            "bedsidePoint": {
+                "x": 40.5,
+                "y": 6.0
+            },
+            "residentIndex": -1,
+            "capacity": 0,
+            "bedPoints": []
+        },
+        {
+            "id": "N01",
+            "title": "夜班宿舍 1",
+            "kind": "NightStaff",
+            "description": "夜班护工单人休息室 · 靠近护士站，预留独立床位与储物柜。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 6.0,
+                "y": -11.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": 13.0,
+                "y": -2.0
+            },
+            "servicePoint": {
+                "x": 13.0,
+                "y": -6.5
+            },
+            "bedsidePoint": {
+                "x": 10.5,
+                "y": -7.0
+            },
+            "residentIndex": -1,
+            "capacity": 0,
+            "bedPoints": []
+        },
+        {
+            "id": "N02",
+            "title": "夜班宿舍 2",
+            "kind": "NightStaff",
+            "description": "夜班护工单人休息室 · 靠近护士站，预留独立床位与储物柜。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 20.0,
+                "y": -11.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": 27.0,
+                "y": -2.0
+            },
+            "servicePoint": {
+                "x": 27.0,
+                "y": -6.5
+            },
+            "bedsidePoint": {
+                "x": 24.5,
+                "y": -7.0
+            },
+            "residentIndex": -1,
+            "capacity": 0,
+            "bedPoints": []
+        },
+        {
+            "id": "N03",
+            "title": "夜班宿舍 3",
+            "kind": "NightStaff",
+            "description": "夜班护工单人休息室 · 靠近护士站，预留独立床位与储物柜。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 34.0,
+                "y": -11.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": 41.0,
+                "y": -2.0
+            },
+            "servicePoint": {
+                "x": 41.0,
+                "y": -6.5
+            },
+            "bedsidePoint": {
+                "x": 38.5,
+                "y": -7.0
+            },
+            "residentIndex": -1,
+            "capacity": 0,
+            "bedPoints": []
+        },
+        {
+            "id": "P06",
+            "title": "备餐厨房",
+            "kind": "Kitchen",
+            "description": "位于餐厅附近；配置备餐台、水槽、冰箱和灶台。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": -48.0,
+                "y": -11.0,
+                "width": 16.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": -40.0,
+                "y": -2.0
+            },
+            "servicePoint": {
+                "x": -40.0,
+                "y": -6.5
+            },
+            "bedsidePoint": {
+                "x": -43.5,
+                "y": -7.0
+            },
+            "residentIndex": -1,
+            "capacity": 0,
+            "bedPoints": []
+        },
+        {
+            "id": "P07",
+            "title": "管理办公室",
+            "kind": "Office",
+            "description": "管理者办公、档案存放与家属沟通位置。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": -32.0,
+                "y": -11.0,
+                "width": 14.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": -25.0,
+                "y": -2.0
+            },
+            "servicePoint": {
+                "x": -25.0,
+                "y": -6.5
+            },
+            "bedsidePoint": {
+                "x": -27.5,
+                "y": -7.0
+            },
+            "residentIndex": -1,
+            "capacity": 0,
+            "bedPoints": []
+        },
+        {
+            "id": "P08",
+            "title": "储物间",
+            "kind": "Storage",
+            "description": "用于放置公共物资与日常用品。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": -18.0,
+                "y": -11.0,
+                "width": 12.0,
+                "height": 9.0
+            },
+            "door": {
+                "x": -12.0,
+                "y": -2.0
+            },
+            "servicePoint": {
+                "x": -12.0,
+                "y": -6.5
+            },
+            "bedsidePoint": {
+                "x": -13.5,
+                "y": -7.0
+            },
+            "residentIndex": -1,
+            "capacity": 0,
+            "bedPoints": []
+        },
+        {
+            "id": "G01",
+            "title": "护工到达大门",
+            "kind": "Arrival",
+            "description": "9 个可招募护工素材名额的到达位置。\n无外部地图、无进出场景切换。",
+            "bounds": {
+                "serializedVersion": "2",
+                "x": -5.800000190734863,
+                "y": -34.0,
+                "width": 11.600000381469727,
+                "height": 9.0
+            },
+            "door": {
+                "x": 0.0,
+                "y": -33.0
+            },
+            "servicePoint": {
+                "x": 0.0,
+                "y": -31.0
+            },
+            "bedsidePoint": {
+                "x": 0.0,
+                "y": -31.0
+            },
+            "residentIndex": -1,
+            "capacity": 0,
+            "bedPoints": []
+        }
+    ]
+}

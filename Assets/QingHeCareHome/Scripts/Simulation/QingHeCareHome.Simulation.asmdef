@@ -1,0 +1,9 @@
+{
+    "name": "QingHeCareHome.Simulation",
+    "rootNamespace": "QingHeCareHome.Simulation",
+    "references": [
+        "QingHeCareHome.Core"
+    ],
+    "allowUnsafeCode": false,
+    "autoReferenced": true
+}

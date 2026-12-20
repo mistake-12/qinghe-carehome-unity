@@ -1,0 +1,10 @@
+PLAY MODE ACCEPTANCE — 2026-09-21T18:58:05
+PASS: West-to-east traversal using real Rigidbody2D/controller: 49.98 game seconds (timeScale 4, fixedDeltaTime unchanged).
+PASS: Diagonal movement normalized: 2.20
+PASS: Home facade blocks player; no wall penetration.
+PASS: Home entrance fires player-enter trigger.
+PASS: Home entrance fires player-exit trigger.
+PASS: Camera remains inside east map boundary.
+PASS: Camera remains inside south map boundary.
+PASS: Exactly one player controller.
+No bosses, NPC AI, combat, day/night systems or functional menus included.

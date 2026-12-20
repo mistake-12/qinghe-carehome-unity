@@ -1,0 +1,239 @@
+{
+  "schema_version": "3.6.0",
+  "default_shader": "QingHe/StylizedGouacheLit",
+  "rules": [
+    {
+      "match_any": [
+        "CanalWater",
+        "Canal_Water",
+        "WhiteCity_River",
+        "CreekWater",
+        "ReflectingPool",
+        "Pool_Water",
+        "PondWater",
+        "Pond_Water",
+        "LotusPondWater",
+        "WaterSurface"
+      ],
+      "shader": "QingHe/StylizedCanalWater",
+      "instancing": true
+    },
+    {
+      "match_any": [
+        "WhiteCity",
+        "AlabasterCity",
+        "CityBlock",
+        "PorcelainCity"
+      ],
+      "shader": "QingHe/InfiniteWhiteCityFog",
+      "instancing": true
+    },
+    {
+      "match_any": [
+        "Moss",
+        "Lawn",
+        "Meadow",
+        "Grass",
+        "Soil",
+        "Ground"
+      ],
+      "shader": "QingHe/StylizedGouacheLit",
+      "smoothness": 0.14,
+      "grain": 0.055,
+      "dream_lantern": 0.0
+    },
+    {
+      "match_any": [
+        "Plinth",
+        "Courtyard_",
+        "Roof_",
+        "Paver",
+        "Curb",
+        "Sidewalk",
+        "Driveway",
+        "Asphalt",
+        "Track",
+        "TerracottaTrack",
+        "Boulder",
+        "Rock",
+        "Gravel",
+        "Promenade",
+        "Quay",
+        "Parking",
+        "EstateWall",
+        "Monument",
+        "Medallion",
+        "Turf",
+        "WheelStop"
+      ],
+      "shader": "QingHe/StylizedGouacheLit",
+      "smoothness": 0.18,
+      "grain": 0.048,
+      "dream_lantern": 0.0
+    },
+    {
+      "match_any": [
+        "CarportSolar",
+        "SolarGlass",
+        "SolarPanel"
+      ],
+      "shader": "QingHe/GlassConservatory",
+      "instancing": true
+    },
+    {
+      "match_any": [
+        "Veh_Gouache",
+        "ParkCar",
+        "VisitorCar",
+        "Shuttle",
+        "Sedan",
+        "CarBody",
+        "AutoPaint",
+        "Vehicle_"
+      ],
+      "shader": "QingHe/StylizedGouacheLit",
+      "smoothness": 0.58,
+      "grain": 0.012,
+      "dream_lantern": 0.0
+    },
+    {
+      "match_any": [
+        "Tire",
+        "Rubber",
+        "CarWheel"
+      ],
+      "shader": "QingHe/StylizedGouacheLit",
+      "smoothness": 0.14,
+      "grain": 0.025,
+      "dream_lantern": 0.0
+    },
+    {
+      "match_any": [
+        "Foliage",
+        "Leaf",
+        "Sakura",
+        "Ginkgo",
+        "Willow",
+        "BambooLeaf",
+        "Plant_Foliage",
+        "Flower_",
+        "Shrub",
+        "Bonsai",
+        "Monstera",
+        "Fiddle",
+        "IndoorDeep"
+      ],
+      "shader": "QingHe/StylizedFoliage",
+      "instancing": true
+    },
+    {
+      "match_any": [
+        "Glass",
+        "Conservatory",
+        "Skylight",
+        "WindowGlass",
+        "CourtyardRail"
+      ],
+      "shader": "QingHe/GlassConservatory",
+      "instancing": true
+    },
+    {
+      "match_any": [
+        "DreamRibbon",
+        "MemoryRibbon"
+      ],
+      "shader": "QingHe/DreamRibbon",
+      "instancing": true
+    },
+    {
+      "match_any": [
+        "Wall_",
+        "Plaster"
+      ],
+      "shader": "QingHe/StylizedGouacheLit",
+      "smoothness": 0.18,
+      "grain": 0.048,
+      "dream_lantern": 0.80
+    },
+    {
+      "match_any": [
+        "Wood_",
+        "Birch",
+        "Oak",
+        "Walnut",
+        "Cedar"
+      ],
+      "shader": "QingHe/StylizedGouacheLit",
+      "smoothness": 0.44,
+      "grain": 0.036,
+      "dream_lantern": 0.45
+    },
+    {
+      "match_any": [
+        "Ceramic",
+        "Celadon",
+        "Tile_"
+      ],
+      "shader": "QingHe/StylizedGouacheLit",
+      "smoothness": 0.72,
+      "grain": 0.018,
+      "dream_lantern": 0.3
+    },
+    {
+      "match_any": [
+        "Mirror"
+      ],
+      "shader": "QingHe/StylizedGouacheLit",
+      "smoothness": 0.94,
+      "metallic": 0.92,
+      "grain": 0.005,
+      "dream_lantern": 0.15
+    },
+    {
+      "match_any": [
+        "Brass",
+        "Bronze",
+        "Steel",
+        "Metal_"
+      ],
+      "shader": "QingHe/StylizedGouacheLit",
+      "smoothness": 0.7,
+      "metallic": 0.78,
+      "grain": 0.012,
+      "dream_lantern": 0.2
+    },
+    {
+      "match_any": [
+        "Fabric_",
+        "Rug_",
+        "Char_",
+        "Pillow",
+        "Curtain",
+        "Apron"
+      ],
+      "shader": "QingHe/StylizedGouacheLit",
+      "smoothness": 0.12,
+      "grain": 0.052,
+      "dream_lantern": 0.25
+    },
+    {
+      "match_any": [
+        "Emissive",
+        "Lantern",
+        "Lamp_",
+        "MemoryCard_Glow",
+        "DoorLamp",
+        "Sconce",
+        "Footlight",
+        "CallBell",
+        "Window_WarmGlow",
+        "Taillight",
+        "Headlight"
+      ],
+      "shader": "QingHe/StylizedGouacheLit",
+      "smoothness": 0.55,
+      "grain": 0.01,
+      "dream_lantern": 0.95
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="QingHeTheme.uss" />
+    <ui:Template name="TopControlBar" src="TopControlBar.uxml" />
+    <ui:Template name="ArchitecturalFloorRail" src="ArchitecturalFloorRail.uxml" />
+    <ui:Template name="RightProfileDrawer" src="RightProfileDrawer.uxml" />
+    <ui:Template name="BottomDataBar" src="BottomDataBar.uxml" />
+
+    <ui:VisualElement name="qh-root" class="qh-root" picking-mode="Ignore">
+        <!-- Zoom-adaptive, collision-free projected zone anchors, room tags & compact speech pills -->
+        <ui:VisualElement name="world-overlay-layer" class="qh-world-overlay-layer" picking-mode="Ignore" />
+
+        <!-- Primary Swiss x Washi Paper-Craft Floating Islands Layer (V3.0 & V4.0, 85%+ Open 3D Viewport) -->
+        <ui:VisualElement name="hud-layer" class="qh-hud-layer" picking-mode="Ignore">
+            <ui:Instance template="TopControlBar" name="top-control-bar-instance" picking-mode="Ignore" style="position: absolute; left: 0; top: 0; right: 0; bottom: 0;" />
+            <ui:Instance template="ArchitecturalFloorRail" name="floor-rail-instance" picking-mode="Ignore" style="position: absolute; left: 0; top: 0; right: 0; bottom: 0;" />
+            <ui:Instance template="RightProfileDrawer" name="right-profile-drawer-instance" picking-mode="Ignore" style="position: absolute; left: 0; top: 0; right: 0; bottom: 0;" />
+            <ui:Instance template="BottomDataBar" name="bottom-data-bar-instance" picking-mode="Ignore" style="position: absolute; left: 0; top: 0; right: 0; bottom: 0;" />
+
+            <!-- Contextual Spatial Action Micro-Card (Resident / Single Suite Click) -->
+            <ui:VisualElement name="spatial-context-layer" class="qh-overlay-fill" picking-mode="Ignore" />
+
+            <!-- V4.0 Immersive Overlays & Compact Popovers -->
+            <ui:VisualElement name="v4-dreamscape-layer" class="qh-overlay-fill" picking-mode="Ignore" />
+            <ui:VisualElement name="v4-roleplay-layer" class="qh-overlay-fill" picking-mode="Ignore" />
+            <ui:VisualElement name="atmosphere-popover-layer" class="qh-overlay-fill" picking-mode="Ignore" />
+            <ui:VisualElement name="cinema-caption-layer" class="qh-overlay-fill" picking-mode="Ignore" />
+        </ui:VisualElement>
+
+        <!-- Photo Mode Whisper Toast (strictly hidden during programmatic 4K/16:9 captures) -->
+        <ui:VisualElement name="photo-mode-layer" class="qh-overlay-fill" picking-mode="Ignore">
+            <ui:VisualElement name="photo-mode-toast" class="qh-photo-toast" picking-mode="Ignore">
+                <ui:Label name="lbl-photo-toast" text="纯净摄影模式 · 按 ESC 或 H 键恢复界面" class="qh-photo-toast-text" picking-mode="Ignore" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

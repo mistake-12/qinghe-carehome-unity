@@ -1,0 +1,70 @@
+FULL DEMO VALIDATION • 2026-09-22
+
+PASS: Runtime scripts compile against the Unity 2022.3.62f3c1 reference assemblies with Roslyn and no errors.
+PASS: A disposable exact project copy was imported by Unity 2022.3.62f3c1 and the full Editor + Runtime assemblies compiled.
+PASS: Real Unity Play Mode completed the seven-day regression suite with zero runtime Console errors.
+PASS: FullDemoDatabase contains eight weapons, twelve jobs, twelve traits, eight personalities and seven complete days/nights.
+PASS: Shotgun uses five standard bullets from -22 to +22 degrees; machete is a forward 180-degree attack; baton range is 4.8 units.
+PASS: Player WASD movement, four static facings, building collision, follow Camera, damage, armor, items, mines and all eight weapons passed.
+PASS: Ten persistent Boss identities, eleven-way directed relationship graph, close and remote Boss combat, preparation frames and civilian/law witness logic passed.
+PASS: Day/night settlement, fate changes, zombies, revenants, revenge completion/expiry and the seventh-night result passed.
+PASS: Save/load restores player, ten Bosses, relationships, deaths, campaign progress and the starting-home interior Camera state.
+PASS: AgentContext contains only each Boss's known people, relationships and recent important memories.
+PASS: LLM actions are restricted to predefined IDs and checked for phase, target knowledge, location, money and state before execution.
+PASS: API timeout, malformed output, unavailable network and invalid actions fall back to DemoLocalDecisionPlanner without stopping play.
+PASS: DeepSeek thinking is disabled for game requests so the small token limits contain the JSON body instead of being consumed by hidden reasoning.
+PASS: Live Boss-dialogue and shop-schema smoke tests returned complete structured JSON at the exact in-game limits (219 and 134 tokens).
+PASS: The definitive Unity Play run queued all ten Bosses independently and received ten successful LLM responses, zero fallbacks and 8,522 total tokens.
+PASS: Freeform Boss conversation supports name refusal/reveal, cooperation acceptance/rejection/end and hidden future betrayal intent; shop dialogue only recommends real catalog entries.
+PASS: UI resources include location/status/HUD/item/weapon icons, five button states, bars, slots, panels, title frame and interaction marker.
+PASS: Start screen, HUD, inventory, journal, map, conversation, shop, corpse confirmation, result, debug overlay, starting room and night overlay are connected.
+PASS: Windows x64 standalone build completed successfully at Builds/BattleCityDemo/BattleCityDemo.exe.
+PASS: The standalone player stayed running during a ten-second real-graphics smoke launch with zero fatal exception matches.
+
+PARAMETERIZED AGENT UPDATE • 2026-09-22
+PASS: Runtime and Editor assemblies compile after the behavior-policy update.
+PASS: Twenty-four high-level actions are defined in one configurable policy table: thirteen day actions and eleven night actions.
+PASS: All eight personalities have distinct seven-dimension preference profiles and contextual guidance; all twelve fate traits have situational guidance and limitations.
+PASS: AgentContext now supplies projected fate pressure, health ratio, personality/trait profiles and only the currently legal action rules.
+PASS: LLM JSON includes bounded commitment, urgency, risk tolerance, resource budget, approach and resource focus parameters.
+PASS: Unity validates and maps parameters to plan duration, movement, spacing, escape distance, bounded action effort and shopping behavior.
+PASS: Follow-target intent now keeps distance without automatically attacking; HUNT and REVENGE remain the explicit combat intents.
+PASS: Updated real Unity Play Mode regression completed 75 checks with zero failures and zero Console errors.
+PASS: All ten Boss requests returned successfully through LLM with zero fallbacks during the updated run (27,607 tokens).
+PASS: Windows standalone was rebuilt with the parameterized agent assembly and completed a ten-second Direct3D 11 smoke launch with zero fatal exception matches.
+
+NOTE: The user's already-open main Unity editor still holds an older compiled assembly timestamp because it has not auto-refreshed. The project files themselves were validated in the isolated exact copy. Before the live demonstration, reopen the main Unity editor or run Assets > Refresh once so it imports the new scripts and UI assets.
+
+SMART AGENT COMPLETION UPDATE • 2026-09-22
+PASS: Runtime and Editor assemblies compile after the priority scheduling, memory, perception and local-planning changes.
+PASS: Four concurrent LLM slots, trigger priorities, three-second urgent cooldowns, stale-result invalidation and immediate ready-plan consumption reduce reaction delay without frame-level API calls.
+PASS: The cached policy prompt and compact availableActionIds context preserve the complete data-driven action contract while reducing repeated context payload.
+PASS: Decisions now carry a bounded strategic goal, confidence and recheck time; the Agent Debug Overlay displays these values, retries, repeats and live latency.
+PASS: Agent memory is importance-weighted, reliability-aware, deduplicated and capped; only the twelve most relevant memories are sent to the provider.
+PASS: Known-character context exposes subjective trust and threat derived only from that agent's relationships and memories.
+PASS: Target selection excludes unseen unknown people; pursuit follows visible targets or the last personally observed area and replans when the trail is lost.
+PASS: Allied attacks are recognized as betrayal, dissolve cooperation, create high-priority memory and trigger urgent replanning.
+PASS: The offline fallback scores all legal day/night behaviors from personality, trait, injury, projected fate, money, time, equipment, relations and plan failures.
+PASS: Updated real Unity Play Mode regression completed 80 checks with zero failures and zero Console errors.
+PASS: All ten Bosses returned validated online decisions with zero fallbacks; average observed request latency was 4,220 ms (28,470 total tokens).
+PASS: Windows x64 standalone was rebuilt with the completed smart-agent assembly and remained healthy during a twelve-second Direct3D 11 smoke launch with no fatal exception matches.
+
+PRACTICAL DEMO AUDIT UPDATE • 2026-09-22
+PASS: A focused review found and removed a remaining information leak in both online-target support and Local fallback scoring: unseen known characters now use only their last remembered area, never their live position.
+PASS: Allied-target lookup now excludes dead or inactive allies, avoiding avoidable HELP_ALLY plan failures.
+PASS: Dialogue state changes now verify the player's actual message before accepting cooperation or learning the player's name; hidden betrayal intent is retained only for a real or newly accepted alliance.
+PASS: The updated real Unity Play Mode regression completed 81 checks with zero failures and zero Console errors.
+PASS: The new perception regression proves that a hidden known target resolves to its remembered city area instead of its current coordinates.
+PASS: All ten Bosses again returned validated online decisions with zero fallbacks; average observed request latency was 4,124 ms (27,984 total tokens).
+PASS: The Windows x64 Demo was rebuilt from the audited sources; the final managed assembly is 207,360 bytes with a 2026-09-22 07:41 timestamp.
+PASS: The rebuilt player remained healthy through a twelve-second Direct3D 11 launch on the NVIDIA RTX 4060 with no fatal or managed exception matches.
+
+UI AND HOME PRESENTATION FIX • 2026-09-22
+PASS: Replaced oversized HUD/nested frames with compact information cards, a six-slot inventory and a two-column shop catalog; original panel and button art is resampled with appropriate slice borders.
+PASS: Corrected five button crops and fourteen HUD icon crops to remove neighboring artwork from their bounds.
+PASS: The starting apartment now uses the four supplied furniture atlases, furniture obstacles, enclosing wall colliders and a fixed room camera.
+PASS: Continuous movement into the wall is blocked; walking through the doorway returns to the city; an additional threshold collider and bounds clamp prevent walking into void.
+PASS: Real graphics Play Mode generated six screenshots at 1280x720 and 960x540, reviewed for layout and artwork. The five focused room/render checks passed with zero runtime Console errors.
+PASS: The existing seven-day Play Mode regression passed all 81 checks with zero failures and zero runtime Console errors after the presentation changes.
+PASS: Unity Windows x64 build completed with exit code 0. Builds/BattleCityDemo contains the updated player assembly.
+NOTE: Edge automation was stopped because the computer tool could not reliably determine the browser URL. No new webpage-generated art was produced in this turn; the changes use supplied assets.

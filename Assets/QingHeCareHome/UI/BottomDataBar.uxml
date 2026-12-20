@@ -1,0 +1,165 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <!-- Bottom-Center Floating Islands: Collapsible Academic Telemetry Paper-Card Drawer + HERO Chronology Timeline Scrubber -->
+    <ui:VisualElement name="bottom-bar-host" class="qh-bottom-bar-host" picking-mode="Ignore">
+
+        <!-- Collapsible Floating Washi Academic Telemetry Paper-Card Drawer (Hidden by default -> 85%+ Open 3D Scene!) -->
+        <ui:VisualElement name="bottom-expanded-deck" class="qh-paper-surface qh-telemetry-drawer qh-telemetry-drawer--collapsed" picking-mode="Position">
+
+            <!-- Drawer Header + Academic Three-Line KPI Comparison Table -->
+            <ui:VisualElement class="qh-telemetry-top-band">
+                <ui:VisualElement class="qh-telemetry-title-col">
+                    <ui:Label text="学术遥测档案" class="qh-telemetry-title" />
+                    <ui:Label name="lbl-telemetry-arm-note" text="方向 A vs Baseline · 480 min 时间守恒验证" class="qh-label-micro" />
+                </ui:VisualElement>
+
+                <ui:VisualElement name="kpi-table" class="qh-kpi-table">
+                    <ui:VisualElement class="qh-kpi-cell">
+                        <ui:VisualElement class="qh-kpi-header-row">
+                            <ui:Label text="空跑距离" class="qh-kpi-header" />
+                            <ui:Label text="m/班" class="qh-label-micro" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="qh-kpi-value-row">
+                            <ui:Label name="lbl-kpi-deadhead" text="1043" class="qh-kpi-val" />
+                            <ui:Label name="lbl-kpi-deadhead-delta" text="↓42.7%" class="qh-kpi-delta qh-delta--good" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="qh-kpi-cell">
+                        <ui:VisualElement class="qh-kpi-header-row">
+                            <ui:Label text="今日按铃" class="qh-kpi-header" />
+                            <ui:Label text="次" class="qh-label-micro" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="qh-kpi-value-row">
+                            <ui:Label name="lbl-kpi-bells" text="7" class="qh-kpi-val" />
+                            <ui:Label name="lbl-kpi-bells-delta" text="↓47.8%" class="qh-kpi-delta qh-delta--good" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="qh-kpi-cell">
+                        <ui:VisualElement class="qh-kpi-header-row">
+                            <ui:Label text="有效沟通" class="qh-kpi-header" />
+                            <ui:Label text="min" class="qh-label-micro" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="qh-kpi-value-row">
+                            <ui:Label name="lbl-kpi-comm" text="13.8" class="qh-kpi-val" />
+                            <ui:Label name="lbl-kpi-comm-delta" text="↑115%" class="qh-kpi-delta qh-delta--good" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="qh-kpi-cell qh-kpi-cell--last">
+                        <ui:VisualElement class="qh-kpi-header-row">
+                            <ui:Label text="孤独 / 耗竭" class="qh-kpi-header" />
+                            <ui:Label text="指数" class="qh-label-micro" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="qh-kpi-value-row">
+                            <ui:Label name="lbl-kpi-wellbeing" text="0.35 / 0.31" class="qh-kpi-val" />
+                            <ui:Label name="lbl-kpi-wellbeing-delta" text="↓0.21" class="qh-kpi-delta qh-delta--good" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:Button name="btn-telemetry-close" text="×" class="qh-btn-ghost qh-close-btn" />
+            </ui:VisualElement>
+
+            <!-- Museum-Grade 3-Column Analytical Grid -->
+            <ui:VisualElement class="qh-bottom-columns">
+
+                <!-- Column 1: 480-Min 4-Bucket Conservation Bar + Tabular Legend -->
+                <ui:VisualElement class="qh-bottom-col qh-bottom-col--conservation">
+                    <ui:VisualElement class="qh-col-header-row">
+                        <ui:Label text="480 min 四桶时间守恒" class="qh-label-section" />
+                        <ui:Label name="lbl-conservation-error" text="✓ ε &lt; 1e-9" class="qh-conservation-badge" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="full-conservation-host" class="qh-conservation-full-host" />
+                </ui:VisualElement>
+
+                <!-- Column 2: Baseline vs Active Arm Comparison Line Chart (Scrub-Consistent) -->
+                <ui:VisualElement class="qh-bottom-col qh-bottom-col--chart">
+                    <ui:VisualElement class="qh-col-header-row">
+                        <ui:Label text="Baseline vs 当前组实时曲线" class="qh-label-section" />
+                        <ui:VisualElement name="chart-metric-switcher" class="qh-segment-well">
+                            <ui:Button name="btn-metric-deadhead" text="空跑" class="qh-segment-btn qh-segment-btn--active" />
+                            <ui:Button name="btn-metric-bells" text="按铃" class="qh-segment-btn" />
+                            <ui:Button name="btn-metric-comm" text="沟通" class="qh-segment-btn" />
+                            <ui:Button name="btn-metric-lonely" text="孤独" class="qh-segment-btn qh-segment-btn--last" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="kpi-chart-host" class="qh-chart-canvas-host" />
+                </ui:VisualElement>
+
+                <!-- Column 3: 4-Floor Care & Occupancy Summary + Clickable Live Event Stream -->
+                <ui:VisualElement class="qh-bottom-col qh-bottom-col--events">
+                    <ui:VisualElement class="qh-col-header-row">
+                        <ui:Label text="楼层照护概览 &amp; 实时事件" class="qh-label-section" />
+                        <ui:Label name="lbl-event-count" text="0 条" class="qh-label-micro" />
+                    </ui:VisualElement>
+
+                    <ui:VisualElement name="floor-summary-strip" class="qh-floor-summary-strip" picking-mode="Ignore">
+                        <ui:Button name="btn-sum-floor-0" class="qh-floor-sum-pill">
+                            <ui:Label text="1F" class="qh-floor-sum-code" picking-mode="Ignore" />
+                            <ui:Label name="lbl-sum-floor-0" text="—" class="qh-floor-sum-val" picking-mode="Ignore" />
+                        </ui:Button>
+                        <ui:Button name="btn-sum-floor-1" class="qh-floor-sum-pill">
+                            <ui:Label text="2F" class="qh-floor-sum-code" picking-mode="Ignore" />
+                            <ui:Label name="lbl-sum-floor-1" text="—" class="qh-floor-sum-val" picking-mode="Ignore" />
+                        </ui:Button>
+                        <ui:Button name="btn-sum-floor-2" class="qh-floor-sum-pill">
+                            <ui:Label text="3F" class="qh-floor-sum-code" picking-mode="Ignore" />
+                            <ui:Label name="lbl-sum-floor-2" text="—" class="qh-floor-sum-val" picking-mode="Ignore" />
+                        </ui:Button>
+                        <ui:Button name="btn-sum-floor-3" class="qh-floor-sum-pill qh-floor-sum-pill--last">
+                            <ui:Label text="4F" class="qh-floor-sum-code" picking-mode="Ignore" />
+                            <ui:Label name="lbl-sum-floor-3" text="—" class="qh-floor-sum-val" picking-mode="Ignore" />
+                        </ui:Button>
+                    </ui:VisualElement>
+
+                    <ui:ScrollView name="event-stream-scroll" mode="Vertical" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Auto" class="qh-event-scroll" />
+                </ui:VisualElement>
+
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- HERO INTERACTION: Painterly Floating Chronology Timeline Scrubber Island (Day 1 06:00 -> Day 3 24:00) -->
+        <ui:VisualElement name="bottom-panel" class="qh-paper-surface qh-timeline-island" picking-mode="Position">
+
+            <!-- Left Playback Transport & Clock -->
+            <ui:VisualElement class="qh-timeline-transport">
+                <ui:Button name="btn-play-pause" class="qh-play-circle-btn">
+                    <ui:VisualElement name="icon-play-pause-host" class="qh-pill-icon-host" picking-mode="Ignore" />
+                </ui:Button>
+
+                <ui:VisualElement class="qh-clock-group">
+                    <ui:Label name="lbl-clock-main" text="Day 01 · 08:00" class="qh-clock-main" />
+                    <ui:Label name="lbl-clock-shift" text="白班 · 晨光" class="qh-clock-shift" />
+                </ui:VisualElement>
+
+                <ui:VisualElement name="speed-switcher" class="qh-segment-well qh-speed-well">
+                    <ui:Button name="btn-speed-1x" text="1×" class="qh-segment-btn qh-segment-btn--active" />
+                    <ui:Button name="btn-speed-3x" text="3×" class="qh-segment-btn" />
+                    <ui:Button name="btn-speed-10x" text="10×" class="qh-segment-btn qh-segment-btn--last" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="qh-v-divider" />
+
+            <!-- Center Continuous Dawn->Noon->Dusk->BlueHour->2700K Night Ribbon + Event Anchor Pins -->
+            <ui:VisualElement class="qh-timeline-center-col">
+                <ui:VisualElement name="timeline-scrubber-host" class="qh-timeline-scrubber-host" />
+                <ui:VisualElement class="qh-timeline-day-scale" picking-mode="Ignore">
+                    <ui:Label text="Day 01 · 06:00" class="qh-timeline-scale-label" picking-mode="Ignore" />
+                    <ui:Label text="Day 02" class="qh-timeline-scale-label" picking-mode="Ignore" />
+                    <ui:Label text="Day 03 · 24:00" class="qh-timeline-scale-label" picking-mode="Ignore" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="qh-v-divider" />
+
+            <!-- Right Compact Conservation / Latest Event Pulse Button -->
+            <ui:VisualElement class="qh-timeline-right-col">
+                <ui:Button name="btn-bottom-toggle" text="数据 ▲" class="qh-btn-outline qh-collapse-btn" />
+                <ui:Button name="btn-latest-event" text="实时事件流" class="qh-btn-ghost qh-latest-event-mini" />
+            </ui:VisualElement>
+
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

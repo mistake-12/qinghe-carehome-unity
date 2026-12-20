@@ -1,0 +1,185 @@
+NURSING HOME MAP ACCEPTANCE
+2026-10-21T21:13:11
+Map-only prototype: no agent or API calls.
+PASS: 12 single resident rooms
+PASS: 6 double resident rooms
+PASS: 24 distinct bed slots
+PASS: 3 separate night staff bedrooms
+PASS: 1 staff arrival landmark; no scene transitions
+PASS: 24 resident appearance slots
+PASS: 9 recruitable caregiver appearance slots
+PASS: All 33 appearances assigned exactly once
+PASS: Caregiver level metadata within 1..5
+PASS: Facility exists: Dining
+PASS: Facility exists: Lounge
+PASS: Facility exists: Bath
+PASS: Facility exists: Nurse
+PASS: Facility exists: Kitchen
+PASS: Facility exists: Office
+PASS: Facility exists: Laundry
+PASS: Facility exists: Storage
+PASS: New facility exists: Cinema
+PASS: New facility exists: Stage
+PASS: New facility exists: Visiting
+PASS: New facility exists: Music
+PASS: New facility exists: Workshop
+PASS: New facility exists: Quiet
+PASS: Every resident has a distinct bed
+PASS: All 35 enclosed rooms have non-overlapping floor areas.
+PASS: Legacy game manager absent
+PASS: R01 door reachable from arrival
+PASS: R01 interior reachable from arrival
+PASS: R01 bedside reachable
+PASS: R01 bed service point reachable
+PASS: R02 door reachable from arrival
+PASS: R02 interior reachable from arrival
+PASS: R02 bedside reachable
+PASS: R02 bed service point reachable
+PASS: R02 bed service point reachable
+PASS: R03 door reachable from arrival
+PASS: R03 interior reachable from arrival
+PASS: R04 door reachable from arrival
+PASS: R04 interior reachable from arrival
+PASS: R04 bedside reachable
+PASS: R04 bed service point reachable
+PASS: R05 door reachable from arrival
+PASS: R05 interior reachable from arrival
+PASS: R05 bedside reachable
+PASS: R05 bed service point reachable
+PASS: R06 door reachable from arrival
+PASS: R06 interior reachable from arrival
+PASS: R06 bedside reachable
+PASS: R06 bed service point reachable
+PASS: R06 bed service point reachable
+PASS: R07 door reachable from arrival
+PASS: R07 interior reachable from arrival
+PASS: R07 bedside reachable
+PASS: R07 bed service point reachable
+PASS: R08 door reachable from arrival
+PASS: R08 interior reachable from arrival
+PASS: R08 bedside reachable
+PASS: R08 bed service point reachable
+PASS: R09 door reachable from arrival
+PASS: R09 interior reachable from arrival
+PASS: R09 bedside reachable
+PASS: R09 bed service point reachable
+PASS: R09 bed service point reachable
+PASS: R10 door reachable from arrival
+PASS: R10 interior reachable from arrival
+PASS: R11 door reachable from arrival
+PASS: R11 interior reachable from arrival
+PASS: R11 bedside reachable
+PASS: R11 bed service point reachable
+PASS: R12 door reachable from arrival
+PASS: R12 interior reachable from arrival
+PASS: R12 bedside reachable
+PASS: R12 bed service point reachable
+PASS: R13 door reachable from arrival
+PASS: R13 interior reachable from arrival
+PASS: R13 bedside reachable
+PASS: R13 bed service point reachable
+PASS: R13 bed service point reachable
+PASS: R14 door reachable from arrival
+PASS: R14 interior reachable from arrival
+PASS: R14 bedside reachable
+PASS: R14 bed service point reachable
+PASS: R15 door reachable from arrival
+PASS: R15 interior reachable from arrival
+PASS: R16 door reachable from arrival
+PASS: R16 interior reachable from arrival
+PASS: R16 bedside reachable
+PASS: R16 bed service point reachable
+PASS: R17 door reachable from arrival
+PASS: R17 interior reachable from arrival
+PASS: R18 door reachable from arrival
+PASS: R18 interior reachable from arrival
+PASS: R18 bedside reachable
+PASS: R18 bed service point reachable
+PASS: R18 bed service point reachable
+PASS: R19 door reachable from arrival
+PASS: R19 interior reachable from arrival
+PASS: R19 bedside reachable
+PASS: R19 bed service point reachable
+PASS: R20 door reachable from arrival
+PASS: R20 interior reachable from arrival
+PASS: R21 door reachable from arrival
+PASS: R21 interior reachable from arrival
+PASS: R21 bedside reachable
+PASS: R21 bed service point reachable
+PASS: R22 door reachable from arrival
+PASS: R22 interior reachable from arrival
+PASS: R22 bedside reachable
+PASS: R22 bed service point reachable
+PASS: R22 bed service point reachable
+PASS: R23 door reachable from arrival
+PASS: R23 interior reachable from arrival
+PASS: R23 bedside reachable
+PASS: R23 bed service point reachable
+PASS: R24 door reachable from arrival
+PASS: R24 interior reachable from arrival
+PASS: P01 door reachable from arrival
+PASS: P01 interior reachable from arrival
+PASS: P02 door reachable from arrival
+PASS: P02 interior reachable from arrival
+PASS: P03 door reachable from arrival
+PASS: P03 interior reachable from arrival
+PASS: P04 door reachable from arrival
+PASS: P04 interior reachable from arrival
+PASS: P05 door reachable from arrival
+PASS: P05 interior reachable from arrival
+PASS: N01 door reachable from arrival
+PASS: N01 interior reachable from arrival
+PASS: N01 bedside reachable
+PASS: N02 door reachable from arrival
+PASS: N02 interior reachable from arrival
+PASS: N02 bedside reachable
+PASS: N03 door reachable from arrival
+PASS: N03 interior reachable from arrival
+PASS: N03 bedside reachable
+PASS: P06 door reachable from arrival
+PASS: P06 interior reachable from arrival
+PASS: P07 door reachable from arrival
+PASS: P07 interior reachable from arrival
+PASS: P08 door reachable from arrival
+PASS: P08 interior reachable from arrival
+PASS: G01 door reachable from arrival
+PASS: G01 interior reachable from arrival
+PASS: E01 appearance point clear and reachable
+PASS: E02 appearance point clear and reachable
+PASS: E03 appearance point clear and reachable
+PASS: E04 appearance point clear and reachable
+PASS: E05 appearance point clear and reachable
+PASS: E06 appearance point clear and reachable
+PASS: E07 appearance point clear and reachable
+PASS: E08 appearance point clear and reachable
+PASS: E09 appearance point clear and reachable
+PASS: E10 appearance point clear and reachable
+PASS: E11 appearance point clear and reachable
+PASS: E12 appearance point clear and reachable
+PASS: E13 appearance point clear and reachable
+PASS: E14 appearance point clear and reachable
+PASS: E15 appearance point clear and reachable
+PASS: E16 appearance point clear and reachable
+PASS: E17 appearance point clear and reachable
+PASS: E18 appearance point clear and reachable
+PASS: E19 appearance point clear and reachable
+PASS: E20 appearance point clear and reachable
+PASS: E21 appearance point clear and reachable
+PASS: E22 appearance point clear and reachable
+PASS: E23 appearance point clear and reachable
+PASS: E24 appearance point clear and reachable
+PASS: C01 appearance point clear and reachable
+PASS: C02 appearance point clear and reachable
+PASS: C03 appearance point clear and reachable
+PASS: C04 appearance point clear and reachable
+PASS: C05 appearance point clear and reachable
+PASS: C06 appearance point clear and reachable
+PASS: C07 appearance point clear and reachable
+PASS: C08 appearance point clear and reachable
+PASS: C09 appearance point clear and reachable
+PASS: Central north/south spine connected
+PASS: North corridor connects both wings
+PASS: South corridor connects both wings
+PASS: Exterior boundary blocks walking
+PASS: Navigation clearance uses a radius of 0.36 units, 0.5-unit grid, four-way flood fill.
+NOTE: Static character placeholders only. No behavior, recruitment, or API integration is implemented.

@@ -1,0 +1,96 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <!-- Floating Vertical Architectural True-Elevation Floor Rail (Left Margin) -->
+    <ui:VisualElement name="floor-rail-host" class="qh-floor-rail-host" picking-mode="Ignore">
+        <ui:VisualElement name="floor-rail-card" class="qh-paper-surface qh-floor-rail-card" picking-mode="Position">
+
+            <!-- Header + Tactile Floor Stepper (▲ / ▼) -->
+            <ui:VisualElement class="qh-floor-rail-header" picking-mode="Ignore">
+                <ui:VisualElement class="qh-floor-rail-title-group" picking-mode="Ignore">
+                    <ui:VisualElement class="qh-floor-rail-title-row" picking-mode="Ignore">
+                        <ui:VisualElement name="icon-floor-rail-host" class="qh-pill-icon-host" picking-mode="Ignore" />
+                        <ui:Label text="建筑剖切" class="qh-floor-rail-title" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                    <ui:Label name="lbl-floor-rail-badge" text="整楼 · 120单间" class="qh-floor-rail-badge" picking-mode="Ignore" />
+                </ui:VisualElement>
+
+                <ui:VisualElement class="qh-floor-stepper" picking-mode="Ignore">
+                    <ui:Button name="btn-rail-step-up" text="▲" class="qh-stepper-btn" />
+                    <ui:Button name="btn-rail-step-down" text="▼" class="qh-stepper-btn qh-stepper-btn--last" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <!-- True-Elevation Architectural View Modes -->
+            <ui:VisualElement name="view-mode-switcher" class="qh-segment-well qh-viewmode-well">
+                <ui:Button name="btn-mode-full" text="整楼" class="qh-segment-btn qh-viewmode-btn qh-segment-btn--sage-active" />
+                <ui:Button name="btn-mode-cutaway" text="剖切" class="qh-segment-btn qh-viewmode-btn" />
+                <ui:Button name="btn-mode-solo" text="单层" class="qh-segment-btn qh-viewmode-btn" />
+                <ui:Button name="btn-mode-exploded" text="展层" class="qh-segment-btn qh-viewmode-btn qh-segment-btn--last" />
+            </ui:VisualElement>
+
+            <!-- 4 True-Elevation Floor Tiers (4F +9.6m down to 1F ±0.0m, 30 Single Suites each) -->
+            <ui:VisualElement name="floor-tier-list" class="qh-floor-tier-list" picking-mode="Ignore">
+                <ui:Button name="btn-rail-floor-3" class="qh-floor-tier-btn">
+                    <ui:VisualElement class="qh-floor-tier-indicator" picking-mode="Ignore" />
+                    <ui:VisualElement class="qh-floor-tier-main" picking-mode="Ignore">
+                        <ui:VisualElement class="qh-floor-tier-top-row" picking-mode="Ignore">
+                            <ui:Label text="4F" class="qh-floor-tier-code" picking-mode="Ignore" />
+                            <ui:Label name="lbl-rail-elev-3" text="+9.6m" class="qh-floor-tier-elev" picking-mode="Ignore" />
+                            <ui:Label name="lbl-rail-cap-3" text="30单间" class="qh-floor-tier-cap" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                        <ui:Label name="lbl-rail-sub-3" text="阳光花房·天台" class="qh-floor-tier-sub" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                    <ui:Label name="lbl-rail-cnt-3" text="—" class="qh-floor-tier-count" picking-mode="Ignore" />
+                </ui:Button>
+
+                <ui:Button name="btn-rail-floor-2" class="qh-floor-tier-btn">
+                    <ui:VisualElement class="qh-floor-tier-indicator" picking-mode="Ignore" />
+                    <ui:VisualElement class="qh-floor-tier-main" picking-mode="Ignore">
+                        <ui:VisualElement class="qh-floor-tier-top-row" picking-mode="Ignore">
+                            <ui:Label text="3F" class="qh-floor-tier-code" picking-mode="Ignore" />
+                            <ui:Label name="lbl-rail-elev-2" text="+6.4m" class="qh-floor-tier-elev" picking-mode="Ignore" />
+                            <ui:Label name="lbl-rail-cap-2" text="30单间" class="qh-floor-tier-cap" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                        <ui:Label name="lbl-rail-sub-2" text="南大活动厅" class="qh-floor-tier-sub" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                    <ui:Label name="lbl-rail-cnt-2" text="—" class="qh-floor-tier-count" picking-mode="Ignore" />
+                </ui:Button>
+
+                <ui:Button name="btn-rail-floor-1" class="qh-floor-tier-btn">
+                    <ui:VisualElement class="qh-floor-tier-indicator" picking-mode="Ignore" />
+                    <ui:VisualElement class="qh-floor-tier-main" picking-mode="Ignore">
+                        <ui:VisualElement class="qh-floor-tier-top-row" picking-mode="Ignore">
+                            <ui:Label text="2F" class="qh-floor-tier-code" picking-mode="Ignore" />
+                            <ui:Label name="lbl-rail-elev-1" text="+3.2m" class="qh-floor-tier-elev" picking-mode="Ignore" />
+                            <ui:Label name="lbl-rail-cap-1" text="30单间" class="qh-floor-tier-cap" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                        <ui:Label name="lbl-rail-sub-1" text="南康复疗养厅" class="qh-floor-tier-sub" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                    <ui:Label name="lbl-rail-cnt-1" text="—" class="qh-floor-tier-count" picking-mode="Ignore" />
+                </ui:Button>
+
+                <ui:Button name="btn-rail-floor-0" class="qh-floor-tier-btn qh-floor-tier-btn--last">
+                    <ui:VisualElement class="qh-floor-tier-indicator" picking-mode="Ignore" />
+                    <ui:VisualElement class="qh-floor-tier-main" picking-mode="Ignore">
+                        <ui:VisualElement class="qh-floor-tier-top-row" picking-mode="Ignore">
+                            <ui:Label text="1F" class="qh-floor-tier-code" picking-mode="Ignore" />
+                            <ui:Label name="lbl-rail-elev-0" text="±0.0m" class="qh-floor-tier-elev" picking-mode="Ignore" />
+                            <ui:Label name="lbl-rail-cap-0" text="30单间" class="qh-floor-tier-cap" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                        <ui:Label name="lbl-rail-sub-0" text="厨餐大堂·庭院" class="qh-floor-tier-sub" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                    <ui:Label name="lbl-rail-cnt-0" text="—" class="qh-floor-tier-count" picking-mode="Ignore" />
+                </ui:Button>
+            </ui:VisualElement>
+
+            <!-- Footer Controls: Sims-Style Auto Front-Wall Half-Drop + Clean Labels -->
+            <ui:VisualElement class="qh-floor-rail-footer" picking-mode="Ignore">
+                <ui:Button name="btn-rail-half-wall" class="qh-rail-mini-btn qh-rail-mini-icon-btn">
+                    <ui:VisualElement name="icon-half-wall-host" class="qh-pill-icon-host" picking-mode="Ignore" />
+                    <ui:Label text="半墙剖透" class="qh-rail-mini-label" picking-mode="Ignore" />
+                </ui:Button>
+                <ui:Button name="btn-rail-clean-labels" text="标注：自动" class="qh-rail-mini-btn qh-rail-mini-btn--last" />
+            </ui:VisualElement>
+
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

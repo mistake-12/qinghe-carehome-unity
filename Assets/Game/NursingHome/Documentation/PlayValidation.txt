@@ -1,0 +1,7 @@
+PASS: Entered Play Mode.
+PASS: NursingHomeMap initialized.
+PASS: Scene contains no legacy game manager.
+PASS: All navigation checks repeated in Play Mode.
+PASS: Focus and overview controls.
+PASS: 3 camera captures rendered.
+PASS: No runtime errors during verification.

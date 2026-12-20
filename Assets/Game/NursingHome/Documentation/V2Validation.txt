@@ -1,0 +1,54 @@
+CARE HOME V2 OFFLINE VERIFICATION 2026-10-21T21:33:53
+PASS: 12 single and 6 double rooms appear in the running scene
+PASS: 24 residents each occupy a unique bed within room capacity
+PASS: Each placement records reachable path distance to every public room
+PASS: Reassigned residents and staff start at clear points
+PASS: Every recruited caregiver starts with five eight-hour shifts per week
+PASS: Monday morning uses two actual early-shift caregivers
+PASS: Monday afternoon has one caregiver and reports two-person coverage as scarce
+PASS: Night roster covers the crossing-midnight period
+PASS: Tuesday morning uses the new day's published roster
+PASS: Weekly roster exposes intervals without two-person assistance coverage
+PASS: Activity booking reserves a seat but does not claim attendance
+PASS: Independent resident travels to the scheduled event and completes real participation
+PASS: Shared interest group membership follows completed activity
+PASS: One-person-assisted resident can book an activity
+PASS: Assisted resident is actually escorted to and completes the scheduled event
+PASS: Activity escort travels near the assisted resident; max gap 0.0
+PASS: Assisted resident is escorted back to their own room before helpers are released; position=(-15.50, -30.00) escort=none
+PASS: An assisted resident outside their room requests an escort instead of walking home alone
+PASS: An interrupted or stranded assisted resident reaches their own room with a new escort
+PASS: Night-shift staff can accept a return-home escort
+PASS: Day-night handover and a queued shift edit preserve an active escort
+PASS: An escort crossing a shift boundary still brings the resident home
+PASS: Queued caregiver shift change applies after escort handoff
+PASS: An empty session does not occupy a caregiver or count as an attended event
+PASS: Host-reservation fixture includes a real booking
+PASS: A host is travelling to prepare the activity before it begins
+PASS: A new ordinary care request does not silently cancel a reserved activity host
+PASS: Resident can book a hosted activity before cancellation check
+PASS: Resident reaches an activity whose host actually arrived
+PASS: An activity is cancelled when its host leaves, without awarding attendance as completion
+PASS: Cancellation cannot later grant a delayed participation reward
+PASS: Phone call connection does not award companionship before twelve minutes of talk
+PASS: Completed phone call updates resident contact and family knowledge
+PASS: Owned phone can initiate a message to a known friend
+PASS: Message delivery is distinct from sending
+PASS: Recipient can choose to reply after delivery
+PASS: A reply completes after time is spent writing it
+PASS: A private complaint records observed evidence without instantly changing public reputation
+PASS: Manager explicitly accepts a complaint investigation
+PASS: Investigation consumes time before remediation
+PASS: A remediation with no unresolved linked task awaits family follow-up
+PASS: Family may remain dissatisfied after a follow-up contact
+PASS: One public review lowers reputation exactly once
+PASS: Repeated posting of the same complaint cannot multiply the penalty
+PASS: An unresolved complaint can re-enter remediation
+PASS: Family can begin a real visit on an available date
+PASS: Family visit counts actual co-presence before companionship effects
+PASS: A new weekly activity plan is created across the week boundary
+PASS: A nurse completes a scheduled support assessment within the day scenario
+PASS: Autonomous day-and-night operation produces completed activity participation
+PASS: Six-resident pilot removes V2 state for actors outside the smaller scenario
+PASS: Six-resident pilot still completes a family visit with V2 enabled
+PASS: All V2 checks run offline without model requests

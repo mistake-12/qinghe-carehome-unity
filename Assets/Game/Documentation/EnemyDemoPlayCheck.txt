@@ -1,0 +1,46 @@
+HISTORICAL REPORT — created before the full-demo shotgun update (old three-shot / 120-degree prototype).
+ENEMY DEMO ACTUAL PLAY MODE • 2026-09-21T19:45:27
+PASS: One scene enemy references existing player.
+PASS: Cropped character and three preparation sprites assigned.
+PASS: Character height ~1.7 world units; map scale unchanged.
+PASS: Enemy static facing: (0.00, 1.00)
+PASS: Enemy static facing: (0.00, -1.00)
+PASS: Enemy static facing: (-1.00, 0.00)
+PASS: Enemy static facing: (1.00, 0.00)
+PASS: Enemy approaches target with Rigidbody2D.
+PASS: Enemy respects existing building colliders.
+PASS: Dagger: all three preparation frames shown before release.
+PASS: Dagger: aim remains locked while player dodges.
+PASS: Dagger: attack released.
+PASS: Dagger: forward dash
+PASS: Machete: all three preparation frames shown before release.
+PASS: Machete: aim remains locked while player dodges.
+PASS: Machete: attack released.
+PASS: Baton: all three preparation frames shown before release.
+PASS: Baton: aim remains locked while player dodges.
+PASS: Baton: attack released.
+PASS: Hammer: all three preparation frames shown before release.
+PASS: Hammer: aim remains locked while player dodges.
+PASS: Hammer: attack released.
+PASS: Hammer: no dash
+PASS: Pistol: all three preparation frames shown before release.
+PASS: Pistol: aim remains locked while player dodges.
+PASS: Pistol: attack released.
+PASS: Blowdart: all three preparation frames shown before release.
+PASS: Blowdart: aim remains locked while player dodges.
+PASS: Blowdart: attack released.
+PASS: Shotgun: all three preparation frames shown before release.
+PASS: Shotgun: aim remains locked while player dodges.
+PASS: Shotgun: attack released.
+PASS: Shotgun spawns exactly THREE standard bullets.
+PASS: Shotgun spread endpoints -60/+60 degrees (120 total).
+PASS: Mine: all three preparation frames shown before release.
+PASS: Mine: aim remains locked while player dodges.
+PASS: Mine: attack released.
+PASS: Armed mine triggers explosion on player proximity without damage.
+PASS: Existing player still blocked by home facade.
+PASS: Existing player movement still works.
+PASS: Existing camera follows player.
+PASS: Final visual capture is in second preparation frame with warning visible.
+PASS: No runtime Console errors during checks.
+Runtime console error count: 0

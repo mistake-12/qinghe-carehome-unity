@@ -1,0 +1,101 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="drawer-host" class="qh-drawer-host" picking-mode="Ignore">
+        <ui:VisualElement name="drawer-panel" class="qh-paper-surface qh-drawer-panel" picking-mode="Position">
+
+            <!-- Two-Tier Non-Overlapping Swiss x Washi Drawer Header (flex-shrink: 0) -->
+            <ui:VisualElement class="qh-drawer-header">
+                <!-- Row 1: Avatar Monogram + Name + Role/Floor Chips + Close -->
+                <ui:VisualElement class="qh-drawer-top-row">
+                    <ui:VisualElement name="avatar-monogram-box" class="qh-avatar-monogram">
+                        <ui:Label name="lbl-avatar-char" text="张" class="qh-avatar-monogram-text" />
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="qh-drawer-identity">
+                        <ui:Label name="lbl-agent-name" text="张阿姨" class="qh-drawer-name" />
+                        <ui:VisualElement class="qh-drawer-chips-row">
+                            <ui:Label name="lbl-agent-role" text="认知完好住户" class="qh-drawer-role-tag" />
+                            <ui:Label name="lbl-agent-floor" text="1F 公共与庭院" class="qh-drawer-floor-tag" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <ui:Button name="btn-drawer-close" text="×" class="qh-btn-ghost qh-close-btn" />
+                </ui:VisualElement>
+
+                <!-- Row 2: Dedicated Room/Follow/Memory-Card Quick Actions strictly ABOVE Tab Strip -->
+                <ui:VisualElement class="qh-drawer-sub-row">
+                    <ui:Button name="btn-focus-agent-room" text="◎ R101 单间" class="qh-btn-outline qh-room-link-btn" />
+                    <ui:Button name="btn-drawer-follow" text="跟随视角" class="qh-btn-outline qh-drawer-mini-action" />
+                    <ui:Button name="btn-drawer-card-modal" text="近览记忆卡" class="qh-btn-outline qh-drawer-mini-action" />
+                    <ui:Label name="lbl-agent-action" text="床旁温暖交流中" class="qh-drawer-action-label" />
+                </ui:VisualElement>
+
+                <!-- Row 3 (V3.5): Poetic Single-Line Past-Life City Landmark Echo Strip -->
+                <ui:Button name="btn-drawer-landmark" class="qh-landmark-strip" style="display: none;">
+                    <ui:VisualElement class="qh-landmark-left" picking-mode="Ignore">
+                        <ui:VisualElement name="icon-drawer-landmark-host" class="qh-pill-icon-host" picking-mode="Ignore" style="margin-right: 5px;" />
+                        <ui:Label name="lbl-drawer-landmark-echo" text="城市旧日印记 · 北岸白桥工程（曾任铁路高级工程师）" class="qh-landmark-text" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                    <ui:Label text="望向地标 →" class="qh-landmark-action" picking-mode="Ignore" />
+                </ui:Button>
+            </ui:VisualElement>
+
+            <!-- Swiss Segmented 2-Tab Bar (flex-shrink: 0) -->
+            <ui:VisualElement class="qh-tab-bar">
+                <ui:Button name="btn-tab-profile" text="实时档案 &amp; 沟通" class="qh-tab-btn qh-tab-btn--active" />
+                <ui:Button name="btn-tab-dream" text="Qoder Dream 演进" class="qh-tab-btn qh-tab-btn--last" />
+            </ui:VisualElement>
+
+            <!-- TAB 1: Live Profile, Bedside Memory Card & Dual-Channel Dialogue (Strict Vertical Scroll Only) -->
+            <ui:ScrollView name="tab-profile-scroll" mode="Vertical" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Auto" class="qh-tab-scroll">
+                <ui:VisualElement class="qh-drawer-section-card">
+                    <ui:VisualElement class="qh-status-grid">
+                        <ui:VisualElement class="qh-meter-row">
+                            <ui:VisualElement class="qh-meter-label-row">
+                                <ui:Label name="lbl-meter-1-title" text="情绪安稳度" class="qh-label-muted" />
+                                <ui:Label name="lbl-meter-1-val" text="78%" class="qh-meter-val" />
+                            </ui:VisualElement>
+                            <ui:VisualElement class="qh-meter-track">
+                                <ui:VisualElement name="bar-meter-1" class="qh-meter-fill" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+
+                        <ui:VisualElement class="qh-meter-row">
+                            <ui:VisualElement class="qh-meter-label-row">
+                                <ui:Label name="lbl-meter-2-title" text="孤独感指数" class="qh-label-muted" />
+                                <ui:Label name="lbl-meter-2-val" text="0.28" class="qh-meter-val" />
+                            </ui:VisualElement>
+                            <ui:VisualElement class="qh-meter-track">
+                                <ui:VisualElement name="bar-meter-2" class="qh-meter-fill qh-meter-fill--slate" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+
+                        <ui:VisualElement class="qh-meter-row qh-meter-row--last">
+                            <ui:VisualElement class="qh-meter-label-row">
+                                <ui:Label name="lbl-meter-3-title" text="烦躁 / 照护阻力 (RTC)" class="qh-label-muted" />
+                                <ui:Label name="lbl-meter-3-val" text="0.09" class="qh-meter-val" />
+                            </ui:VisualElement>
+                            <ui:VisualElement class="qh-meter-track">
+                                <ui:VisualElement name="bar-meter-3" class="qh-meter-fill qh-meter-fill--terracotta" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <!-- Bedside Memory Card Mount -->
+                <ui:VisualElement name="memory-card-mount" class="qh-mount-container" />
+
+                <!-- Dual-Channel Dialogue Stream -->
+                <ui:Label text="双通道实时沟通记录" class="qh-label-section qh-section-heading" />
+                <ui:VisualElement name="dialogue-stream-container" class="qh-dialogue-list" />
+            </ui:ScrollView>
+
+            <!-- TAB 2: Qoder Memory & Dream Evolution (Strict Vertical Scroll Only) -->
+            <ui:ScrollView name="tab-dream-scroll" mode="Vertical" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Auto" class="qh-tab-scroll qh-tab-content--hidden">
+                <ui:VisualElement name="dream-diff-mount" class="qh-mount-container" />
+                <ui:Label text="UCLA-3 孤独感与 Senses 六维演进" class="qh-label-section qh-section-heading" />
+                <ui:VisualElement name="senses-chart-mount" class="qh-senses-chart-host" />
+            </ui:ScrollView>
+
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,10 @@
+Offline validation: PASS
+Runtime C# compilation: PASS (Unity installed reference assemblies, standalone Roslyn; Unity not launched)
+231 PNG dimensions and unique Sprite GUIDs: PASS
+33 appearances / 11 roles / 3 skin variants: PASS
+231 catalog Sprite references resolve: PASS
+3 worker appearances replaced with transparent source and enabled: PASS
+Play Mode / Unity import / current visual scale: PENDING per user request
+Previous EnemyDemoPlayCheck.txt describes the earlier version only.
+
+Worker replacement: 21 crops visually inspected on gray background; source hash matches original; all 231 catalog references resolve. Unity not launched.

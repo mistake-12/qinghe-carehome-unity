@@ -1,0 +1,1 @@
+{"mode":"deterministic_mock","diagnostic":{"method":"GET","endpoint":"/api/v1/cloud/environments","http_status":401,"error_class":"CloudFailure"},"exchanges":[{"method":"GET","endpoint":"/api/v1/cloud/environments","http_status":401,"response":{"code":"TOKEN_INVALID","message":"invalid pt-token","timestamp":"1796882211934"}}]}

@@ -1,0 +1,18 @@
+{
+  "version": "part-one-1",
+  "tierA": 8,
+  "tierB": 10,
+  "roundDayA": 120,
+  "roundDayB": 90,
+  "roundDayC": 60,
+  "roundNightA": 240,
+  "roundNightB": 180,
+  "roundNightC": 120,
+  "familyVisitMinutes": 45,
+  "callCooldownMinutes": 1440,
+  "staffFatigueStop": 90,
+  "modelRequestsPer4h": 40,
+  "eventRequestReserve": 12,
+  "environmentDeviationC": 2,
+  "environmentSustainMinutes": 10
+}

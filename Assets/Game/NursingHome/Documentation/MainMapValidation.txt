@@ -1,0 +1,8 @@
+PRIMARY MAP AND DEPENDENCY CHECK
+PASS: The original CityDemo scene now contains the nursing home
+PASS: Only the replaced main scene is present in build settings
+PASS: Editor Play starts the replaced main scene
+PASS: All 33 original character appearances remain complete
+PASS: All serialized scene and character catalog GUID references resolve.
+PASS: Every scene SpriteRenderer has a valid sprite.
+PASS: Legacy bootstrap skips the nursing home even though the scene retains its original name

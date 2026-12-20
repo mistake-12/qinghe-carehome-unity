@@ -1,0 +1,184 @@
+NEED VISIBILITY PILOT 2026-10-14T16:36:09
+PASS: Changing hidden needs does not change caregiver context
+PASS: Caregiver legal actions and fallback scores do not leak hidden needs
+PASS: Illegal response is rejected without losing the decision
+PASS: A decision ticket can be applied only once
+PASS: Cancelled sessions reject late responses
+PASS: Unseen gestures do not appear in a central task board
+PASS: Unmet need cannot receive a fabricated positive confirmation
+PASS: Unmet need cannot receive a fabricated positive confirmation
+PASS: Unmet need cannot receive a fabricated positive confirmation
+PASS: Starting or promising service does not fulfill a need
+PASS: Wrong service consumes work but does not fulfill the underlying need
+PASS: Routine observation can fulfill an unspoken need
+PASS: Discovery, actual service and confirmation retain separate ordered timestamps
+PASS: Boundary fixture reaches an actual service
+PASS: Service ending exactly at 240 minutes completes without inventing confirmation
+PASS: Past experiences change expression choices; ablation removes that influence
+PASS: Experience ablation also removes private histories from model prompts
+PASS: No need is not classified as unmet need
+PASS: Family-resolved needs count as fulfilled without inventing caregiver service
+PASS: Pure engine finishes Reactive experience=True within identical time budget
+PASS: Pure engine finishes Reactive experience=False within identical time budget
+PASS: Pure engine finishes AskDuringRounds experience=True within identical time budget
+PASS: Pure engine finishes AskDuringRounds experience=False within identical time budget
+PASS: Pure engine finishes QuietFollowUp experience=True within identical time budget
+PASS: Pure engine finishes QuietFollowUp experience=False within identical time budget
+PASS: Map-integrated Reactive completes 4 simulated hours
+PASS: Travel, asking and service fit one caregiver's time budget
+PASS: Research mode shows exactly three residents and one caregiver
+PASS: All three residents retain routine rounds even without requests
+RESULT Reactive: {"policy":"A · 常规巡视 + 响应请求","mode":"","model":"","seed":260930,"needs":3,"expressed":2,"discovered":2,"fulfilled":2,"confirmed":2,"unmet":1,"wrongServices":3,"llmDecisions":0,"ruleDecisions":23,"requests":0,"tokens":0,"experienceEnabled":true,"complete":true,"duration":240.0,"staffMinutes":165.75860595703126,"travelMinutes":120.87688446044922,"askingMinutes":0.0,"serviceMinutes":26.88172149658203,"meanFulfilledWait":40.316612243652347}
+PASS: Research truth, decision contexts and CSV metrics exported
+PASS: Exports contain no API configuration
+PASS: Map-integrated AskDuringRounds completes 4 simulated hours
+PASS: Travel, asking and service fit one caregiver's time budget
+PASS: Research mode shows exactly three residents and one caregiver
+PASS: All three residents retain routine rounds even without requests
+RESULT AskDuringRounds: {"policy":"B · 巡视中主动询问","mode":"","model":"","seed":260930,"needs":3,"expressed":2,"discovered":3,"fulfilled":3,"confirmed":3,"unmet":0,"wrongServices":0,"llmDecisions":0,"ruleDecisions":19,"requests":0,"tokens":0,"experienceEnabled":true,"complete":true,"duration":240.0,"staffMinutes":148.87277221679688,"travelMinutes":109.21685028076172,"askingMinutes":2.0,"serviceMinutes":23.655914306640626,"meanFulfilledWait":50.772396087646487}
+PASS: Research truth, decision contexts and CSV metrics exported
+PASS: Exports contain no API configuration
+PASS: Map-integrated QuietFollowUp completes 4 simulated hours
+PASS: Travel, asking and service fit one caregiver's time budget
+PASS: Research mode shows exactly three residents and one caregiver
+PASS: All three residents retain routine rounds even without requests
+RESULT QuietFollowUp: {"policy":"C · 额外关注少请求者","mode":"","model":"","seed":260930,"needs":3,"expressed":2,"discovered":3,"fulfilled":3,"confirmed":3,"unmet":0,"wrongServices":0,"llmDecisions":0,"ruleDecisions":21,"requests":0,"tokens":0,"experienceEnabled":true,"complete":true,"duration":240.0,"staffMinutes":161.58282470703126,"travelMinutes":119.92691802978516,"askingMinutes":2.0,"serviceMinutes":23.655914306640626,"meanFulfilledWait":50.772396087646487}
+PASS: Research truth, decision contexts and CSV metrics exported
+PASS: Exports contain no API configuration
+PASS: Returning restores the original 24-resident / 9-caregiver mode
+PASS: 16:9 canvas inside (1600.00, 900.00) dock mode 0
+PASS: Map viewport remains inside landscape canvas
+PASS: 16:9 canvas inside (1600.00, 900.00) dock mode 1
+PASS: Map viewport remains inside landscape canvas
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: 16:9 canvas inside (1600.00, 900.00) dock mode 2
+PASS: Map viewport remains inside landscape canvas
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: 16:9 canvas inside (1920.00, 1080.00) dock mode 0
+PASS: Map viewport remains inside landscape canvas
+PASS: 16:9 canvas inside (1920.00, 1080.00) dock mode 1
+PASS: Map viewport remains inside landscape canvas
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: 16:9 canvas inside (1920.00, 1080.00) dock mode 2
+PASS: Map viewport remains inside landscape canvas
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: 16:9 canvas inside (1280.00, 720.00) dock mode 0
+PASS: Map viewport remains inside landscape canvas
+PASS: 16:9 canvas inside (1280.00, 720.00) dock mode 1
+PASS: Map viewport remains inside landscape canvas
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: 16:9 canvas inside (1280.00, 720.00) dock mode 2
+PASS: Map viewport remains inside landscape canvas
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: 16:9 canvas inside (2560.00, 1080.00) dock mode 0
+PASS: Map viewport remains inside landscape canvas
+PASS: 16:9 canvas inside (2560.00, 1080.00) dock mode 1
+PASS: Map viewport remains inside landscape canvas
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: 16:9 canvas inside (2560.00, 1080.00) dock mode 2
+PASS: Map viewport remains inside landscape canvas
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: 16:9 canvas inside (1080.00, 1920.00) dock mode 0
+PASS: Map viewport remains inside landscape canvas
+PASS: 16:9 canvas inside (1080.00, 1920.00) dock mode 1
+PASS: Map viewport remains inside landscape canvas
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: 16:9 canvas inside (1080.00, 1920.00) dock mode 2
+PASS: Map viewport remains inside landscape canvas
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Horizontal diary column stays within bounds
+PASS: Unknown task kinds cannot silently become device checks
+PASS: Only enrolled caregivers can claim institution tasks
+PASS: Null API endpoint is rejected without crashing
+PASS: API endpoint fragments are rejected
+PASS: Request budget scales with payload bytes instead of a fixed token guess
+PASS: Disabling device rejects an in-flight alert and prevents future choices
+PASS: Manual policy wins over stale manager response until the next planning boundary
+PASS: Cancelling transport releases every agent's pending state
+PASS: Task reservation invalidates an older pending caregiver request
+PASS: Late response cannot steal or duplicate a reserved job
+PASS: Unreachable target leaves ownership available and does not strand the caregiver
+PASS: Idle caregiver can choose the nurses station
+PASS: A new job interrupts station travel or waiting immediately
+PASS: Bathroom reserves two slots while walking and rejects a third resident
+PASS: Replacing an activity with a service request releases its facility reservation
+PASS: Resident chooses a quiet rest
+PASS: Quiet rest actually reduces tiredness
+PASS: Expired decision is rejected and pending state is released
+PASS: Accepted AI plan is executed with current facts and no repeated API call
+PASS: 48-hour autonomous scenario 0: 166 services completed; no duplicate ownership, stuck travel or blocked pending state
+PASS: 48-hour autonomous scenario 1: 167 services completed; no duplicate ownership, stuck travel or blocked pending state
+PASS: 48-hour autonomous scenario 2: 169 services completed; no duplicate ownership, stuck travel or blocked pending state
+PASS: Regression and six simulated days spent zero API requests
+PASS: Resident can explicitly request a familiar caregiver
+PASS: Other staff cannot bypass the resident's temporary familiar-care preference
+PASS: In-progress service is not misreported to the family or UI as waiting for a familiar caregiver
+PASS: Family feedback is grounded in an actual waiting request
+PASS: Manager proposes an alternative without forcing resident consent
+PASS: Resident independently accepts another caregiver and changes actual ownership
+PASS: Completed service changes trust based on real waiting and quality
+PASS: Familiar-care wait is bounded and releases automatically
+PASS: Invitation reserves two lounge places without moving the invited resident
+PASS: Invitation alone neither establishes attendance nor fulfils a wish
+PASS: Invited resident can accept through the same legal action path as the model
+PASS: Acceptance alone does not award friendship
+PASS: Both agents arrive and converse for 20 minutes before mutual friendship increases
+PASS: Completed shared activity fulfils both wishes once and releases reservations
+PASS: Completed wishes are not awarded repeatedly
+PASS: Declining an invitation releases places without imaginary relationship gains
+PASS: Late acceptance cannot revive a declined invitation
+PASS: Unanswered invitation times out without trapping either person
+PASS: New care need interrupts a meeting and releases both reservations
+PASS: Three invitations fill six lounge places; fourth pair is rejected
+PASS: Reading respects places reserved for accepted or pending meetings
+PASS: Reading event offers an actual reachable activity
+PASS: Reading wish requires actual travel and a completed reading duration
+PASS: Reading event reports actual participant completion
+PASS: Family defers a call while resident sleeps; no false wish completion
+PASS: An actual family call fulfils the wish and resolves the phone event
+PASS: Night has a distinct wakeful event and does not open reading sessions
+PASS: Wakeful resident can choose quiet rest
+PASS: Night event resolves through completed rest
+PASS: Invalid or absent model wish is transparently replaced by a legal rule wish
+PASS: Life-system regression makes zero API calls
+PASS: 48-hour life run: 154 fulfilled wishes, 11 completed meetings, day and night events
+PASS: Relationships, wishes, invitation states and events persist without API secrets
+PASS: All rule comparisons and existing regressions made zero API requests
+PASS: Live fixture has a credential (value omitted)
+PASS: Live smoke uses at most eight real API requests
+PASS: Every reported live decision has a successful real model response
+PASS: A real caregiver model choice reached the research flow
+PASS: Real resident model choices reached the research flow
+PASS: Live-assisted run produced actual executed care
+LIVE USAGE: requests=8, successes=8, tokens=2749, uncertain=0
+LIVE RESULT: {"policy":"B · 巡视中主动询问","mode":"","model":"","seed":260930,"needs":3,"expressed":2,"discovered":3,"fulfilled":3,"confirmed":3,"unmet":0,"wrongServices":0,"llmDecisions":8,"ruleDecisions":15,"requests":0,"tokens":0,"experienceEnabled":true,"complete":true,"duration":240.0,"staffMinutes":152.87277221679688,"travelMinutes":109.21685028076172,"askingMinutes":6.0,"serviceMinutes":23.655914306640626,"meanFulfilledWait":54.772396087646487}
+PASS: No Unity runtime errors during the pilot

@@ -1,0 +1,10 @@
+{
+    "name": "QingHeCareHome.Bridge",
+    "rootNamespace": "QingHeCareHome.Bridge",
+    "references": [
+        "QingHeCareHome.Core",
+        "QingHeCareHome.Simulation"
+    ],
+    "allowUnsafeCode": false,
+    "autoReferenced": true
+}

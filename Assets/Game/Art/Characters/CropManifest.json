@@ -1,0 +1,4622 @@
+[
+  {
+    "role": 0,
+    "roleName": "西装男",
+    "skin": 0,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\01_Suit.png",
+    "rect": [
+      87,
+      67,
+      144,
+      265
+    ],
+    "pivot": [
+      0.4930555555555556,
+      0.015
+    ],
+    "ppu": 155.88235294117646,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\01_Suit\\Skin1\\Down.png"
+  },
+  {
+    "role": 0,
+    "roleName": "西装男",
+    "skin": 0,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\01_Suit.png",
+    "rect": [
+      303,
+      66,
+      140,
+      264
+    ],
+    "pivot": [
+      0.5,
+      0.015
+    ],
+    "ppu": 155.88235294117646,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\01_Suit\\Skin1\\Up.png"
+  },
+  {
+    "role": 0,
+    "roleName": "西装男",
+    "skin": 0,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\01_Suit.png",
+    "rect": [
+      539,
+      69,
+      120,
+      267
+    ],
+    "pivot": [
+      0.6875,
+      0.015
+    ],
+    "ppu": 155.88235294117646,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\01_Suit\\Skin1\\Left.png"
+  },
+  {
+    "role": 0,
+    "roleName": "西装男",
+    "skin": 0,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\01_Suit.png",
+    "rect": [
+      761,
+      67,
+      125,
+      270
+    ],
+    "pivot": [
+      0.28,
+      0.015
+    ],
+    "ppu": 155.88235294117646,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\01_Suit\\Skin1\\Right.png"
+  },
+  {
+    "role": 0,
+    "roleName": "西装男",
+    "skin": 0,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\01_Suit.png",
+    "rect": [
+      988,
+      84,
+      153,
+      245
+    ],
+    "pivot": [
+      0.477124183006536,
+      0.015
+    ],
+    "ppu": 155.88235294117646,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\01_Suit\\Skin1\\Ready1.png"
+  },
+  {
+    "role": 0,
+    "roleName": "西装男",
+    "skin": 0,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\01_Suit.png",
+    "rect": [
+      1200,
+      84,
+      175,
+      251
+    ],
+    "pivot": [
+      0.49714285714285716,
+      0.015
+    ],
+    "ppu": 155.88235294117646,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\01_Suit\\Skin1\\Ready2.png"
+  },
+  {
+    "role": 0,
+    "roleName": "西装男",
+    "skin": 0,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\01_Suit.png",
+    "rect": [
+      1435,
+      83,
+      164,
+      249
+    ],
+    "pivot": [
+      0.47865853658536583,
+      0.015
+    ],
+    "ppu": 155.88235294117646,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\01_Suit\\Skin1\\Ready3.png"
+  },
+  {
+    "role": 0,
+    "roleName": "西装男",
+    "skin": 1,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\01_Suit.png",
+    "rect": [
+      84,
+      354,
+      153,
+      272
+    ],
+    "pivot": [
+      0.48366013071895425,
+      0.015
+    ],
+    "ppu": 160.0,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\01_Suit\\Skin2\\Down.png"
+  },
+  {
+    "role": 0,
+    "roleName": "西装男",
+    "skin": 1,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\01_Suit.png",
+    "rect": [
+      304,
+      358,
+      141,
+      267
+    ],
+    "pivot": [
+      0.5141843971631206,
+      0.015
+    ],
+    "ppu": 160.0,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\01_Suit\\Skin2\\Up.png"
+  },
+  {
+    "role": 0,
+    "roleName": "西装男",
+    "skin": 1,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\01_Suit.png",
+    "rect": [
+      541,
+      361,
+      116,
+      266
+    ],
+    "pivot": [
+      0.6896551724137931,
+      0.015
+    ],
+    "ppu": 160.0,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\01_Suit\\Skin2\\Left.png"
+  },
+  {
+    "role": 0,
+    "roleName": "西装男",
+    "skin": 1,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\01_Suit.png",
+    "rect": [
+      764,
+      356,
+      119,
+      271
+    ],
+    "pivot": [
+      0.2689075630252101,
+      0.015
+    ],
+    "ppu": 160.0,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\01_Suit\\Skin2\\Right.png"
+  },
+  {
+    "role": 0,
+    "roleName": "西装男",
+    "skin": 1,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\01_Suit.png",
+    "rect": [
+      982,
+      374,
+      155,
+      252
+    ],
+    "pivot": [
+      0.4967741935483871,
+      0.015
+    ],
+    "ppu": 160.0,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\01_Suit\\Skin2\\Ready1.png"
+  },
+  {
+    "role": 0,
+    "roleName": "西装男",
+    "skin": 1,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\01_Suit.png",
+    "rect": [
+      1190,
+      375,
+      183,
+      251
+    ],
+    "pivot": [
+      0.49453551912568305,
+      0.015
+    ],
+    "ppu": 160.0,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\01_Suit\\Skin2\\Ready2.png"
+  },
+  {
+    "role": 0,
+    "roleName": "西装男",
+    "skin": 1,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\01_Suit.png",
+    "rect": [
+      1430,
+      377,
+      174,
+      248
+    ],
+    "pivot": [
+      0.5,
+      0.015
+    ],
+    "ppu": 160.0,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\01_Suit\\Skin2\\Ready3.png"
+  },
+  {
+    "role": 0,
+    "roleName": "西装男",
+    "skin": 2,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\01_Suit.png",
+    "rect": [
+      79,
+      650,
+      160,
+      259
+    ],
+    "pivot": [
+      0.490625,
+      0.015
+    ],
+    "ppu": 152.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\01_Suit\\Skin3\\Down.png"
+  },
+  {
+    "role": 0,
+    "roleName": "西装男",
+    "skin": 2,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\01_Suit.png",
+    "rect": [
+      304,
+      650,
+      143,
+      257
+    ],
+    "pivot": [
+      0.5,
+      0.015
+    ],
+    "ppu": 152.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\01_Suit\\Skin3\\Up.png"
+  },
+  {
+    "role": 0,
+    "roleName": "西装男",
+    "skin": 2,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\01_Suit.png",
+    "rect": [
+      546,
+      649,
+      114,
+      263
+    ],
+    "pivot": [
+      0.6798245614035088,
+      0.015
+    ],
+    "ppu": 152.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\01_Suit\\Skin3\\Left.png"
+  },
+  {
+    "role": 0,
+    "roleName": "西装男",
+    "skin": 2,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\01_Suit.png",
+    "rect": [
+      758,
+      649,
+      120,
+      263
+    ],
+    "pivot": [
+      0.30416666666666664,
+      0.015
+    ],
+    "ppu": 152.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\01_Suit\\Skin3\\Right.png"
+  },
+  {
+    "role": 0,
+    "roleName": "西装男",
+    "skin": 2,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\01_Suit.png",
+    "rect": [
+      981,
+      664,
+      166,
+      245
+    ],
+    "pivot": [
+      0.4879518072289157,
+      0.015
+    ],
+    "ppu": 152.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\01_Suit\\Skin3\\Ready1.png"
+  },
+  {
+    "role": 0,
+    "roleName": "西装男",
+    "skin": 2,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\01_Suit.png",
+    "rect": [
+      1194,
+      666,
+      191,
+      246
+    ],
+    "pivot": [
+      0.7853403141361257,
+      0.015
+    ],
+    "ppu": 152.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\01_Suit\\Skin3\\Ready2.png"
+  },
+  {
+    "role": 0,
+    "roleName": "西装男",
+    "skin": 2,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\01_Suit.png",
+    "rect": [
+      1428,
+      663,
+      184,
+      244
+    ],
+    "pivot": [
+      0.48097826086956524,
+      0.015
+    ],
+    "ppu": 152.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\01_Suit\\Skin3\\Ready3.png"
+  },
+  {
+    "role": 1,
+    "roleName": "肌肉男",
+    "skin": 0,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\02_Muscle.png",
+    "rect": [
+      96,
+      86,
+      155,
+      241
+    ],
+    "pivot": [
+      0.49032258064516127,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\02_Muscle\\Skin1\\Down.png"
+  },
+  {
+    "role": 1,
+    "roleName": "肌肉男",
+    "skin": 0,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\02_Muscle.png",
+    "rect": [
+      269,
+      86,
+      166,
+      240
+    ],
+    "pivot": [
+      0.49698795180722893,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\02_Muscle\\Skin1\\Up.png"
+  },
+  {
+    "role": 1,
+    "roleName": "肌肉男",
+    "skin": 0,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\02_Muscle.png",
+    "rect": [
+      508,
+      83,
+      120,
+      247
+    ],
+    "pivot": [
+      0.5125,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\02_Muscle\\Skin1\\Left.png"
+  },
+  {
+    "role": 1,
+    "roleName": "肌肉男",
+    "skin": 0,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\02_Muscle.png",
+    "rect": [
+      705,
+      83,
+      121,
+      247
+    ],
+    "pivot": [
+      0.2975206611570248,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\02_Muscle\\Skin1\\Right.png"
+  },
+  {
+    "role": 1,
+    "roleName": "肌肉男",
+    "skin": 0,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\02_Muscle.png",
+    "rect": [
+      886,
+      90,
+      179,
+      237
+    ],
+    "pivot": [
+      0.4860335195530726,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\02_Muscle\\Skin1\\Ready1.png"
+  },
+  {
+    "role": 1,
+    "roleName": "肌肉男",
+    "skin": 0,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\02_Muscle.png",
+    "rect": [
+      1103,
+      89,
+      202,
+      237
+    ],
+    "pivot": [
+      0.452970297029703,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\02_Muscle\\Skin1\\Ready2.png"
+  },
+  {
+    "role": 1,
+    "roleName": "肌肉男",
+    "skin": 0,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\02_Muscle.png",
+    "rect": [
+      1310,
+      89,
+      211,
+      238
+    ],
+    "pivot": [
+      0.42417061611374407,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\02_Muscle\\Skin1\\Ready3.png"
+  },
+  {
+    "role": 1,
+    "roleName": "肌肉男",
+    "skin": 1,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\02_Muscle.png",
+    "rect": [
+      96,
+      392,
+      155,
+      241
+    ],
+    "pivot": [
+      0.4935483870967742,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\02_Muscle\\Skin2\\Down.png"
+  },
+  {
+    "role": 1,
+    "roleName": "肌肉男",
+    "skin": 1,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\02_Muscle.png",
+    "rect": [
+      269,
+      388,
+      166,
+      241
+    ],
+    "pivot": [
+      0.49698795180722893,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\02_Muscle\\Skin2\\Up.png"
+  },
+  {
+    "role": 1,
+    "roleName": "肌肉男",
+    "skin": 1,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\02_Muscle.png",
+    "rect": [
+      509,
+      388,
+      119,
+      247
+    ],
+    "pivot": [
+      0.5,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\02_Muscle\\Skin2\\Left.png"
+  },
+  {
+    "role": 1,
+    "roleName": "肌肉男",
+    "skin": 1,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\02_Muscle.png",
+    "rect": [
+      705,
+      388,
+      119,
+      247
+    ],
+    "pivot": [
+      0.29831932773109243,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\02_Muscle\\Skin2\\Right.png"
+  },
+  {
+    "role": 1,
+    "roleName": "肌肉男",
+    "skin": 1,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\02_Muscle.png",
+    "rect": [
+      886,
+      398,
+      179,
+      235
+    ],
+    "pivot": [
+      0.4860335195530726,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\02_Muscle\\Skin2\\Ready1.png"
+  },
+  {
+    "role": 1,
+    "roleName": "肌肉男",
+    "skin": 1,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\02_Muscle.png",
+    "rect": [
+      1103,
+      395,
+      202,
+      237
+    ],
+    "pivot": [
+      0.452970297029703,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\02_Muscle\\Skin2\\Ready2.png"
+  },
+  {
+    "role": 1,
+    "roleName": "肌肉男",
+    "skin": 1,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\02_Muscle.png",
+    "rect": [
+      1310,
+      396,
+      211,
+      237
+    ],
+    "pivot": [
+      0.42417061611374407,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\02_Muscle\\Skin2\\Ready3.png"
+  },
+  {
+    "role": 1,
+    "roleName": "肌肉男",
+    "skin": 2,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\02_Muscle.png",
+    "rect": [
+      97,
+      695,
+      153,
+      242
+    ],
+    "pivot": [
+      0.4934640522875817,
+      0.015
+    ],
+    "ppu": 142.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\02_Muscle\\Skin3\\Down.png"
+  },
+  {
+    "role": 1,
+    "roleName": "肌肉男",
+    "skin": 2,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\02_Muscle.png",
+    "rect": [
+      269,
+      693,
+      166,
+      243
+    ],
+    "pivot": [
+      0.49698795180722893,
+      0.015
+    ],
+    "ppu": 142.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\02_Muscle\\Skin3\\Up.png"
+  },
+  {
+    "role": 1,
+    "roleName": "肌肉男",
+    "skin": 2,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\02_Muscle.png",
+    "rect": [
+      508,
+      693,
+      120,
+      249
+    ],
+    "pivot": [
+      0.5125,
+      0.015
+    ],
+    "ppu": 142.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\02_Muscle\\Skin3\\Left.png"
+  },
+  {
+    "role": 1,
+    "roleName": "肌肉男",
+    "skin": 2,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\02_Muscle.png",
+    "rect": [
+      705,
+      693,
+      120,
+      249
+    ],
+    "pivot": [
+      0.29583333333333334,
+      0.015
+    ],
+    "ppu": 142.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\02_Muscle\\Skin3\\Right.png"
+  },
+  {
+    "role": 1,
+    "roleName": "肌肉男",
+    "skin": 2,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\02_Muscle.png",
+    "rect": [
+      886,
+      703,
+      180,
+      236
+    ],
+    "pivot": [
+      0.48055555555555557,
+      0.015
+    ],
+    "ppu": 142.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\02_Muscle\\Skin3\\Ready1.png"
+  },
+  {
+    "role": 1,
+    "roleName": "肌肉男",
+    "skin": 2,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\02_Muscle.png",
+    "rect": [
+      1103,
+      701,
+      202,
+      238
+    ],
+    "pivot": [
+      0.452970297029703,
+      0.015
+    ],
+    "ppu": 142.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\02_Muscle\\Skin3\\Ready2.png"
+  },
+  {
+    "role": 1,
+    "roleName": "肌肉男",
+    "skin": 2,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\02_Muscle.png",
+    "rect": [
+      1310,
+      701,
+      210,
+      238
+    ],
+    "pivot": [
+      0.4261904761904762,
+      0.015
+    ],
+    "ppu": 142.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\02_Muscle\\Skin3\\Ready3.png"
+  },
+  {
+    "role": 2,
+    "roleName": "红发女",
+    "skin": 0,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\03_RedHair.png",
+    "rect": [
+      104,
+      64,
+      132,
+      254
+    ],
+    "pivot": [
+      0.42803030303030304,
+      0.015
+    ],
+    "ppu": 149.41176470588235,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\03_RedHair\\Skin1\\Down.png"
+  },
+  {
+    "role": 2,
+    "roleName": "红发女",
+    "skin": 0,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\03_RedHair.png",
+    "rect": [
+      302,
+      65,
+      115,
+      250
+    ],
+    "pivot": [
+      0.4956521739130435,
+      0.015
+    ],
+    "ppu": 149.41176470588235,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\03_RedHair\\Skin1\\Up.png"
+  },
+  {
+    "role": 2,
+    "roleName": "红发女",
+    "skin": 0,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\03_RedHair.png",
+    "rect": [
+      481,
+      65,
+      137,
+      258
+    ],
+    "pivot": [
+      0.4306569343065693,
+      0.015
+    ],
+    "ppu": 149.41176470588235,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\03_RedHair\\Skin1\\Left.png"
+  },
+  {
+    "role": 2,
+    "roleName": "红发女",
+    "skin": 0,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\03_RedHair.png",
+    "rect": [
+      680,
+      64,
+      160,
+      259
+    ],
+    "pivot": [
+      0.55,
+      0.015
+    ],
+    "ppu": 149.41176470588235,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\03_RedHair\\Skin1\\Right.png"
+  },
+  {
+    "role": 2,
+    "roleName": "红发女",
+    "skin": 0,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\03_RedHair.png",
+    "rect": [
+      889,
+      71,
+      149,
+      246
+    ],
+    "pivot": [
+      0.5536912751677853,
+      0.015
+    ],
+    "ppu": 149.41176470588235,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\03_RedHair\\Skin1\\Ready1.png"
+  },
+  {
+    "role": 2,
+    "roleName": "红发女",
+    "skin": 0,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\03_RedHair.png",
+    "rect": [
+      1112,
+      66,
+      153,
+      253
+    ],
+    "pivot": [
+      0.477124183006536,
+      0.015
+    ],
+    "ppu": 149.41176470588235,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\03_RedHair\\Skin1\\Ready2.png"
+  },
+  {
+    "role": 2,
+    "roleName": "红发女",
+    "skin": 0,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\03_RedHair.png",
+    "rect": [
+      1320,
+      67,
+      201,
+      252
+    ],
+    "pivot": [
+      0.3756218905472637,
+      0.015
+    ],
+    "ppu": 149.41176470588235,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\03_RedHair\\Skin1\\Ready3.png"
+  },
+  {
+    "role": 2,
+    "roleName": "红发女",
+    "skin": 1,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\03_RedHair.png",
+    "rect": [
+      104,
+      369,
+      132,
+      258
+    ],
+    "pivot": [
+      0.42424242424242425,
+      0.015
+    ],
+    "ppu": 151.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\03_RedHair\\Skin2\\Down.png"
+  },
+  {
+    "role": 2,
+    "roleName": "红发女",
+    "skin": 1,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\03_RedHair.png",
+    "rect": [
+      301,
+      375,
+      115,
+      251
+    ],
+    "pivot": [
+      0.5043478260869565,
+      0.015
+    ],
+    "ppu": 151.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\03_RedHair\\Skin2\\Up.png"
+  },
+  {
+    "role": 2,
+    "roleName": "红发女",
+    "skin": 1,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\03_RedHair.png",
+    "rect": [
+      482,
+      375,
+      136,
+      260
+    ],
+    "pivot": [
+      0.4264705882352941,
+      0.015
+    ],
+    "ppu": 151.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\03_RedHair\\Skin2\\Left.png"
+  },
+  {
+    "role": 2,
+    "roleName": "红发女",
+    "skin": 1,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\03_RedHair.png",
+    "rect": [
+      679,
+      373,
+      161,
+      262
+    ],
+    "pivot": [
+      0.5527950310559007,
+      0.015
+    ],
+    "ppu": 151.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\03_RedHair\\Skin2\\Right.png"
+  },
+  {
+    "role": 2,
+    "roleName": "红发女",
+    "skin": 1,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\03_RedHair.png",
+    "rect": [
+      888,
+      382,
+      150,
+      246
+    ],
+    "pivot": [
+      0.55,
+      0.015
+    ],
+    "ppu": 151.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\03_RedHair\\Skin2\\Ready1.png"
+  },
+  {
+    "role": 2,
+    "roleName": "红发女",
+    "skin": 1,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\03_RedHair.png",
+    "rect": [
+      1111,
+      376,
+      154,
+      253
+    ],
+    "pivot": [
+      0.4805194805194805,
+      0.015
+    ],
+    "ppu": 151.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\03_RedHair\\Skin2\\Ready2.png"
+  },
+  {
+    "role": 2,
+    "roleName": "红发女",
+    "skin": 1,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\03_RedHair.png",
+    "rect": [
+      1319,
+      376,
+      201,
+      255
+    ],
+    "pivot": [
+      0.3781094527363184,
+      0.015
+    ],
+    "ppu": 151.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\03_RedHair\\Skin2\\Ready3.png"
+  },
+  {
+    "role": 2,
+    "roleName": "红发女",
+    "skin": 2,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\03_RedHair.png",
+    "rect": [
+      104,
+      681,
+      132,
+      259
+    ],
+    "pivot": [
+      0.42424242424242425,
+      0.015
+    ],
+    "ppu": 152.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\03_RedHair\\Skin3\\Down.png"
+  },
+  {
+    "role": 2,
+    "roleName": "红发女",
+    "skin": 2,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\03_RedHair.png",
+    "rect": [
+      301,
+      686,
+      116,
+      252
+    ],
+    "pivot": [
+      0.4956896551724138,
+      0.015
+    ],
+    "ppu": 152.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\03_RedHair\\Skin3\\Up.png"
+  },
+  {
+    "role": 2,
+    "roleName": "红发女",
+    "skin": 2,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\03_RedHair.png",
+    "rect": [
+      481,
+      686,
+      137,
+      261
+    ],
+    "pivot": [
+      0.4306569343065693,
+      0.015
+    ],
+    "ppu": 152.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\03_RedHair\\Skin3\\Left.png"
+  },
+  {
+    "role": 2,
+    "roleName": "红发女",
+    "skin": 2,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\03_RedHair.png",
+    "rect": [
+      676,
+      684,
+      162,
+      263
+    ],
+    "pivot": [
+      0.5648148148148148,
+      0.015
+    ],
+    "ppu": 152.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\03_RedHair\\Skin3\\Right.png"
+  },
+  {
+    "role": 2,
+    "roleName": "红发女",
+    "skin": 2,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\03_RedHair.png",
+    "rect": [
+      888,
+      693,
+      150,
+      246
+    ],
+    "pivot": [
+      0.55,
+      0.015
+    ],
+    "ppu": 152.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\03_RedHair\\Skin3\\Ready1.png"
+  },
+  {
+    "role": 2,
+    "roleName": "红发女",
+    "skin": 2,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\03_RedHair.png",
+    "rect": [
+      1111,
+      688,
+      154,
+      255
+    ],
+    "pivot": [
+      0.4772727272727273,
+      0.015
+    ],
+    "ppu": 152.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\03_RedHair\\Skin3\\Ready2.png"
+  },
+  {
+    "role": 2,
+    "roleName": "红发女",
+    "skin": 2,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\03_RedHair.png",
+    "rect": [
+      1319,
+      688,
+      201,
+      256
+    ],
+    "pivot": [
+      0.3781094527363184,
+      0.015
+    ],
+    "ppu": 152.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\03_RedHair\\Skin3\\Ready3.png"
+  },
+  {
+    "role": 3,
+    "roleName": "战术警察",
+    "skin": 0,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\04_Police.png",
+    "rect": [
+      98,
+      91,
+      129,
+      238
+    ],
+    "pivot": [
+      0.49612403100775193,
+      0.015
+    ],
+    "ppu": 140.0,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\04_Police\\Skin1\\Down.png"
+  },
+  {
+    "role": 3,
+    "roleName": "战术警察",
+    "skin": 0,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\04_Police.png",
+    "rect": [
+      282,
+      91,
+      131,
+      238
+    ],
+    "pivot": [
+      0.4961832061068702,
+      0.015
+    ],
+    "ppu": 140.0,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\04_Police\\Skin1\\Up.png"
+  },
+  {
+    "role": 3,
+    "roleName": "战术警察",
+    "skin": 0,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\04_Police.png",
+    "rect": [
+      482,
+      91,
+      125,
+      242
+    ],
+    "pivot": [
+      0.496,
+      0.015
+    ],
+    "ppu": 140.0,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\04_Police\\Skin1\\Left.png"
+  },
+  {
+    "role": 3,
+    "roleName": "战术警察",
+    "skin": 0,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\04_Police.png",
+    "rect": [
+      680,
+      91,
+      126,
+      242
+    ],
+    "pivot": [
+      0.46825396825396826,
+      0.015
+    ],
+    "ppu": 140.0,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\04_Police\\Skin1\\Right.png"
+  },
+  {
+    "role": 3,
+    "roleName": "战术警察",
+    "skin": 0,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\04_Police.png",
+    "rect": [
+      870,
+      93,
+      157,
+      238
+    ],
+    "pivot": [
+      0.48089171974522293,
+      0.015
+    ],
+    "ppu": 140.0,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\04_Police\\Skin1\\Ready1.png"
+  },
+  {
+    "role": 3,
+    "roleName": "战术警察",
+    "skin": 0,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\04_Police.png",
+    "rect": [
+      1086,
+      91,
+      186,
+      238
+    ],
+    "pivot": [
+      0.49193548387096775,
+      0.015
+    ],
+    "ppu": 140.0,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\04_Police\\Skin1\\Ready2.png"
+  },
+  {
+    "role": 3,
+    "roleName": "战术警察",
+    "skin": 0,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\04_Police.png",
+    "rect": [
+      1336,
+      87,
+      185,
+      243
+    ],
+    "pivot": [
+      0.3945945945945946,
+      0.015
+    ],
+    "ppu": 140.0,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\04_Police\\Skin1\\Ready3.png"
+  },
+  {
+    "role": 3,
+    "roleName": "战术警察",
+    "skin": 1,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\04_Police.png",
+    "rect": [
+      98,
+      397,
+      129,
+      241
+    ],
+    "pivot": [
+      0.49612403100775193,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\04_Police\\Skin2\\Down.png"
+  },
+  {
+    "role": 3,
+    "roleName": "战术警察",
+    "skin": 1,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\04_Police.png",
+    "rect": [
+      283,
+      397,
+      130,
+      241
+    ],
+    "pivot": [
+      0.49230769230769234,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\04_Police\\Skin2\\Up.png"
+  },
+  {
+    "role": 3,
+    "roleName": "战术警察",
+    "skin": 1,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\04_Police.png",
+    "rect": [
+      482,
+      399,
+      124,
+      244
+    ],
+    "pivot": [
+      0.5040322580645161,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\04_Police\\Skin2\\Left.png"
+  },
+  {
+    "role": 3,
+    "roleName": "战术警察",
+    "skin": 1,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\04_Police.png",
+    "rect": [
+      680,
+      398,
+      125,
+      245
+    ],
+    "pivot": [
+      0.472,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\04_Police\\Skin2\\Right.png"
+  },
+  {
+    "role": 3,
+    "roleName": "战术警察",
+    "skin": 1,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\04_Police.png",
+    "rect": [
+      871,
+      401,
+      156,
+      239
+    ],
+    "pivot": [
+      0.4775641025641026,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\04_Police\\Skin2\\Ready1.png"
+  },
+  {
+    "role": 3,
+    "roleName": "战术警察",
+    "skin": 1,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\04_Police.png",
+    "rect": [
+      1087,
+      400,
+      186,
+      239
+    ],
+    "pivot": [
+      0.48655913978494625,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\04_Police\\Skin2\\Ready2.png"
+  },
+  {
+    "role": 3,
+    "roleName": "战术警察",
+    "skin": 1,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\04_Police.png",
+    "rect": [
+      1335,
+      397,
+      185,
+      243
+    ],
+    "pivot": [
+      0.4,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\04_Police\\Skin2\\Ready3.png"
+  },
+  {
+    "role": 3,
+    "roleName": "战术警察",
+    "skin": 2,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\04_Police.png",
+    "rect": [
+      99,
+      707,
+      128,
+      241
+    ],
+    "pivot": [
+      0.4921875,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\04_Police\\Skin3\\Down.png"
+  },
+  {
+    "role": 3,
+    "roleName": "战术警察",
+    "skin": 2,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\04_Police.png",
+    "rect": [
+      283,
+      706,
+      130,
+      241
+    ],
+    "pivot": [
+      0.49615384615384617,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\04_Police\\Skin3\\Up.png"
+  },
+  {
+    "role": 3,
+    "roleName": "战术警察",
+    "skin": 2,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\04_Police.png",
+    "rect": [
+      482,
+      707,
+      124,
+      247
+    ],
+    "pivot": [
+      0.5080645161290323,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\04_Police\\Skin3\\Left.png"
+  },
+  {
+    "role": 3,
+    "roleName": "战术警察",
+    "skin": 2,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\04_Police.png",
+    "rect": [
+      680,
+      706,
+      125,
+      248
+    ],
+    "pivot": [
+      0.468,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\04_Police\\Skin3\\Right.png"
+  },
+  {
+    "role": 3,
+    "roleName": "战术警察",
+    "skin": 2,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\04_Police.png",
+    "rect": [
+      871,
+      708,
+      156,
+      242
+    ],
+    "pivot": [
+      0.4775641025641026,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\04_Police\\Skin3\\Ready1.png"
+  },
+  {
+    "role": 3,
+    "roleName": "战术警察",
+    "skin": 2,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\04_Police.png",
+    "rect": [
+      1087,
+      709,
+      186,
+      239
+    ],
+    "pivot": [
+      0.48655913978494625,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\04_Police\\Skin3\\Ready2.png"
+  },
+  {
+    "role": 3,
+    "roleName": "战术警察",
+    "skin": 2,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\04_Police.png",
+    "rect": [
+      1336,
+      706,
+      185,
+      244
+    ],
+    "pivot": [
+      0.3945945945945946,
+      0.015
+    ],
+    "ppu": 141.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\04_Police\\Skin3\\Ready3.png"
+  },
+  {
+    "role": 4,
+    "roleName": "工地工人",
+    "skin": 0,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\05_Worker_Replacement.png",
+    "rect": [
+      38,
+      14,
+      170,
+      326
+    ],
+    "pivot": [
+      0.4823529411764706,
+      0.015
+    ],
+    "ppu": 191.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\05_Worker\\Skin1\\Down.png"
+  },
+  {
+    "role": 4,
+    "roleName": "工地工人",
+    "skin": 0,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\05_Worker_Replacement.png",
+    "rect": [
+      250,
+      14,
+      167,
+      327
+    ],
+    "pivot": [
+      0.4940119760479042,
+      0.015
+    ],
+    "ppu": 191.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\05_Worker\\Skin1\\Up.png"
+  },
+  {
+    "role": 4,
+    "roleName": "工地工人",
+    "skin": 0,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\05_Worker_Replacement.png",
+    "rect": [
+      455,
+      19,
+      146,
+      326
+    ],
+    "pivot": [
+      0.5136986301369864,
+      0.015
+    ],
+    "ppu": 191.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\05_Worker\\Skin1\\Left.png"
+  },
+  {
+    "role": 4,
+    "roleName": "工地工人",
+    "skin": 0,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\05_Worker_Replacement.png",
+    "rect": [
+      662,
+      14,
+      151,
+      330
+    ],
+    "pivot": [
+      0.4470198675496689,
+      0.015
+    ],
+    "ppu": 191.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\05_Worker\\Skin1\\Right.png"
+  },
+  {
+    "role": 4,
+    "roleName": "工地工人",
+    "skin": 0,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\05_Worker_Replacement.png",
+    "rect": [
+      849,
+      23,
+      198,
+      317
+    ],
+    "pivot": [
+      0.49747474747474746,
+      0.015
+    ],
+    "ppu": 191.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\05_Worker\\Skin1\\Ready1.png"
+  },
+  {
+    "role": 4,
+    "roleName": "工地工人",
+    "skin": 0,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\05_Worker_Replacement.png",
+    "rect": [
+      1070,
+      22,
+      212,
+      318
+    ],
+    "pivot": [
+      0.5165094339622641,
+      0.015
+    ],
+    "ppu": 191.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\05_Worker\\Skin1\\Ready2.png"
+  },
+  {
+    "role": 4,
+    "roleName": "工地工人",
+    "skin": 0,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\05_Worker_Replacement.png",
+    "rect": [
+      1301,
+      22,
+      227,
+      319
+    ],
+    "pivot": [
+      0.42951541850220265,
+      0.015
+    ],
+    "ppu": 191.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\05_Worker\\Skin1\\Ready3.png"
+  },
+  {
+    "role": 4,
+    "roleName": "工地工人",
+    "skin": 1,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\05_Worker_Replacement.png",
+    "rect": [
+      38,
+      353,
+      170,
+      326
+    ],
+    "pivot": [
+      0.4823529411764706,
+      0.015
+    ],
+    "ppu": 191.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\05_Worker\\Skin2\\Down.png"
+  },
+  {
+    "role": 4,
+    "roleName": "工地工人",
+    "skin": 1,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\05_Worker_Replacement.png",
+    "rect": [
+      251,
+      353,
+      166,
+      328
+    ],
+    "pivot": [
+      0.49096385542168675,
+      0.015
+    ],
+    "ppu": 191.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\05_Worker\\Skin2\\Up.png"
+  },
+  {
+    "role": 4,
+    "roleName": "工地工人",
+    "skin": 1,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\05_Worker_Replacement.png",
+    "rect": [
+      455,
+      356,
+      146,
+      329
+    ],
+    "pivot": [
+      0.5136986301369864,
+      0.015
+    ],
+    "ppu": 191.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\05_Worker\\Skin2\\Left.png"
+  },
+  {
+    "role": 4,
+    "roleName": "工地工人",
+    "skin": 1,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\05_Worker_Replacement.png",
+    "rect": [
+      661,
+      353,
+      152,
+      331
+    ],
+    "pivot": [
+      0.45394736842105265,
+      0.015
+    ],
+    "ppu": 191.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\05_Worker\\Skin2\\Right.png"
+  },
+  {
+    "role": 4,
+    "roleName": "工地工人",
+    "skin": 1,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\05_Worker_Replacement.png",
+    "rect": [
+      850,
+      363,
+      197,
+      317
+    ],
+    "pivot": [
+      0.4949238578680203,
+      0.015
+    ],
+    "ppu": 191.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\05_Worker\\Skin2\\Ready1.png"
+  },
+  {
+    "role": 4,
+    "roleName": "工地工人",
+    "skin": 1,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\05_Worker_Replacement.png",
+    "rect": [
+      1070,
+      362,
+      212,
+      318
+    ],
+    "pivot": [
+      0.5141509433962265,
+      0.015
+    ],
+    "ppu": 191.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\05_Worker\\Skin2\\Ready2.png"
+  },
+  {
+    "role": 4,
+    "roleName": "工地工人",
+    "skin": 1,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\05_Worker_Replacement.png",
+    "rect": [
+      1301,
+      361,
+      227,
+      319
+    ],
+    "pivot": [
+      0.42951541850220265,
+      0.015
+    ],
+    "ppu": 191.76470588235296,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\05_Worker\\Skin2\\Ready3.png"
+  },
+  {
+    "role": 4,
+    "roleName": "工地工人",
+    "skin": 2,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\05_Worker_Replacement.png",
+    "rect": [
+      38,
+      693,
+      170,
+      327
+    ],
+    "pivot": [
+      0.4823529411764706,
+      0.015
+    ],
+    "ppu": 192.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\05_Worker\\Skin3\\Down.png"
+  },
+  {
+    "role": 4,
+    "roleName": "工地工人",
+    "skin": 2,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\05_Worker_Replacement.png",
+    "rect": [
+      250,
+      693,
+      167,
+      328
+    ],
+    "pivot": [
+      0.4940119760479042,
+      0.015
+    ],
+    "ppu": 192.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\05_Worker\\Skin3\\Up.png"
+  },
+  {
+    "role": 4,
+    "roleName": "工地工人",
+    "skin": 2,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\05_Worker_Replacement.png",
+    "rect": [
+      455,
+      696,
+      146,
+      328
+    ],
+    "pivot": [
+      0.5102739726027398,
+      0.015
+    ],
+    "ppu": 192.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\05_Worker\\Skin3\\Left.png"
+  },
+  {
+    "role": 4,
+    "roleName": "工地工人",
+    "skin": 2,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\05_Worker_Replacement.png",
+    "rect": [
+      661,
+      694,
+      152,
+      330
+    ],
+    "pivot": [
+      0.4440789473684211,
+      0.015
+    ],
+    "ppu": 192.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\05_Worker\\Skin3\\Right.png"
+  },
+  {
+    "role": 4,
+    "roleName": "工地工人",
+    "skin": 2,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\05_Worker_Replacement.png",
+    "rect": [
+      849,
+      703,
+      198,
+      317
+    ],
+    "pivot": [
+      0.49747474747474746,
+      0.015
+    ],
+    "ppu": 192.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\05_Worker\\Skin3\\Ready1.png"
+  },
+  {
+    "role": 4,
+    "roleName": "工地工人",
+    "skin": 2,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\05_Worker_Replacement.png",
+    "rect": [
+      1071,
+      702,
+      212,
+      318
+    ],
+    "pivot": [
+      0.5094339622641509,
+      0.015
+    ],
+    "ppu": 192.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\05_Worker\\Skin3\\Ready2.png"
+  },
+  {
+    "role": 4,
+    "roleName": "工地工人",
+    "skin": 2,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\05_Worker_Replacement.png",
+    "rect": [
+      1299,
+      701,
+      229,
+      318
+    ],
+    "pivot": [
+      0.4279475982532751,
+      0.015
+    ],
+    "ppu": 192.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\05_Worker\\Skin3\\Ready3.png"
+  },
+  {
+    "role": 5,
+    "roleName": "厨师",
+    "skin": 0,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\06_Chef.png",
+    "rect": [
+      52,
+      12,
+      162,
+      314
+    ],
+    "pivot": [
+      0.49691358024691357,
+      0.015
+    ],
+    "ppu": 184.7058823529412,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\06_Chef\\Skin1\\Down.png"
+  },
+  {
+    "role": 5,
+    "roleName": "厨师",
+    "skin": 0,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\06_Chef.png",
+    "rect": [
+      258,
+      13,
+      161,
+      314
+    ],
+    "pivot": [
+      0.5,
+      0.015
+    ],
+    "ppu": 184.7058823529412,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\06_Chef\\Skin1\\Up.png"
+  },
+  {
+    "role": 5,
+    "roleName": "厨师",
+    "skin": 0,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\06_Chef.png",
+    "rect": [
+      475,
+      12,
+      140,
+      319
+    ],
+    "pivot": [
+      0.5428571428571428,
+      0.015
+    ],
+    "ppu": 184.7058823529412,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\06_Chef\\Skin1\\Left.png"
+  },
+  {
+    "role": 5,
+    "roleName": "厨师",
+    "skin": 0,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\06_Chef.png",
+    "rect": [
+      667,
+      12,
+      135,
+      319
+    ],
+    "pivot": [
+      0.45925925925925926,
+      0.015
+    ],
+    "ppu": 184.7058823529412,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\06_Chef\\Skin1\\Right.png"
+  },
+  {
+    "role": 5,
+    "roleName": "厨师",
+    "skin": 0,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\06_Chef.png",
+    "rect": [
+      842,
+      15,
+      195,
+      313
+    ],
+    "pivot": [
+      0.46923076923076923,
+      0.015
+    ],
+    "ppu": 184.7058823529412,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\06_Chef\\Skin1\\Ready1.png"
+  },
+  {
+    "role": 5,
+    "roleName": "厨师",
+    "skin": 0,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\06_Chef.png",
+    "rect": [
+      1079,
+      14,
+      229,
+      314
+    ],
+    "pivot": [
+      0.4366812227074236,
+      0.015
+    ],
+    "ppu": 184.7058823529412,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\06_Chef\\Skin1\\Ready2.png"
+  },
+  {
+    "role": 5,
+    "roleName": "厨师",
+    "skin": 0,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\06_Chef.png",
+    "rect": [
+      1308,
+      14,
+      211,
+      314
+    ],
+    "pivot": [
+      0.42890995260663506,
+      0.015
+    ],
+    "ppu": 184.7058823529412,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\06_Chef\\Skin1\\Ready3.png"
+  },
+  {
+    "role": 5,
+    "roleName": "厨师",
+    "skin": 1,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\06_Chef.png",
+    "rect": [
+      50,
+      339,
+      161,
+      313
+    ],
+    "pivot": [
+      0.4937888198757764,
+      0.015
+    ],
+    "ppu": 184.11764705882354,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\06_Chef\\Skin2\\Down.png"
+  },
+  {
+    "role": 5,
+    "roleName": "厨师",
+    "skin": 1,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\06_Chef.png",
+    "rect": [
+      258,
+      341,
+      160,
+      312
+    ],
+    "pivot": [
+      0.503125,
+      0.015
+    ],
+    "ppu": 184.11764705882354,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\06_Chef\\Skin2\\Up.png"
+  },
+  {
+    "role": 5,
+    "roleName": "厨师",
+    "skin": 1,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\06_Chef.png",
+    "rect": [
+      479,
+      341,
+      136,
+      315
+    ],
+    "pivot": [
+      0.5404411764705882,
+      0.015
+    ],
+    "ppu": 184.11764705882354,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\06_Chef\\Skin2\\Left.png"
+  },
+  {
+    "role": 5,
+    "roleName": "厨师",
+    "skin": 1,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\06_Chef.png",
+    "rect": [
+      668,
+      341,
+      140,
+      315
+    ],
+    "pivot": [
+      0.4392857142857143,
+      0.015
+    ],
+    "ppu": 184.11764705882354,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\06_Chef\\Skin2\\Right.png"
+  },
+  {
+    "role": 5,
+    "roleName": "厨师",
+    "skin": 1,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\06_Chef.png",
+    "rect": [
+      838,
+      340,
+      194,
+      315
+    ],
+    "pivot": [
+      0.4793814432989691,
+      0.015
+    ],
+    "ppu": 184.11764705882354,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\06_Chef\\Skin2\\Ready1.png"
+  },
+  {
+    "role": 5,
+    "roleName": "厨师",
+    "skin": 1,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\06_Chef.png",
+    "rect": [
+      1070,
+      341,
+      238,
+      313
+    ],
+    "pivot": [
+      0.5126050420168067,
+      0.015
+    ],
+    "ppu": 184.11764705882354,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\06_Chef\\Skin2\\Ready2.png"
+  },
+  {
+    "role": 5,
+    "roleName": "厨师",
+    "skin": 1,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\06_Chef.png",
+    "rect": [
+      1308,
+      339,
+      211,
+      316
+    ],
+    "pivot": [
+      0.4265402843601896,
+      0.015
+    ],
+    "ppu": 184.11764705882354,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\06_Chef\\Skin2\\Ready3.png"
+  },
+  {
+    "role": 5,
+    "roleName": "厨师",
+    "skin": 2,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\06_Chef.png",
+    "rect": [
+      49,
+      666,
+      163,
+      324
+    ],
+    "pivot": [
+      0.49693251533742333,
+      0.015
+    ],
+    "ppu": 190.58823529411765,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\06_Chef\\Skin3\\Down.png"
+  },
+  {
+    "role": 5,
+    "roleName": "厨师",
+    "skin": 2,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\06_Chef.png",
+    "rect": [
+      257,
+      667,
+      161,
+      323
+    ],
+    "pivot": [
+      0.4968944099378882,
+      0.015
+    ],
+    "ppu": 190.58823529411765,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\06_Chef\\Skin3\\Up.png"
+  },
+  {
+    "role": 5,
+    "roleName": "厨师",
+    "skin": 2,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\06_Chef.png",
+    "rect": [
+      473,
+      667,
+      141,
+      329
+    ],
+    "pivot": [
+      0.5035460992907801,
+      0.015
+    ],
+    "ppu": 190.58823529411765,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\06_Chef\\Skin3\\Left.png"
+  },
+  {
+    "role": 5,
+    "roleName": "厨师",
+    "skin": 2,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\06_Chef.png",
+    "rect": [
+      665,
+      667,
+      142,
+      327
+    ],
+    "pivot": [
+      0.4507042253521127,
+      0.015
+    ],
+    "ppu": 190.58823529411765,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\06_Chef\\Skin3\\Right.png"
+  },
+  {
+    "role": 5,
+    "roleName": "厨师",
+    "skin": 2,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\06_Chef.png",
+    "rect": [
+      840,
+      667,
+      198,
+      325
+    ],
+    "pivot": [
+      0.4696969696969697,
+      0.015
+    ],
+    "ppu": 190.58823529411765,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\06_Chef\\Skin3\\Ready1.png"
+  },
+  {
+    "role": 5,
+    "roleName": "厨师",
+    "skin": 2,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\06_Chef.png",
+    "rect": [
+      1068,
+      667,
+      240,
+      325
+    ],
+    "pivot": [
+      0.5166666666666667,
+      0.015
+    ],
+    "ppu": 190.58823529411765,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\06_Chef\\Skin3\\Ready2.png"
+  },
+  {
+    "role": 5,
+    "roleName": "厨师",
+    "skin": 2,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\06_Chef.png",
+    "rect": [
+      1308,
+      667,
+      210,
+      325
+    ],
+    "pivot": [
+      0.42857142857142855,
+      0.015
+    ],
+    "ppu": 190.58823529411765,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\06_Chef\\Skin3\\Ready3.png"
+  },
+  {
+    "role": 6,
+    "roleName": "护士",
+    "skin": 0,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\07_Nurse.png",
+    "rect": [
+      53,
+      9,
+      140,
+      318
+    ],
+    "pivot": [
+      0.49642857142857144,
+      0.015
+    ],
+    "ppu": 187.05882352941177,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\07_Nurse\\Skin1\\Down.png"
+  },
+  {
+    "role": 6,
+    "roleName": "护士",
+    "skin": 0,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\07_Nurse.png",
+    "rect": [
+      268,
+      14,
+      142,
+      313
+    ],
+    "pivot": [
+      0.4964788732394366,
+      0.015
+    ],
+    "ppu": 187.05882352941177,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\07_Nurse\\Skin1\\Up.png"
+  },
+  {
+    "role": 6,
+    "roleName": "护士",
+    "skin": 0,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\07_Nurse.png",
+    "rect": [
+      475,
+      15,
+      153,
+      320
+    ],
+    "pivot": [
+      0.4738562091503268,
+      0.015
+    ],
+    "ppu": 187.05882352941177,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\07_Nurse\\Skin1\\Left.png"
+  },
+  {
+    "role": 6,
+    "roleName": "护士",
+    "skin": 0,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\07_Nurse.png",
+    "rect": [
+      675,
+      14,
+      154,
+      320
+    ],
+    "pivot": [
+      0.5162337662337663,
+      0.015
+    ],
+    "ppu": 187.05882352941177,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\07_Nurse\\Skin1\\Right.png"
+  },
+  {
+    "role": 6,
+    "roleName": "护士",
+    "skin": 0,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\07_Nurse.png",
+    "rect": [
+      896,
+      13,
+      157,
+      315
+    ],
+    "pivot": [
+      0.49044585987261147,
+      0.015
+    ],
+    "ppu": 187.05882352941177,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\07_Nurse\\Skin1\\Ready1.png"
+  },
+  {
+    "role": 6,
+    "roleName": "护士",
+    "skin": 0,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\07_Nurse.png",
+    "rect": [
+      1109,
+      14,
+      177,
+      314
+    ],
+    "pivot": [
+      0.4943502824858757,
+      0.015
+    ],
+    "ppu": 187.05882352941177,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\07_Nurse\\Skin1\\Ready2.png"
+  },
+  {
+    "role": 6,
+    "roleName": "护士",
+    "skin": 0,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\07_Nurse.png",
+    "rect": [
+      1321,
+      13,
+      206,
+      315
+    ],
+    "pivot": [
+      0.39563106796116504,
+      0.015
+    ],
+    "ppu": 187.05882352941177,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\07_Nurse\\Skin1\\Ready3.png"
+  },
+  {
+    "role": 6,
+    "roleName": "护士",
+    "skin": 1,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\07_Nurse.png",
+    "rect": [
+      53,
+      346,
+      140,
+      317
+    ],
+    "pivot": [
+      0.49642857142857144,
+      0.015
+    ],
+    "ppu": 186.47058823529412,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\07_Nurse\\Skin2\\Down.png"
+  },
+  {
+    "role": 6,
+    "roleName": "护士",
+    "skin": 1,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\07_Nurse.png",
+    "rect": [
+      267,
+      351,
+      142,
+      311
+    ],
+    "pivot": [
+      0.5,
+      0.015
+    ],
+    "ppu": 186.47058823529412,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\07_Nurse\\Skin2\\Up.png"
+  },
+  {
+    "role": 6,
+    "roleName": "护士",
+    "skin": 1,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\07_Nurse.png",
+    "rect": [
+      474,
+      347,
+      151,
+      323
+    ],
+    "pivot": [
+      0.4867549668874172,
+      0.015
+    ],
+    "ppu": 186.47058823529412,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\07_Nurse\\Skin2\\Left.png"
+  },
+  {
+    "role": 6,
+    "roleName": "护士",
+    "skin": 1,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\07_Nurse.png",
+    "rect": [
+      678,
+      350,
+      154,
+      320
+    ],
+    "pivot": [
+      0.4967532467532468,
+      0.015
+    ],
+    "ppu": 186.47058823529412,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\07_Nurse\\Skin2\\Right.png"
+  },
+  {
+    "role": 6,
+    "roleName": "护士",
+    "skin": 1,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\07_Nurse.png",
+    "rect": [
+      896,
+      349,
+      158,
+      314
+    ],
+    "pivot": [
+      0.48417721518987344,
+      0.015
+    ],
+    "ppu": 186.47058823529412,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\07_Nurse\\Skin2\\Ready1.png"
+  },
+  {
+    "role": 6,
+    "roleName": "护士",
+    "skin": 1,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\07_Nurse.png",
+    "rect": [
+      1108,
+      348,
+      178,
+      316
+    ],
+    "pivot": [
+      0.49719101123595505,
+      0.015
+    ],
+    "ppu": 186.47058823529412,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\07_Nurse\\Skin2\\Ready2.png"
+  },
+  {
+    "role": 6,
+    "roleName": "护士",
+    "skin": 1,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\07_Nurse.png",
+    "rect": [
+      1321,
+      349,
+      206,
+      314
+    ],
+    "pivot": [
+      0.3932038834951456,
+      0.015
+    ],
+    "ppu": 186.47058823529412,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\07_Nurse\\Skin2\\Ready3.png"
+  },
+  {
+    "role": 6,
+    "roleName": "护士",
+    "skin": 2,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\07_Nurse.png",
+    "rect": [
+      53,
+      679,
+      140,
+      317
+    ],
+    "pivot": [
+      0.49642857142857144,
+      0.015
+    ],
+    "ppu": 186.47058823529412,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\07_Nurse\\Skin3\\Down.png"
+  },
+  {
+    "role": 6,
+    "roleName": "护士",
+    "skin": 2,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\07_Nurse.png",
+    "rect": [
+      267,
+      684,
+      141,
+      311
+    ],
+    "pivot": [
+      0.5,
+      0.015
+    ],
+    "ppu": 186.47058823529412,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\07_Nurse\\Skin3\\Up.png"
+  },
+  {
+    "role": 6,
+    "roleName": "护士",
+    "skin": 2,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\07_Nurse.png",
+    "rect": [
+      470,
+      680,
+      159,
+      324
+    ],
+    "pivot": [
+      0.48427672955974843,
+      0.015
+    ],
+    "ppu": 186.47058823529412,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\07_Nurse\\Skin3\\Left.png"
+  },
+  {
+    "role": 6,
+    "roleName": "护士",
+    "skin": 2,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\07_Nurse.png",
+    "rect": [
+      675,
+      682,
+      154,
+      321
+    ],
+    "pivot": [
+      0.5162337662337663,
+      0.015
+    ],
+    "ppu": 186.47058823529412,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\07_Nurse\\Skin3\\Right.png"
+  },
+  {
+    "role": 6,
+    "roleName": "护士",
+    "skin": 2,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\07_Nurse.png",
+    "rect": [
+      896,
+      681,
+      158,
+      315
+    ],
+    "pivot": [
+      0.48417721518987344,
+      0.015
+    ],
+    "ppu": 186.47058823529412,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\07_Nurse\\Skin3\\Ready1.png"
+  },
+  {
+    "role": 6,
+    "roleName": "护士",
+    "skin": 2,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\07_Nurse.png",
+    "rect": [
+      1109,
+      682,
+      177,
+      314
+    ],
+    "pivot": [
+      0.4943502824858757,
+      0.015
+    ],
+    "ppu": 186.47058823529412,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\07_Nurse\\Skin3\\Ready2.png"
+  },
+  {
+    "role": 6,
+    "roleName": "护士",
+    "skin": 2,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\07_Nurse.png",
+    "rect": [
+      1321,
+      681,
+      206,
+      315
+    ],
+    "pivot": [
+      0.39563106796116504,
+      0.015
+    ],
+    "ppu": 186.47058823529412,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\07_Nurse\\Skin3\\Ready3.png"
+  },
+  {
+    "role": 7,
+    "roleName": "军人",
+    "skin": 0,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\08_Soldier.png",
+    "rect": [
+      49,
+      32,
+      164,
+      307
+    ],
+    "pivot": [
+      0.49085365853658536,
+      0.015
+    ],
+    "ppu": 180.58823529411765,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\08_Soldier\\Skin1\\Down.png"
+  },
+  {
+    "role": 7,
+    "roleName": "军人",
+    "skin": 0,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\08_Soldier.png",
+    "rect": [
+      255,
+      30,
+      159,
+      313
+    ],
+    "pivot": [
+      0.48742138364779874,
+      0.015
+    ],
+    "ppu": 180.58823529411765,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\08_Soldier\\Skin1\\Up.png"
+  },
+  {
+    "role": 7,
+    "roleName": "军人",
+    "skin": 0,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\08_Soldier.png",
+    "rect": [
+      452,
+      33,
+      148,
+      316
+    ],
+    "pivot": [
+      0.581081081081081,
+      0.015
+    ],
+    "ppu": 180.58823529411765,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\08_Soldier\\Skin1\\Left.png"
+  },
+  {
+    "role": 7,
+    "roleName": "军人",
+    "skin": 0,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\08_Soldier.png",
+    "rect": [
+      662,
+      33,
+      146,
+      316
+    ],
+    "pivot": [
+      0.410958904109589,
+      0.015
+    ],
+    "ppu": 180.58823529411765,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\08_Soldier\\Skin1\\Right.png"
+  },
+  {
+    "role": 7,
+    "roleName": "军人",
+    "skin": 0,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\08_Soldier.png",
+    "rect": [
+      848,
+      44,
+      191,
+      297
+    ],
+    "pivot": [
+      0.49476439790575916,
+      0.015
+    ],
+    "ppu": 180.58823529411765,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\08_Soldier\\Skin1\\Ready1.png"
+  },
+  {
+    "role": 7,
+    "roleName": "军人",
+    "skin": 0,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\08_Soldier.png",
+    "rect": [
+      1069,
+      45,
+      204,
+      300
+    ],
+    "pivot": [
+      0.5049019607843137,
+      0.015
+    ],
+    "ppu": 180.58823529411765,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\08_Soldier\\Skin1\\Ready2.png"
+  },
+  {
+    "role": 7,
+    "roleName": "军人",
+    "skin": 0,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\08_Soldier.png",
+    "rect": [
+      1299,
+      43,
+      222,
+      303
+    ],
+    "pivot": [
+      0.44144144144144143,
+      0.015
+    ],
+    "ppu": 180.58823529411765,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\08_Soldier\\Skin1\\Ready3.png"
+  },
+  {
+    "role": 7,
+    "roleName": "军人",
+    "skin": 1,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\08_Soldier.png",
+    "rect": [
+      48,
+      360,
+      165,
+      304
+    ],
+    "pivot": [
+      0.4909090909090909,
+      0.015
+    ],
+    "ppu": 178.82352941176472,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\08_Soldier\\Skin2\\Down.png"
+  },
+  {
+    "role": 7,
+    "roleName": "军人",
+    "skin": 1,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\08_Soldier.png",
+    "rect": [
+      256,
+      361,
+      156,
+      305
+    ],
+    "pivot": [
+      0.4807692307692308,
+      0.015
+    ],
+    "ppu": 178.82352941176472,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\08_Soldier\\Skin2\\Up.png"
+  },
+  {
+    "role": 7,
+    "roleName": "军人",
+    "skin": 1,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\08_Soldier.png",
+    "rect": [
+      452,
+      363,
+      149,
+      311
+    ],
+    "pivot": [
+      0.5704697986577181,
+      0.015
+    ],
+    "ppu": 178.82352941176472,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\08_Soldier\\Skin2\\Left.png"
+  },
+  {
+    "role": 7,
+    "roleName": "军人",
+    "skin": 1,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\08_Soldier.png",
+    "rect": [
+      662,
+      361,
+      146,
+      312
+    ],
+    "pivot": [
+      0.4178082191780822,
+      0.015
+    ],
+    "ppu": 178.82352941176472,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\08_Soldier\\Skin2\\Right.png"
+  },
+  {
+    "role": 7,
+    "roleName": "军人",
+    "skin": 1,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\08_Soldier.png",
+    "rect": [
+      847,
+      372,
+      193,
+      294
+    ],
+    "pivot": [
+      0.49740932642487046,
+      0.015
+    ],
+    "ppu": 178.82352941176472,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\08_Soldier\\Skin2\\Ready1.png"
+  },
+  {
+    "role": 7,
+    "roleName": "军人",
+    "skin": 1,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\08_Soldier.png",
+    "rect": [
+      1069,
+      376,
+      208,
+      292
+    ],
+    "pivot": [
+      0.5072115384615384,
+      0.015
+    ],
+    "ppu": 178.82352941176472,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\08_Soldier\\Skin2\\Ready2.png"
+  },
+  {
+    "role": 7,
+    "roleName": "军人",
+    "skin": 1,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\08_Soldier.png",
+    "rect": [
+      1299,
+      373,
+      224,
+      299
+    ],
+    "pivot": [
+      0.43526785714285715,
+      0.015
+    ],
+    "ppu": 178.82352941176472,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\08_Soldier\\Skin2\\Ready3.png"
+  },
+  {
+    "role": 7,
+    "roleName": "军人",
+    "skin": 2,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\08_Soldier.png",
+    "rect": [
+      49,
+      682,
+      163,
+      307
+    ],
+    "pivot": [
+      0.4938650306748466,
+      0.015
+    ],
+    "ppu": 180.58823529411765,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\08_Soldier\\Skin3\\Down.png"
+  },
+  {
+    "role": 7,
+    "roleName": "军人",
+    "skin": 2,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\08_Soldier.png",
+    "rect": [
+      256,
+      682,
+      158,
+      309
+    ],
+    "pivot": [
+      0.48417721518987344,
+      0.015
+    ],
+    "ppu": 180.58823529411765,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\08_Soldier\\Skin3\\Up.png"
+  },
+  {
+    "role": 7,
+    "roleName": "军人",
+    "skin": 2,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\08_Soldier.png",
+    "rect": [
+      452,
+      687,
+      149,
+      308
+    ],
+    "pivot": [
+      0.5838926174496645,
+      0.015
+    ],
+    "ppu": 180.58823529411765,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\08_Soldier\\Skin3\\Left.png"
+  },
+  {
+    "role": 7,
+    "roleName": "军人",
+    "skin": 2,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\08_Soldier.png",
+    "rect": [
+      664,
+      686,
+      148,
+      309
+    ],
+    "pivot": [
+      0.40202702702702703,
+      0.015
+    ],
+    "ppu": 180.58823529411765,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\08_Soldier\\Skin3\\Right.png"
+  },
+  {
+    "role": 7,
+    "roleName": "军人",
+    "skin": 2,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\08_Soldier.png",
+    "rect": [
+      847,
+      696,
+      193,
+      292
+    ],
+    "pivot": [
+      0.49740932642487046,
+      0.015
+    ],
+    "ppu": 180.58823529411765,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\08_Soldier\\Skin3\\Ready1.png"
+  },
+  {
+    "role": 7,
+    "roleName": "军人",
+    "skin": 2,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\08_Soldier.png",
+    "rect": [
+      1071,
+      698,
+      205,
+      294
+    ],
+    "pivot": [
+      0.5097560975609756,
+      0.015
+    ],
+    "ppu": 180.58823529411765,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\08_Soldier\\Skin3\\Ready2.png"
+  },
+  {
+    "role": 7,
+    "roleName": "军人",
+    "skin": 2,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\08_Soldier.png",
+    "rect": [
+      1300,
+      697,
+      219,
+      297
+    ],
+    "pivot": [
+      0.4452054794520548,
+      0.015
+    ],
+    "ppu": 180.58823529411765,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\08_Soldier\\Skin3\\Ready3.png"
+  },
+  {
+    "role": 8,
+    "roleName": "巡警",
+    "skin": 0,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\09_Patrol.png",
+    "rect": [
+      33,
+      32,
+      176,
+      312
+    ],
+    "pivot": [
+      0.4971590909090909,
+      0.015
+    ],
+    "ppu": 183.52941176470588,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\09_Patrol\\Skin1\\Down.png"
+  },
+  {
+    "role": 8,
+    "roleName": "巡警",
+    "skin": 0,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\09_Patrol.png",
+    "rect": [
+      236,
+      31,
+      176,
+      311
+    ],
+    "pivot": [
+      0.5028409090909091,
+      0.015
+    ],
+    "ppu": 183.52941176470588,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\09_Patrol\\Skin1\\Up.png"
+  },
+  {
+    "role": 8,
+    "roleName": "巡警",
+    "skin": 0,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\09_Patrol.png",
+    "rect": [
+      458,
+      34,
+      149,
+      316
+    ],
+    "pivot": [
+      0.4798657718120805,
+      0.015
+    ],
+    "ppu": 183.52941176470588,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\09_Patrol\\Skin1\\Left.png"
+  },
+  {
+    "role": 8,
+    "roleName": "巡警",
+    "skin": 0,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\09_Patrol.png",
+    "rect": [
+      656,
+      33,
+      149,
+      317
+    ],
+    "pivot": [
+      0.4865771812080537,
+      0.015
+    ],
+    "ppu": 183.52941176470588,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\09_Patrol\\Skin1\\Right.png"
+  },
+  {
+    "role": 8,
+    "roleName": "巡警",
+    "skin": 0,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\09_Patrol.png",
+    "rect": [
+      849,
+      43,
+      199,
+      301
+    ],
+    "pivot": [
+      0.4949748743718593,
+      0.015
+    ],
+    "ppu": 183.52941176470588,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\09_Patrol\\Skin1\\Ready1.png"
+  },
+  {
+    "role": 8,
+    "roleName": "巡警",
+    "skin": 0,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\09_Patrol.png",
+    "rect": [
+      1065,
+      48,
+      217,
+      295
+    ],
+    "pivot": [
+      0.5345622119815668,
+      0.015
+    ],
+    "ppu": 183.52941176470588,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\09_Patrol\\Skin1\\Ready2.png"
+  },
+  {
+    "role": 8,
+    "roleName": "巡警",
+    "skin": 0,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\09_Patrol.png",
+    "rect": [
+      1307,
+      48,
+      219,
+      296
+    ],
+    "pivot": [
+      0.4200913242009132,
+      0.015
+    ],
+    "ppu": 183.52941176470588,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\09_Patrol\\Skin1\\Ready3.png"
+  },
+  {
+    "role": 8,
+    "roleName": "巡警",
+    "skin": 1,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\09_Patrol.png",
+    "rect": [
+      33,
+      362,
+      176,
+      310
+    ],
+    "pivot": [
+      0.4943181818181818,
+      0.015
+    ],
+    "ppu": 182.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\09_Patrol\\Skin2\\Down.png"
+  },
+  {
+    "role": 8,
+    "roleName": "巡警",
+    "skin": 1,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\09_Patrol.png",
+    "rect": [
+      236,
+      361,
+      176,
+      310
+    ],
+    "pivot": [
+      0.5028409090909091,
+      0.015
+    ],
+    "ppu": 182.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\09_Patrol\\Skin2\\Up.png"
+  },
+  {
+    "role": 8,
+    "roleName": "巡警",
+    "skin": 1,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\09_Patrol.png",
+    "rect": [
+      458,
+      364,
+      148,
+      312
+    ],
+    "pivot": [
+      0.46959459459459457,
+      0.015
+    ],
+    "ppu": 182.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\09_Patrol\\Skin2\\Left.png"
+  },
+  {
+    "role": 8,
+    "roleName": "巡警",
+    "skin": 1,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\09_Patrol.png",
+    "rect": [
+      656,
+      363,
+      148,
+      313
+    ],
+    "pivot": [
+      0.5033783783783784,
+      0.015
+    ],
+    "ppu": 182.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\09_Patrol\\Skin2\\Right.png"
+  },
+  {
+    "role": 8,
+    "roleName": "巡警",
+    "skin": 1,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\09_Patrol.png",
+    "rect": [
+      849,
+      374,
+      198,
+      298
+    ],
+    "pivot": [
+      0.494949494949495,
+      0.015
+    ],
+    "ppu": 182.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\09_Patrol\\Skin2\\Ready1.png"
+  },
+  {
+    "role": 8,
+    "roleName": "巡警",
+    "skin": 1,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\09_Patrol.png",
+    "rect": [
+      1065,
+      374,
+      216,
+      297
+    ],
+    "pivot": [
+      0.5347222222222222,
+      0.015
+    ],
+    "ppu": 182.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\09_Patrol\\Skin2\\Ready2.png"
+  },
+  {
+    "role": 8,
+    "roleName": "巡警",
+    "skin": 1,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\09_Patrol.png",
+    "rect": [
+      1305,
+      374,
+      220,
+      297
+    ],
+    "pivot": [
+      0.42045454545454547,
+      0.015
+    ],
+    "ppu": 182.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\09_Patrol\\Skin2\\Ready3.png"
+  },
+  {
+    "role": 8,
+    "roleName": "巡警",
+    "skin": 2,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\09_Patrol.png",
+    "rect": [
+      33,
+      687,
+      176,
+      312
+    ],
+    "pivot": [
+      0.5,
+      0.015
+    ],
+    "ppu": 183.52941176470588,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\09_Patrol\\Skin3\\Down.png"
+  },
+  {
+    "role": 8,
+    "roleName": "巡警",
+    "skin": 2,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\09_Patrol.png",
+    "rect": [
+      237,
+      687,
+      176,
+      308
+    ],
+    "pivot": [
+      0.4971590909090909,
+      0.015
+    ],
+    "ppu": 183.52941176470588,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\09_Patrol\\Skin3\\Up.png"
+  },
+  {
+    "role": 8,
+    "roleName": "巡警",
+    "skin": 2,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\09_Patrol.png",
+    "rect": [
+      458,
+      690,
+      149,
+      314
+    ],
+    "pivot": [
+      0.4899328859060403,
+      0.015
+    ],
+    "ppu": 183.52941176470588,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\09_Patrol\\Skin3\\Left.png"
+  },
+  {
+    "role": 8,
+    "roleName": "巡警",
+    "skin": 2,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\09_Patrol.png",
+    "rect": [
+      656,
+      689,
+      148,
+      314
+    ],
+    "pivot": [
+      0.4831081081081081,
+      0.015
+    ],
+    "ppu": 183.52941176470588,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\09_Patrol\\Skin3\\Right.png"
+  },
+  {
+    "role": 8,
+    "roleName": "巡警",
+    "skin": 2,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\09_Patrol.png",
+    "rect": [
+      848,
+      698,
+      199,
+      301
+    ],
+    "pivot": [
+      0.49748743718592964,
+      0.015
+    ],
+    "ppu": 183.52941176470588,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\09_Patrol\\Skin3\\Ready1.png"
+  },
+  {
+    "role": 8,
+    "roleName": "巡警",
+    "skin": 2,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\09_Patrol.png",
+    "rect": [
+      1066,
+      703,
+      215,
+      295
+    ],
+    "pivot": [
+      0.5348837209302325,
+      0.015
+    ],
+    "ppu": 183.52941176470588,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\09_Patrol\\Skin3\\Ready2.png"
+  },
+  {
+    "role": 8,
+    "roleName": "巡警",
+    "skin": 2,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\09_Patrol.png",
+    "rect": [
+      1306,
+      700,
+      215,
+      298
+    ],
+    "pivot": [
+      0.43023255813953487,
+      0.015
+    ],
+    "ppu": 183.52941176470588,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\09_Patrol\\Skin3\\Ready3.png"
+  },
+  {
+    "role": 9,
+    "roleName": "消防员",
+    "skin": 0,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\10_Firefighter.png",
+    "rect": [
+      36,
+      17,
+      171,
+      327
+    ],
+    "pivot": [
+      0.4824561403508772,
+      0.015
+    ],
+    "ppu": 192.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\10_Firefighter\\Skin1\\Down.png"
+  },
+  {
+    "role": 9,
+    "roleName": "消防员",
+    "skin": 0,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\10_Firefighter.png",
+    "rect": [
+      250,
+      17,
+      163,
+      326
+    ],
+    "pivot": [
+      0.49079754601226994,
+      0.015
+    ],
+    "ppu": 192.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\10_Firefighter\\Skin1\\Up.png"
+  },
+  {
+    "role": 9,
+    "roleName": "消防员",
+    "skin": 0,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\10_Firefighter.png",
+    "rect": [
+      450,
+      22,
+      161,
+      325
+    ],
+    "pivot": [
+      0.5279503105590062,
+      0.015
+    ],
+    "ppu": 192.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\10_Firefighter\\Skin1\\Left.png"
+  },
+  {
+    "role": 9,
+    "roleName": "消防员",
+    "skin": 0,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\10_Firefighter.png",
+    "rect": [
+      650,
+      17,
+      159,
+      330
+    ],
+    "pivot": [
+      0.5157232704402516,
+      0.015
+    ],
+    "ppu": 192.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\10_Firefighter\\Skin1\\Right.png"
+  },
+  {
+    "role": 9,
+    "roleName": "消防员",
+    "skin": 0,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\10_Firefighter.png",
+    "rect": [
+      847,
+      28,
+      200,
+      315
+    ],
+    "pivot": [
+      0.4975,
+      0.015
+    ],
+    "ppu": 192.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\10_Firefighter\\Skin1\\Ready1.png"
+  },
+  {
+    "role": 9,
+    "roleName": "消防员",
+    "skin": 0,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\10_Firefighter.png",
+    "rect": [
+      1069,
+      30,
+      217,
+      313
+    ],
+    "pivot": [
+      0.5161290322580645,
+      0.015
+    ],
+    "ppu": 192.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\10_Firefighter\\Skin1\\Ready2.png"
+  },
+  {
+    "role": 9,
+    "roleName": "消防员",
+    "skin": 0,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\10_Firefighter.png",
+    "rect": [
+      1302,
+      28,
+      228,
+      315
+    ],
+    "pivot": [
+      0.43201754385964913,
+      0.015
+    ],
+    "ppu": 192.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\10_Firefighter\\Skin1\\Ready3.png"
+  },
+  {
+    "role": 9,
+    "roleName": "消防员",
+    "skin": 1,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\10_Firefighter.png",
+    "rect": [
+      36,
+      356,
+      170,
+      327
+    ],
+    "pivot": [
+      0.4823529411764706,
+      0.015
+    ],
+    "ppu": 192.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\10_Firefighter\\Skin2\\Down.png"
+  },
+  {
+    "role": 9,
+    "roleName": "消防员",
+    "skin": 1,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\10_Firefighter.png",
+    "rect": [
+      251,
+      356,
+      162,
+      327
+    ],
+    "pivot": [
+      0.4876543209876543,
+      0.015
+    ],
+    "ppu": 192.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\10_Firefighter\\Skin2\\Up.png"
+  },
+  {
+    "role": 9,
+    "roleName": "消防员",
+    "skin": 1,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\10_Firefighter.png",
+    "rect": [
+      450,
+      361,
+      161,
+      326
+    ],
+    "pivot": [
+      0.5279503105590062,
+      0.015
+    ],
+    "ppu": 192.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\10_Firefighter\\Skin2\\Left.png"
+  },
+  {
+    "role": 9,
+    "roleName": "消防员",
+    "skin": 1,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\10_Firefighter.png",
+    "rect": [
+      650,
+      357,
+      159,
+      330
+    ],
+    "pivot": [
+      0.5157232704402516,
+      0.015
+    ],
+    "ppu": 192.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\10_Firefighter\\Skin2\\Right.png"
+  },
+  {
+    "role": 9,
+    "roleName": "消防员",
+    "skin": 1,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\10_Firefighter.png",
+    "rect": [
+      847,
+      368,
+      199,
+      315
+    ],
+    "pivot": [
+      0.5,
+      0.015
+    ],
+    "ppu": 192.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\10_Firefighter\\Skin2\\Ready1.png"
+  },
+  {
+    "role": 9,
+    "roleName": "消防员",
+    "skin": 1,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\10_Firefighter.png",
+    "rect": [
+      1068,
+      369,
+      218,
+      314
+    ],
+    "pivot": [
+      0.518348623853211,
+      0.015
+    ],
+    "ppu": 192.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\10_Firefighter\\Skin2\\Ready2.png"
+  },
+  {
+    "role": 9,
+    "roleName": "消防员",
+    "skin": 1,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\10_Firefighter.png",
+    "rect": [
+      1302,
+      368,
+      227,
+      315
+    ],
+    "pivot": [
+      0.43392070484581496,
+      0.015
+    ],
+    "ppu": 192.35294117647058,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\10_Firefighter\\Skin2\\Ready3.png"
+  },
+  {
+    "role": 9,
+    "roleName": "消防员",
+    "skin": 2,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\10_Firefighter.png",
+    "rect": [
+      36,
+      694,
+      170,
+      329
+    ],
+    "pivot": [
+      0.4823529411764706,
+      0.015
+    ],
+    "ppu": 193.52941176470588,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\10_Firefighter\\Skin3\\Down.png"
+  },
+  {
+    "role": 9,
+    "roleName": "消防员",
+    "skin": 2,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\10_Firefighter.png",
+    "rect": [
+      251,
+      696,
+      162,
+      327
+    ],
+    "pivot": [
+      0.4876543209876543,
+      0.015
+    ],
+    "ppu": 193.52941176470588,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\10_Firefighter\\Skin3\\Up.png"
+  },
+  {
+    "role": 9,
+    "roleName": "消防员",
+    "skin": 2,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\10_Firefighter.png",
+    "rect": [
+      450,
+      700,
+      161,
+      324
+    ],
+    "pivot": [
+      0.5248447204968945,
+      0.015
+    ],
+    "ppu": 193.52941176470588,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\10_Firefighter\\Skin3\\Left.png"
+  },
+  {
+    "role": 9,
+    "roleName": "消防员",
+    "skin": 2,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\10_Firefighter.png",
+    "rect": [
+      650,
+      697,
+      159,
+      327
+    ],
+    "pivot": [
+      0.5157232704402516,
+      0.015
+    ],
+    "ppu": 193.52941176470588,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\10_Firefighter\\Skin3\\Right.png"
+  },
+  {
+    "role": 9,
+    "roleName": "消防员",
+    "skin": 2,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\10_Firefighter.png",
+    "rect": [
+      847,
+      708,
+      200,
+      314
+    ],
+    "pivot": [
+      0.4975,
+      0.015
+    ],
+    "ppu": 193.52941176470588,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\10_Firefighter\\Skin3\\Ready1.png"
+  },
+  {
+    "role": 9,
+    "roleName": "消防员",
+    "skin": 2,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\10_Firefighter.png",
+    "rect": [
+      1068,
+      709,
+      218,
+      314
+    ],
+    "pivot": [
+      0.518348623853211,
+      0.015
+    ],
+    "ppu": 193.52941176470588,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\10_Firefighter\\Skin3\\Ready2.png"
+  },
+  {
+    "role": 9,
+    "roleName": "消防员",
+    "skin": 2,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\10_Firefighter.png",
+    "rect": [
+      1301,
+      704,
+      229,
+      318
+    ],
+    "pivot": [
+      0.4344978165938865,
+      0.015
+    ],
+    "ppu": 193.52941176470588,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\10_Firefighter\\Skin3\\Ready3.png"
+  },
+  {
+    "role": 10,
+    "roleName": "医生",
+    "skin": 0,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\11_Doctor.png",
+    "rect": [
+      45,
+      12,
+      157,
+      320
+    ],
+    "pivot": [
+      0.49363057324840764,
+      0.015
+    ],
+    "ppu": 188.23529411764707,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\11_Doctor\\Skin1\\Down.png"
+  },
+  {
+    "role": 10,
+    "roleName": "医生",
+    "skin": 0,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\11_Doctor.png",
+    "rect": [
+      260,
+      18,
+      153,
+      314
+    ],
+    "pivot": [
+      0.49673202614379086,
+      0.015
+    ],
+    "ppu": 188.23529411764707,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\11_Doctor\\Skin1\\Up.png"
+  },
+  {
+    "role": 10,
+    "roleName": "医生",
+    "skin": 0,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\11_Doctor.png",
+    "rect": [
+      483,
+      18,
+      131,
+      320
+    ],
+    "pivot": [
+      0.5076335877862596,
+      0.015
+    ],
+    "ppu": 188.23529411764707,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\11_Doctor\\Skin1\\Left.png"
+  },
+  {
+    "role": 10,
+    "roleName": "医生",
+    "skin": 0,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\11_Doctor.png",
+    "rect": [
+      680,
+      16,
+      137,
+      322
+    ],
+    "pivot": [
+      0.41605839416058393,
+      0.015
+    ],
+    "ppu": 188.23529411764707,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\11_Doctor\\Skin1\\Right.png"
+  },
+  {
+    "role": 10,
+    "roleName": "医生",
+    "skin": 0,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\11_Doctor.png",
+    "rect": [
+      848,
+      22,
+      204,
+      313
+    ],
+    "pivot": [
+      0.49754901960784315,
+      0.015
+    ],
+    "ppu": 188.23529411764707,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\11_Doctor\\Skin1\\Ready1.png"
+  },
+  {
+    "role": 10,
+    "roleName": "医生",
+    "skin": 0,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\11_Doctor.png",
+    "rect": [
+      1080,
+      21,
+      208,
+      314
+    ],
+    "pivot": [
+      0.4951923076923077,
+      0.015
+    ],
+    "ppu": 188.23529411764707,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\11_Doctor\\Skin1\\Ready2.png"
+  },
+  {
+    "role": 10,
+    "roleName": "医生",
+    "skin": 0,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\11_Doctor.png",
+    "rect": [
+      1307,
+      21,
+      212,
+      314
+    ],
+    "pivot": [
+      0.4339622641509434,
+      0.015
+    ],
+    "ppu": 188.23529411764707,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\11_Doctor\\Skin1\\Ready3.png"
+  },
+  {
+    "role": 10,
+    "roleName": "医生",
+    "skin": 1,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\11_Doctor.png",
+    "rect": [
+      45,
+      347,
+      157,
+      323
+    ],
+    "pivot": [
+      0.49044585987261147,
+      0.015
+    ],
+    "ppu": 190.0,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\11_Doctor\\Skin2\\Down.png"
+  },
+  {
+    "role": 10,
+    "roleName": "医生",
+    "skin": 1,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\11_Doctor.png",
+    "rect": [
+      259,
+      354,
+      154,
+      315
+    ],
+    "pivot": [
+      0.4967532467532468,
+      0.015
+    ],
+    "ppu": 190.0,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\11_Doctor\\Skin2\\Up.png"
+  },
+  {
+    "role": 10,
+    "roleName": "医生",
+    "skin": 1,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\11_Doctor.png",
+    "rect": [
+      479,
+      354,
+      136,
+      321
+    ],
+    "pivot": [
+      0.5073529411764706,
+      0.015
+    ],
+    "ppu": 190.0,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\11_Doctor\\Skin2\\Left.png"
+  },
+  {
+    "role": 10,
+    "roleName": "医生",
+    "skin": 1,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\11_Doctor.png",
+    "rect": [
+      679,
+      356,
+      138,
+      319
+    ],
+    "pivot": [
+      0.40942028985507245,
+      0.015
+    ],
+    "ppu": 190.0,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\11_Doctor\\Skin2\\Right.png"
+  },
+  {
+    "role": 10,
+    "roleName": "医生",
+    "skin": 1,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\11_Doctor.png",
+    "rect": [
+      847,
+      358,
+      206,
+      313
+    ],
+    "pivot": [
+      0.5,
+      0.015
+    ],
+    "ppu": 190.0,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\11_Doctor\\Skin2\\Ready1.png"
+  },
+  {
+    "role": 10,
+    "roleName": "医生",
+    "skin": 1,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\11_Doctor.png",
+    "rect": [
+      1082,
+      356,
+      209,
+      314
+    ],
+    "pivot": [
+      0.49521531100478466,
+      0.015
+    ],
+    "ppu": 190.0,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\11_Doctor\\Skin2\\Ready2.png"
+  },
+  {
+    "role": 10,
+    "roleName": "医生",
+    "skin": 1,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\11_Doctor.png",
+    "rect": [
+      1307,
+      356,
+      212,
+      314
+    ],
+    "pivot": [
+      0.4410377358490566,
+      0.015
+    ],
+    "ppu": 190.0,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\11_Doctor\\Skin2\\Ready3.png"
+  },
+  {
+    "role": 10,
+    "roleName": "医生",
+    "skin": 2,
+    "pose": "Down",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\11_Doctor.png",
+    "rect": [
+      46,
+      681,
+      156,
+      319
+    ],
+    "pivot": [
+      0.49038461538461536,
+      0.015
+    ],
+    "ppu": 187.64705882352942,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\11_Doctor\\Skin3\\Down.png"
+  },
+  {
+    "role": 10,
+    "roleName": "医生",
+    "skin": 2,
+    "pose": "Up",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\11_Doctor.png",
+    "rect": [
+      260,
+      684,
+      154,
+      315
+    ],
+    "pivot": [
+      0.4902597402597403,
+      0.015
+    ],
+    "ppu": 187.64705882352942,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\11_Doctor\\Skin3\\Up.png"
+  },
+  {
+    "role": 10,
+    "roleName": "医生",
+    "skin": 2,
+    "pose": "Left",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\11_Doctor.png",
+    "rect": [
+      483,
+      688,
+      125,
+      319
+    ],
+    "pivot": [
+      0.524,
+      0.015
+    ],
+    "ppu": 187.64705882352942,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\11_Doctor\\Skin3\\Left.png"
+  },
+  {
+    "role": 10,
+    "roleName": "医生",
+    "skin": 2,
+    "pose": "Right",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\11_Doctor.png",
+    "rect": [
+      680,
+      687,
+      132,
+      320
+    ],
+    "pivot": [
+      0.42803030303030304,
+      0.015
+    ],
+    "ppu": 187.64705882352942,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\11_Doctor\\Skin3\\Right.png"
+  },
+  {
+    "role": 10,
+    "roleName": "医生",
+    "skin": 2,
+    "pose": "Ready1",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\11_Doctor.png",
+    "rect": [
+      847,
+      690,
+      205,
+      311
+    ],
+    "pivot": [
+      0.4975609756097561,
+      0.015
+    ],
+    "ppu": 187.64705882352942,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\11_Doctor\\Skin3\\Ready1.png"
+  },
+  {
+    "role": 10,
+    "roleName": "医生",
+    "skin": 2,
+    "pose": "Ready2",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\11_Doctor.png",
+    "rect": [
+      1082,
+      688,
+      209,
+      313
+    ],
+    "pivot": [
+      0.49521531100478466,
+      0.015
+    ],
+    "ppu": 187.64705882352942,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\11_Doctor\\Skin3\\Ready2.png"
+  },
+  {
+    "role": 10,
+    "roleName": "医生",
+    "skin": 2,
+    "pose": "Ready3",
+    "source": "E:\\City\\Assets\\Game\\Art\\CharacterSources\\11_Doctor.png",
+    "rect": [
+      1308,
+      691,
+      212,
+      310
+    ],
+    "pivot": [
+      0.4339622641509434,
+      0.015
+    ],
+    "ppu": 187.64705882352942,
+    "requiresCleanup": false,
+    "path": "E:\\City\\Assets\\Game\\Art\\Characters\\11_Doctor\\Skin3\\Ready3.png"
+  }
+]

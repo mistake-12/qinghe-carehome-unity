@@ -1,0 +1,4 @@
+Result: Succeeded
+Errors: 0
+Warnings: 0
+Output: E:\2\build-carehome\CareHomePrototype.exe

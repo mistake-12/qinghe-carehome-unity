@@ -1,0 +1,5 @@
+STANDALONE CHECK 2026-09-30T03:23:07
+Rendered GUI frames: 0
+API requests: 0
+PASS: Standalone starts and completes autonomous tasks without API calls or runtime errors.
+SKIP: Windows suppresses UI Repaint in a hidden window; final on-screen layout was not visually verified.

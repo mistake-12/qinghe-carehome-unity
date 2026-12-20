@@ -1,0 +1,378 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d82388565cb5ccf4da86f7e742c6146f, type: 3}
+  m_Name: CharacterCatalog
+  m_EditorClassIdentifier:
+  looks:
+  - characterIndex: 0
+    displayName: 西装男
+    skinIndex: 0
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: 366d3ee6308d433e9592834ca598ce5c, type: 3}
+    up: {fileID: 21300000, guid: 8f05977f911c46f597004feb4d1ca6e8, type: 3}
+    left: {fileID: 21300000, guid: 213b6f451f294802b54003890d078c81, type: 3}
+    right: {fileID: 21300000, guid: cd176affd95641358cad70dc52eec129, type: 3}
+    ready1: {fileID: 21300000, guid: 8f2e34f425314c77ba779e0b5faec73e, type: 3}
+    ready2: {fileID: 21300000, guid: 3d92f0cdc4764e9da70eb05475300ffa, type: 3}
+    ready3: {fileID: 21300000, guid: ce15fc9f195249c1976aac09c4a6badc, type: 3}
+  - characterIndex: 0
+    displayName: 西装男
+    skinIndex: 1
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: fe7926826f304ae2b88161e5ec4be6af, type: 3}
+    up: {fileID: 21300000, guid: 5885055208b44172b35be80376b5d89d, type: 3}
+    left: {fileID: 21300000, guid: ea70f8723687487b97ed559cfbec9609, type: 3}
+    right: {fileID: 21300000, guid: 6d713c84e1984b11831080b23fe3412b, type: 3}
+    ready1: {fileID: 21300000, guid: 57f7e92707d544e0ad116775b06a4850, type: 3}
+    ready2: {fileID: 21300000, guid: c7bbf974502441f5b9237ad04d648844, type: 3}
+    ready3: {fileID: 21300000, guid: 1aa7b559a6454a8f991d87c75278e76f, type: 3}
+  - characterIndex: 0
+    displayName: 西装男
+    skinIndex: 2
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: 97902aaedcd64773bd4117c73cb35738, type: 3}
+    up: {fileID: 21300000, guid: 47289e09f2f846edab266099a8304a08, type: 3}
+    left: {fileID: 21300000, guid: a373955e4161457aa00deebe0024ad2f, type: 3}
+    right: {fileID: 21300000, guid: fe05892297584cce8e39100f542b1239, type: 3}
+    ready1: {fileID: 21300000, guid: 7b8f781feb9f4f93b1dfadcbf7705b10, type: 3}
+    ready2: {fileID: 21300000, guid: 780a10da85fe45d296daf45d769cd0ad, type: 3}
+    ready3: {fileID: 21300000, guid: 5ec0d9d8080f497384ee146065bd20a6, type: 3}
+  - characterIndex: 1
+    displayName: 肌肉男
+    skinIndex: 0
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: c929716cbdcd47f9be46f232236e4218, type: 3}
+    up: {fileID: 21300000, guid: cbd4d0d43d2e46879d582ab708daffeb, type: 3}
+    left: {fileID: 21300000, guid: 87f9678b4b6341c59d3382edf9ba1753, type: 3}
+    right: {fileID: 21300000, guid: fd094ce2f92b41d6a0b8062e7da9042b, type: 3}
+    ready1: {fileID: 21300000, guid: e2b0d12f5ab44707b02124008b6a4c3d, type: 3}
+    ready2: {fileID: 21300000, guid: aa7a077a63cc4d7c8ad9c872d6423944, type: 3}
+    ready3: {fileID: 21300000, guid: b73e4b1704a24bfe88d2ad6b061ad4de, type: 3}
+  - characterIndex: 1
+    displayName: 肌肉男
+    skinIndex: 1
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: d83e8d9b461546a78cccbfd0387eea97, type: 3}
+    up: {fileID: 21300000, guid: e7ab0a77e900473e8ff4435aba8d090e, type: 3}
+    left: {fileID: 21300000, guid: 88ac6657db184b05bd9d8d2f6ce355b3, type: 3}
+    right: {fileID: 21300000, guid: f1acc1f1c6c94def9b0e2eb341192d53, type: 3}
+    ready1: {fileID: 21300000, guid: 2331f6c333944ed3aa82c4905bdc8a57, type: 3}
+    ready2: {fileID: 21300000, guid: b866b0bf298147a487ec83f002e19877, type: 3}
+    ready3: {fileID: 21300000, guid: 315fd738af7943348b201016fcf6b6b2, type: 3}
+  - characterIndex: 1
+    displayName: 肌肉男
+    skinIndex: 2
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: a3b1957360324914a1c615732d5eae21, type: 3}
+    up: {fileID: 21300000, guid: 7651af692204477ea082dea83c719970, type: 3}
+    left: {fileID: 21300000, guid: 72bd1b39914a492abd93f53ad0e26037, type: 3}
+    right: {fileID: 21300000, guid: cde14c0c72fb441598046239d6682571, type: 3}
+    ready1: {fileID: 21300000, guid: 0808c7bb0c1649109b2295092790982a, type: 3}
+    ready2: {fileID: 21300000, guid: 56acca88580e4eefb198e399ee6334fd, type: 3}
+    ready3: {fileID: 21300000, guid: 2e1261c43db042bc962abd5720f868b8, type: 3}
+  - characterIndex: 2
+    displayName: 红发女
+    skinIndex: 0
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: 1009cbe450c9416bbaef89dd6d9d85b8, type: 3}
+    up: {fileID: 21300000, guid: 0ffaa9c1933c496db86ebec7d8c846cb, type: 3}
+    left: {fileID: 21300000, guid: f8c8b616482c4a51a886110e753a51d1, type: 3}
+    right: {fileID: 21300000, guid: 43a46e653d9e40adb66b60a0928592d0, type: 3}
+    ready1: {fileID: 21300000, guid: 9dbcd7a29de84e5ba53d1a072dbe720f, type: 3}
+    ready2: {fileID: 21300000, guid: a095efa6584a4d08a79ddaf45a029fa6, type: 3}
+    ready3: {fileID: 21300000, guid: 37d139f13a644a11ba2e49319a8a724f, type: 3}
+  - characterIndex: 2
+    displayName: 红发女
+    skinIndex: 1
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: dc5ef770b5a3457790eed83eeb0142bb, type: 3}
+    up: {fileID: 21300000, guid: 3dfd7201e501414c9cabb1708479c424, type: 3}
+    left: {fileID: 21300000, guid: 684f9f1e4b6242169e32b28fae559273, type: 3}
+    right: {fileID: 21300000, guid: 12f4a1107b204497aa088ca613362fbe, type: 3}
+    ready1: {fileID: 21300000, guid: 84d968f660d04f6eaadaac5fde34ac99, type: 3}
+    ready2: {fileID: 21300000, guid: 07030ea212ef427e907776bf70059489, type: 3}
+    ready3: {fileID: 21300000, guid: 619203ddc9494453bbb79c1fc4e962d6, type: 3}
+  - characterIndex: 2
+    displayName: 红发女
+    skinIndex: 2
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: bb4b1c2b94314f728641e9979e47d2a6, type: 3}
+    up: {fileID: 21300000, guid: 9f55cd188678481bbe877f39a3c9429f, type: 3}
+    left: {fileID: 21300000, guid: 21bbe5e661454dc79e004fbd4b842560, type: 3}
+    right: {fileID: 21300000, guid: 7c6c9c80432e4ee0afe88073f966a8e4, type: 3}
+    ready1: {fileID: 21300000, guid: 3438308bacba47ebb6064a4bd0613a48, type: 3}
+    ready2: {fileID: 21300000, guid: b5b82322dd8d42fd902e537146725dea, type: 3}
+    ready3: {fileID: 21300000, guid: da729e6c56ea4b68882cb0af90f3bf12, type: 3}
+  - characterIndex: 3
+    displayName: 战术警察
+    skinIndex: 0
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: 6c9248fcd0494e0db522f7508a6a26ac, type: 3}
+    up: {fileID: 21300000, guid: 7adbe130a0f04369a90c7ca0f62cb493, type: 3}
+    left: {fileID: 21300000, guid: 912fd0c310cd47e2a5278a5836799c86, type: 3}
+    right: {fileID: 21300000, guid: 65612644883047f88fe05b238d09b8ea, type: 3}
+    ready1: {fileID: 21300000, guid: 0c9c5420c9a8459db182939af5dfdde9, type: 3}
+    ready2: {fileID: 21300000, guid: 0a21627dc7c1445d800b0cfd4877450b, type: 3}
+    ready3: {fileID: 21300000, guid: 6781b5f25c154eb1b266702767dff804, type: 3}
+  - characterIndex: 3
+    displayName: 战术警察
+    skinIndex: 1
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: 82d08d7060fd4307bb0ea6e933404a14, type: 3}
+    up: {fileID: 21300000, guid: 0289609417dd4240bcf1c1aa39800524, type: 3}
+    left: {fileID: 21300000, guid: 3d631341f02c49d985803546e2505860, type: 3}
+    right: {fileID: 21300000, guid: f93be0c51f504737b99b833a47b000c0, type: 3}
+    ready1: {fileID: 21300000, guid: 9eccf0778d544ea68cddb605acab467f, type: 3}
+    ready2: {fileID: 21300000, guid: e57414cf470c452bb345ad1d73c47538, type: 3}
+    ready3: {fileID: 21300000, guid: b4396f08a4cd4c9882ddb1515f612d56, type: 3}
+  - characterIndex: 3
+    displayName: 战术警察
+    skinIndex: 2
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: 601c16b66b8b475ca06565bb886afde6, type: 3}
+    up: {fileID: 21300000, guid: 4c86444550e04c36b0e479608ecee785, type: 3}
+    left: {fileID: 21300000, guid: c605b5020f054cc98928cc22411eb3d8, type: 3}
+    right: {fileID: 21300000, guid: 034a64ed69ee4ae2802985659471d7da, type: 3}
+    ready1: {fileID: 21300000, guid: 035d7700fbca40e4b0680c69566dd8a1, type: 3}
+    ready2: {fileID: 21300000, guid: 62f44fe9629a4e58984f10312846e136, type: 3}
+    ready3: {fileID: 21300000, guid: 9f2888d9dfbe4ca8a7be8972cb3836e4, type: 3}
+  - characterIndex: 4
+    displayName: 工地工人
+    skinIndex: 0
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: f6195fe31f894b06b0cec63f8101d3a9, type: 3}
+    up: {fileID: 21300000, guid: 31c62a191dde47719ab395fe8e44bd4b, type: 3}
+    left: {fileID: 21300000, guid: 10f9d81240d14ef29a10275a84d0bf25, type: 3}
+    right: {fileID: 21300000, guid: 06456bca63164485934bdd56819d7f17, type: 3}
+    ready1: {fileID: 21300000, guid: e01fb82efef4457cbd55a36191648924, type: 3}
+    ready2: {fileID: 21300000, guid: 0f5304e4bdaf45ff96c63e9c7d58fd55, type: 3}
+    ready3: {fileID: 21300000, guid: 47227cbe29ca46e585baaf5b383326d8, type: 3}
+  - characterIndex: 4
+    displayName: 工地工人
+    skinIndex: 1
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: 23162ac410b544a8a1782159bbd25bdb, type: 3}
+    up: {fileID: 21300000, guid: 30180604c4134050be0e070332146f2c, type: 3}
+    left: {fileID: 21300000, guid: a63008bc4fd94f74ad5aa8fed62142f7, type: 3}
+    right: {fileID: 21300000, guid: dec59667a33346359781b5d43586f1c3, type: 3}
+    ready1: {fileID: 21300000, guid: 22d1daa2dcc94d5792e5019730349714, type: 3}
+    ready2: {fileID: 21300000, guid: b0176a3655054ae988532fe91c827dac, type: 3}
+    ready3: {fileID: 21300000, guid: 418313bdc4e442d7b25642343a0c8229, type: 3}
+  - characterIndex: 4
+    displayName: 工地工人
+    skinIndex: 2
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: 21fc6a54feaa478c8758d48461982723, type: 3}
+    up: {fileID: 21300000, guid: bf3bb455463345168e9bee93b7c41fbc, type: 3}
+    left: {fileID: 21300000, guid: 4fec6f8747f4482cbb5d5c67b8819ff5, type: 3}
+    right: {fileID: 21300000, guid: b476fd51bced4493a0131e3cb9f47c1e, type: 3}
+    ready1: {fileID: 21300000, guid: e2050b1d743541129255ea7b18b54e72, type: 3}
+    ready2: {fileID: 21300000, guid: d223950682ba4cf29589c968e1b5119c, type: 3}
+    ready3: {fileID: 21300000, guid: 0dcfc1ebe1b04b719e00343fee2d4a1c, type: 3}
+  - characterIndex: 5
+    displayName: 厨师
+    skinIndex: 0
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: ceba610596c54da985b380e3d7b2413e, type: 3}
+    up: {fileID: 21300000, guid: fb6e89290d2c4d45a342f910d8fe3db9, type: 3}
+    left: {fileID: 21300000, guid: fca6f37ca4854cd784a60a80b0570109, type: 3}
+    right: {fileID: 21300000, guid: e641a87b54e94f0b9c49bcf66d0eb85e, type: 3}
+    ready1: {fileID: 21300000, guid: bbb74da581c54bfdbacfbd9745f77687, type: 3}
+    ready2: {fileID: 21300000, guid: 24059907c9c1415e81c941bcf0a491df, type: 3}
+    ready3: {fileID: 21300000, guid: 070a30deca03454cb79d29f6d7fedac7, type: 3}
+  - characterIndex: 5
+    displayName: 厨师
+    skinIndex: 1
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: 894612bad1da43dfa516d637119688d0, type: 3}
+    up: {fileID: 21300000, guid: 43b582f07e90448aaf2b9e5bd5ff480e, type: 3}
+    left: {fileID: 21300000, guid: a3947d6a91934e55ae73d3721b9d53dd, type: 3}
+    right: {fileID: 21300000, guid: cccb1051ad5d48d49f02cc2672a10f9c, type: 3}
+    ready1: {fileID: 21300000, guid: 6609b6e2013a4985b8d31beb051a5f7f, type: 3}
+    ready2: {fileID: 21300000, guid: 93e844c8792241a8828c63e227715ec2, type: 3}
+    ready3: {fileID: 21300000, guid: 9436f2df9a35498b90fb9ce4ca39eedb, type: 3}
+  - characterIndex: 5
+    displayName: 厨师
+    skinIndex: 2
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: f164e629c8994f108985c4bb2abc3d44, type: 3}
+    up: {fileID: 21300000, guid: ee11d7245fe34a758c957dba818e0a68, type: 3}
+    left: {fileID: 21300000, guid: 7468e1e9abff444fb723870769057090, type: 3}
+    right: {fileID: 21300000, guid: 0efce9e7b5334ec9a86a721f55a619dc, type: 3}
+    ready1: {fileID: 21300000, guid: 73d512d079f5453d80c6b7925a37778a, type: 3}
+    ready2: {fileID: 21300000, guid: e6de1419d786402dafd81a082f4e369f, type: 3}
+    ready3: {fileID: 21300000, guid: f14232106dbf41868bfa1ec1380a0fa0, type: 3}
+  - characterIndex: 6
+    displayName: 护士
+    skinIndex: 0
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: 96f1f2ede9e34c88b6db44f7b59edaea, type: 3}
+    up: {fileID: 21300000, guid: 5a66096344f14f3582faec26ec2153e6, type: 3}
+    left: {fileID: 21300000, guid: 072a417cbebf4141a5fa27e0bb2837e4, type: 3}
+    right: {fileID: 21300000, guid: 93a9be6b451a413fbbc526a93f0676ac, type: 3}
+    ready1: {fileID: 21300000, guid: eb1749aed64d4aba98cefcae44a85935, type: 3}
+    ready2: {fileID: 21300000, guid: cc524efb1c57443b905708bbc59609a3, type: 3}
+    ready3: {fileID: 21300000, guid: 09e7570ad4d44a8ba695160bbdcfb557, type: 3}
+  - characterIndex: 6
+    displayName: 护士
+    skinIndex: 1
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: cac0efe9a26c4399ab89f24e61d5398d, type: 3}
+    up: {fileID: 21300000, guid: c4fe7e6f1b7d4c7ab027d05d8e8e2e43, type: 3}
+    left: {fileID: 21300000, guid: 4d515b5990ec47188b1dbab59208869a, type: 3}
+    right: {fileID: 21300000, guid: 1186b4014ce64571b3a85c2dae425ac1, type: 3}
+    ready1: {fileID: 21300000, guid: a9e4bf5c0eac4b3e826b6bcf128cabe8, type: 3}
+    ready2: {fileID: 21300000, guid: fc121a66f239492f84e2df4cca30bd61, type: 3}
+    ready3: {fileID: 21300000, guid: 68f07ed08ba44804aa0e1ab289970fca, type: 3}
+  - characterIndex: 6
+    displayName: 护士
+    skinIndex: 2
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: c00cda2f24a14800981fb02affab3f13, type: 3}
+    up: {fileID: 21300000, guid: 888485fd8d954ea5b60ef717296ee898, type: 3}
+    left: {fileID: 21300000, guid: c22110d262314e9a9ccc42af0629d174, type: 3}
+    right: {fileID: 21300000, guid: 3f161ea702db49f0bc7bb6778db03e61, type: 3}
+    ready1: {fileID: 21300000, guid: ca8c6e20460c431f947326b201cd4f49, type: 3}
+    ready2: {fileID: 21300000, guid: 8345302ddaed4d4382e1dc1ae9d31c39, type: 3}
+    ready3: {fileID: 21300000, guid: 06aafe4f7c0242c5a2ffa1786edd4912, type: 3}
+  - characterIndex: 7
+    displayName: 军人
+    skinIndex: 0
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: 15f26396779146bb802ac17cf22eec78, type: 3}
+    up: {fileID: 21300000, guid: aeaf4de159fb42249dbdc08ea52ca864, type: 3}
+    left: {fileID: 21300000, guid: e4f46026d9eb400fb39bd600b128aee5, type: 3}
+    right: {fileID: 21300000, guid: cd1c6e25037e4369a3d70b597b5a8f2b, type: 3}
+    ready1: {fileID: 21300000, guid: aebd8e15195f47d485c08e3b37233e21, type: 3}
+    ready2: {fileID: 21300000, guid: 0c244e49bda64a0ba94f38f9b819b55f, type: 3}
+    ready3: {fileID: 21300000, guid: 7030fc8f926f4028a7c140909f75f069, type: 3}
+  - characterIndex: 7
+    displayName: 军人
+    skinIndex: 1
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: 59fc0887696b42ebb1589d6919e8e99d, type: 3}
+    up: {fileID: 21300000, guid: a6d285a9e9154c14be06252939b9d4a2, type: 3}
+    left: {fileID: 21300000, guid: bf74d0aafc214948a5934fad7432bf5a, type: 3}
+    right: {fileID: 21300000, guid: af269d8d6ed94f489cb3a507581d0622, type: 3}
+    ready1: {fileID: 21300000, guid: 6e571e2705f147c1a1ec60149205e10a, type: 3}
+    ready2: {fileID: 21300000, guid: 8758b0f86e574fb1b5bbd0c97fbdf1a1, type: 3}
+    ready3: {fileID: 21300000, guid: 463b5b276bb845bd8aa94156ba66fcd8, type: 3}
+  - characterIndex: 7
+    displayName: 军人
+    skinIndex: 2
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: a64c439e0365469587c11213e610d762, type: 3}
+    up: {fileID: 21300000, guid: 3ee077ea6f7d493d8a4c537531fef0c3, type: 3}
+    left: {fileID: 21300000, guid: a55293f04fa445f08a16bb8f8203a43c, type: 3}
+    right: {fileID: 21300000, guid: 80e92c08a7c34722a0c2e28f04fd56ea, type: 3}
+    ready1: {fileID: 21300000, guid: 5f2b71726792488296e8881d93ba6954, type: 3}
+    ready2: {fileID: 21300000, guid: 7833604fea0140b98cbd7a8399f11c6f, type: 3}
+    ready3: {fileID: 21300000, guid: f32ab64407f74e4b90bc6dbc48ad9cd2, type: 3}
+  - characterIndex: 8
+    displayName: 巡警
+    skinIndex: 0
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: 381b2ea757e04530a6848ca9859591da, type: 3}
+    up: {fileID: 21300000, guid: e4647f7691244ab5be4d5f82905827b1, type: 3}
+    left: {fileID: 21300000, guid: 80741c17e0f14cdea35036fefb34093a, type: 3}
+    right: {fileID: 21300000, guid: f68c8e68a84b4257bbd6991f809196a8, type: 3}
+    ready1: {fileID: 21300000, guid: 8ff4d5c7ca94475ea131f953f6e8a473, type: 3}
+    ready2: {fileID: 21300000, guid: 4b5d2d6e92ad4459b5dfb8d37a96fff0, type: 3}
+    ready3: {fileID: 21300000, guid: 65e7673b6adf4eb0b0a78d45e1d2c071, type: 3}
+  - characterIndex: 8
+    displayName: 巡警
+    skinIndex: 1
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: 6d44e85b883744a3be879e594928a088, type: 3}
+    up: {fileID: 21300000, guid: ecd6b095bf2b4e5e8eb4790174cb05be, type: 3}
+    left: {fileID: 21300000, guid: d998b5af59094c07883cccfb06f25943, type: 3}
+    right: {fileID: 21300000, guid: be61fa30782649edad910477c0e50ba7, type: 3}
+    ready1: {fileID: 21300000, guid: 84668d0e90ec4bc7aa3cb6d8087049e7, type: 3}
+    ready2: {fileID: 21300000, guid: 76155b9b6ccc4320ae5c7ec62f0c6925, type: 3}
+    ready3: {fileID: 21300000, guid: 8727cf321f1d40039b7e8c1acfc0acfe, type: 3}
+  - characterIndex: 8
+    displayName: 巡警
+    skinIndex: 2
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: a7d9241adc084eb0b9649ecf21be95ac, type: 3}
+    up: {fileID: 21300000, guid: 5aca99a5e3dc46c0ab4794b2b2dc3384, type: 3}
+    left: {fileID: 21300000, guid: 1b85027b39054e25a5a2e988f2da78aa, type: 3}
+    right: {fileID: 21300000, guid: b2608234c11c4728ba2044119754fe1c, type: 3}
+    ready1: {fileID: 21300000, guid: eed678dcdd6c49cdb21f697be0f88e6f, type: 3}
+    ready2: {fileID: 21300000, guid: e7efe6754de8466182e672e513f5184a, type: 3}
+    ready3: {fileID: 21300000, guid: 90f456082a694e4db779f8c093c55a56, type: 3}
+  - characterIndex: 9
+    displayName: 消防员
+    skinIndex: 0
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: 7134e914a09e4b0a910632af7ca2971f, type: 3}
+    up: {fileID: 21300000, guid: cc64a6b263fc4b0c9335d02e99033dc9, type: 3}
+    left: {fileID: 21300000, guid: 311b88ae413643b1a4c37a926a17d0ca, type: 3}
+    right: {fileID: 21300000, guid: 3da39363dac14520b676efe8cd1a5f76, type: 3}
+    ready1: {fileID: 21300000, guid: e46e65bdd4df4c829e5871d904d2b72b, type: 3}
+    ready2: {fileID: 21300000, guid: b723d3de01fb4771aa02bbb75df17ecb, type: 3}
+    ready3: {fileID: 21300000, guid: ff4dc73055e44630a5eeb7d3db3add7f, type: 3}
+  - characterIndex: 9
+    displayName: 消防员
+    skinIndex: 1
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: 72edfcda74044e18ab1e32a1331bb10f, type: 3}
+    up: {fileID: 21300000, guid: ab4bd71ee28b49fc8ae894a42ed0ee90, type: 3}
+    left: {fileID: 21300000, guid: 5f9c1c8c083b4561ae8c5cb20555344f, type: 3}
+    right: {fileID: 21300000, guid: 9e240b9698ae49d798f58c51e40881ee, type: 3}
+    ready1: {fileID: 21300000, guid: bf86cb3d4f7044e7a86b1b95911923db, type: 3}
+    ready2: {fileID: 21300000, guid: 5b9df63bf9764389b60ec03b373cfa4d, type: 3}
+    ready3: {fileID: 21300000, guid: 74680aba54fc4264a3fb323a7f8d7f2f, type: 3}
+  - characterIndex: 9
+    displayName: 消防员
+    skinIndex: 2
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: b10255410bd3450c86f752a14c9ad21e, type: 3}
+    up: {fileID: 21300000, guid: bdff49ad95b5493f97c20a88126c39e8, type: 3}
+    left: {fileID: 21300000, guid: 513986dbbeba4c13a9dad4d840623a81, type: 3}
+    right: {fileID: 21300000, guid: 29059b95452d4e7e86dd9891d85ed465, type: 3}
+    ready1: {fileID: 21300000, guid: 7bd840f4f96e4c29a8ccae580edcdfcf, type: 3}
+    ready2: {fileID: 21300000, guid: e0b40e95775b4404abcb1c5b2ae6684b, type: 3}
+    ready3: {fileID: 21300000, guid: f43fd658d82547868b142c9525e0f651, type: 3}
+  - characterIndex: 10
+    displayName: 医生
+    skinIndex: 0
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: 6bde2d8840ec47adad31c3b45638ecf2, type: 3}
+    up: {fileID: 21300000, guid: a2b8c95405fe48f091b9a517261a3ee7, type: 3}
+    left: {fileID: 21300000, guid: 61ec08a0de6349bfbd7352b24a0c7661, type: 3}
+    right: {fileID: 21300000, guid: b94a6618bd63432dadb5b4b729f1e8e6, type: 3}
+    ready1: {fileID: 21300000, guid: 4de43b2923a34d2bb1b07066404f9ad2, type: 3}
+    ready2: {fileID: 21300000, guid: 3d61dd9c106841d2a102f1379bc66699, type: 3}
+    ready3: {fileID: 21300000, guid: d0c2df9c8f3f47e9b5fb77c783fb0e7f, type: 3}
+  - characterIndex: 10
+    displayName: 医生
+    skinIndex: 1
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: ff040b2f797d43d89fc5cc919636af38, type: 3}
+    up: {fileID: 21300000, guid: cdddf374e4e04d4996dd7fb2ce8cc3d3, type: 3}
+    left: {fileID: 21300000, guid: fbbcdff24a9a436f8453842bc0e00784, type: 3}
+    right: {fileID: 21300000, guid: e932bf8a92c949eb889afebb45ed1600, type: 3}
+    ready1: {fileID: 21300000, guid: 0594bddff0d54aa4aba7e1b0a0766e9d, type: 3}
+    ready2: {fileID: 21300000, guid: 0a769b8c3ffb4672b192292d469b5e36, type: 3}
+    ready3: {fileID: 21300000, guid: 45f96d726ac74cfd8d005795e2eb2952, type: 3}
+  - characterIndex: 10
+    displayName: 医生
+    skinIndex: 2
+    requiresCleanup: 0
+    down: {fileID: 21300000, guid: 74798a70088440be9a75dac7435b363f, type: 3}
+    up: {fileID: 21300000, guid: 6b59ea34eda749fabb43c719c52677f0, type: 3}
+    left: {fileID: 21300000, guid: d75f77e53a374e2f9194d53de24eb707, type: 3}
+    right: {fileID: 21300000, guid: 8750d00fc9554747a84a0c1d88fb1f18, type: 3}
+    ready1: {fileID: 21300000, guid: a43c9210fd4e4e959ba86495e0582a2a, type: 3}
+    ready2: {fileID: 21300000, guid: d434963db29c4fd58a51056731ae0879, type: 3}
+    ready3: {fileID: 21300000, guid: 038bf0c6d9e248fb89fe6861293ed54d, type: 3}

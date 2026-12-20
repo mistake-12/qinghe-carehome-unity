@@ -1,0 +1,7 @@
+{
+    "name": "QingHeCareHome.Core",
+    "rootNamespace": "QingHeCareHome.Core",
+    "references": [],
+    "allowUnsafeCode": false,
+    "autoReferenced": true
+}

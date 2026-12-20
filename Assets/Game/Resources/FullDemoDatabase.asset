@@ -1,0 +1,919 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d82c9d1f45d4a54b6df20f58e109bc3, type: 3}
+  m_Name: FullDemoDatabase
+  m_EditorClassIdentifier: 
+  schemaVersion: 5
+  dayStartHour: 8
+  dayEndHour: 20
+  gameMinutesPerRealSecond: 2
+  nightSeconds: 180
+  totalDays: 7
+  playerMoveSpeed: 4.5
+  enemyMoveSpeed: 4
+  initialMoney: 120
+  initialFate: 60
+  initialHealth: 100
+  inventorySlots: 6
+  hitInvulnerabilitySeconds: 0.25
+  civilianAlarmSeconds: 8
+  remoteCombatStepSeconds: 2
+  nameSpreadChance: 0.4
+  askNameChance: 0.45
+  askAreaChance: 0.55
+  cooperationChance: 0.35
+  pickpocketChance: 0.45
+  conversationMinutes: 15
+  askNameMinutes: 30
+  askAreaMinutes: 15
+  cooperationMinutes: 15
+  pickpocketMinutes: 15
+  workMinutes: 60
+  shoppingMinutes: 5
+  simpleMealCost: 20
+  simpleMealMinutes: 20
+  simpleMealHealing: 10
+  treatmentCost: 60
+  treatmentMinutes: 30
+  treatmentHealing: 50
+  entertainmentCost: 30
+  entertainmentMinutes: 30
+  entertainmentSanity: 30
+  trainingCost: 50
+  trainingMinutes: 60
+  investigationCost: 40
+  investigationMinutes: 30
+  dangerInformationCost: 50
+  dangerInformationMinutes: 20
+  bribeCost: 40
+  bribeMinutes: 20
+  dayMurderFatePenalty: 20
+  murderSanityPenalty: 20
+  civilianWitnessRadius: 8
+  cleanerWitnessRadius: 5
+  lawWitnessRadius: 9
+  corpseInteractionRadius: 1.8
+  conversationRadius: 2
+  entranceInteractionRadius: 2.2
+  visibleCombatRadius: 14
+  corpseAfterLootSeconds: 30
+  weapons:
+  - weapon: 0
+    displayName: "\u5315\u9996"
+    damage: 18
+    cooldown: 0.65
+    enemyPrepare: 0.24
+    range: 1.15
+    angle: 180
+    projectileSpeed: 0
+    projectileCount: 1
+    spread: 0
+    price: 80
+    lungeDistance: 1.5
+    lungeDuration: 0.12
+  - weapon: 1
+    displayName: "\u780D\u5200"
+    damage: 26
+    cooldown: 0.9
+    enemyPrepare: 0.4
+    range: 1.45
+    angle: 180
+    projectileSpeed: 0
+    projectileCount: 1
+    spread: 0
+    price: 130
+    lungeDistance: 0
+    lungeDuration: 0.12
+  - weapon: 2
+    displayName: "\u7535\u68CD"
+    damage: 20
+    cooldown: 0.8
+    enemyPrepare: 0.36
+    range: 4.8
+    angle: 24
+    projectileSpeed: 0
+    projectileCount: 1
+    spread: 0
+    price: 150
+    lungeDistance: 0
+    lungeDuration: 0.12
+  - weapon: 3
+    displayName: "\u5927\u9524"
+    damage: 42
+    cooldown: 1.35
+    enemyPrepare: 0.7
+    range: 1.35
+    angle: 90
+    projectileSpeed: 0
+    projectileCount: 1
+    spread: 0
+    price: 180
+    lungeDistance: 0
+    lungeDuration: 0.12
+  - weapon: 4
+    displayName: "\u624B\u67AA"
+    damage: 24
+    cooldown: 0.85
+    enemyPrepare: 0.35
+    range: 8
+    angle: 6
+    projectileSpeed: 10
+    projectileCount: 1
+    spread: 0
+    price: 170
+    lungeDistance: 0
+    lungeDuration: 0.12
+  - weapon: 5
+    displayName: "\u5439\u7BAD"
+    damage: 12
+    cooldown: 0.45
+    enemyPrepare: 0.22
+    range: 7
+    angle: 5
+    projectileSpeed: 13
+    projectileCount: 1
+    spread: 0
+    price: 110
+    lungeDistance: 0
+    lungeDuration: 0.12
+  - weapon: 6
+    displayName: "\u9730\u5F39\u67AA"
+    damage: 10
+    cooldown: 1.3
+    enemyPrepare: 0.55
+    range: 5.5
+    angle: 44
+    projectileSpeed: 10
+    projectileCount: 5
+    spread: 44
+    price: 220
+    lungeDistance: 0
+    lungeDuration: 0.12
+  - weapon: 7
+    displayName: "\u5730\u96F7"
+    damage: 55
+    cooldown: 1.8
+    enemyPrepare: 0.8
+    range: 1.1
+    angle: 360
+    projectileSpeed: 0
+    projectileCount: 1
+    spread: 0
+    price: 60
+    lungeDistance: 0
+    lungeDuration: 0.12
+  jobs:
+  - job: 0
+    displayName: "\u4FBF\u5229\u5E97\u5E97\u5458"
+    wage: 22
+    bonus: "\u9B45\u529B+0.05"
+  - job: 1
+    displayName: "\u529E\u516C\u5BA4\u804C\u5458"
+    wage: 28
+    bonus: "\u65E0"
+  - job: 2
+    displayName: "\u9910\u5385\u670D\u52A1\u5458"
+    wage: 24
+    bonus: "\u9B45\u529B+0.10"
+  - job: 3
+    displayName: "\u53A8\u5E08"
+    wage: 30
+    bonus: "\u6CBB\u7597\u6D88\u8D39-10%"
+  - job: 4
+    displayName: "\u5DE5\u5730\u5DE5\u4EBA"
+    wage: 34
+    bonus: "\u529B\u91CF+0.10"
+  - job: 5
+    displayName: "\u6821\u56ED\u52A9\u6559"
+    wage: 26
+    bonus: "\u8BAD\u7EC3\u6D88\u8D39-10%"
+  - job: 6
+    displayName: "\u7F51\u5427\u7BA1\u7406\u5458"
+    wage: 23
+    bonus: "\u6253\u542C\u8D39\u7528-10%"
+  - job: 7
+    displayName: "\u5FEB\u9012\u5458"
+    wage: 27
+    bonus: "\u654F\u6377+0.10"
+  - job: 8
+    displayName: "\u4FDD\u5B89"
+    wage: 32
+    bonus: "\u4F53\u8D28+1\u9897\u5FC3"
+  - job: 9
+    displayName: "\u6E05\u6D01\u5DE5"
+    wage: 20
+    bonus: "\u4E0D\u6613\u5F15\u8D77\u5E02\u6C11\u6CE8\u610F"
+  - job: 10
+    displayName: "\u62A4\u58EB"
+    wage: 29
+    bonus: "\u6CBB\u7597\u91CF+20%"
+  - job: 11
+    displayName: "\u65E0\u4E1A\u8005"
+    wage: 0
+    bonus: "\u5F00\u5C40\u91D1\u94B1+100"
+  items:
+  - id: bandage
+    displayName: "\u7EF7\u5E26"
+    price: 35
+    effect: "\u6062\u590D20 HP"
+    amount: 20
+    durationSeconds: 0
+  - id: first_aid
+    displayName: "\u6025\u6551\u5305"
+    price: 80
+    effect: "\u6062\u590D50 HP"
+    amount: 50
+    durationSeconds: 0
+  - id: painkiller
+    displayName: "\u6B62\u75DB\u5242"
+    price: 45
+    effect: "30\u79D2\u79FB\u52A8\u901F\u5EA6+10%"
+    amount: 10
+    durationSeconds: 30
+  - id: armor_basic
+    displayName: "\u666E\u901A\u9632\u5177"
+    price: 120
+    effect: "20\u62A4\u7532"
+    amount: 20
+    durationSeconds: 0
+  - id: armor_advanced
+    displayName: "\u9AD8\u7EA7\u9632\u5177"
+    price: 240
+    effect: "40\u62A4\u7532"
+    amount: 40
+    durationSeconds: 0
+  - id: mask_invisible
+    displayName: "\u9690\u8EAB\u9762\u5177"
+    price: 180
+    effect: "\u591C\u665A\u9690\u8EAB\u81F3\u9996\u6B21\u653B\u51FB"
+    amount: 0
+    durationSeconds: 0
+  - id: mask_anonymous
+    displayName: "\u533F\u540D\u9762\u5177"
+    price: 140
+    effect: "\u963B\u6B62\u964C\u751F\u76EE\u51FB\u65B0\u589E\u59D3\u540D"
+    amount: 0
+    durationSeconds: 0
+  - id: mask_coop
+    displayName: "\u5408\u4F5C\u9762\u5177"
+    price: 100
+    effect: "\u5408\u4F5C\u53CC\u65B9\u514D\u4F24"
+    amount: 0
+    durationSeconds: 0
+  traits:
+  - trait: 0
+    displayName: "\u5077\u7AA5"
+    description: "\u76EE\u7779\u6709\u6548\u591C\u95F4\u51FB\u6740\u83B7\u5F9710%\u6536\u76CA"
+    decisionGuidance: "\u4EB2\u773C\u89C2\u5BDF\u6218\u6597\u80FD\u83B7\u5F97\u6536\u76CA\uFF0C\u503E\u5411
+      OBSERVE\u3001FOLLOW_TARGET \u6216\u5B89\u5168\u8DDD\u79BB\u65C1\u89C2\uFF0C\u4F46\u88AB\u53D1\u73B0\u6216\u53D7\u4F24\u540E\u5E94\u64A4\u79BB\u3002"
+  - trait: 1
+    displayName: "\u6D17\u94B1"
+    description: "\u5DE5\u8D44\xD72"
+    decisionGuidance: "\u5DE5\u4F5C\u6536\u5165\u66F4\u9AD8\uFF0C\u56E0\u6B64\u8D44\u6E90\u4E0D\u8DB3\u65F6
+      WORK \u4EF7\u503C\u660E\u663E\u4E0A\u5347\uFF1B\u6709\u94B1\u540E\u66F4\u9002\u5408
+      SHOP\u3001HEAL \u6216\u8BAD\u7EC3\uFF0C\u4E0D\u80FD\u51ED\u7A7A\u589E\u52A0\u91D1\u94B1\u3002"
+  - trait: 2
+    displayName: "\u6740\u624B"
+    description: "\u6740\u4EBA\u4E0D\u964D\u4F4E\u7406\u667A"
+    decisionGuidance: "\u6740\u4EBA\u4E0D\u4F1A\u964D\u4F4E\u7406\u667A\uFF0C\u66F4\u80FD\u627F\u53D7
+      HUNT \u7684\u5FC3\u7406\u4EE3\u4EF7\uFF1B\u4ECD\u9700\u8861\u91CF\u751F\u547D\u3001\u88C5\u5907\u3001\u76EE\u51FB\u548C\u590D\u4EC7\u98CE\u9669\u3002"
+  - trait: 3
+    displayName: "\u8DDF\u8E2A"
+    description: "\u4EA4\u8C08\u540E\u8BB0\u5F55\u6700\u540E\u533A\u57DF"
+    decisionGuidance: "\u4EA4\u8C08\u540E\u66F4\u5BB9\u6613\u638C\u63E1\u5BF9\u65B9\u53BB\u5411\uFF0CTALK\u3001INVESTIGATE\u3001FOLLOW_KNOWN_PERSON
+      \u548C FOLLOW_TARGET \u7684\u60C5\u62A5\u4EF7\u503C\u66F4\u9AD8\u3002"
+  - trait: 4
+    displayName: "\u66B4\u529B"
+    description: "\u6CBB\u5B89\u76EE\u51FB\u4E0D\u963B\u6B62\u591C\u95F4\u6536\u76CA"
+    decisionGuidance: "\u6CBB\u5B89\u76EE\u51FB\u4E0D\u4F1A\u963B\u6B62\u591C\u95F4\u6536\u76CA\uFF0C\u66F4\u6562\u5728\u6709\u76EE\u51FB\u98CE\u9669\u65F6\u6218\u6597\uFF1B\u8FD9\u4E0D\u514D\u9664\u4F24\u5BB3\u548C\u6B7B\u4EA1\u98CE\u9669\u3002"
+  - trait: 5
+    displayName: "\u8BC8\u9A97"
+    description: "\u591C\u665A\u968F\u673A\u4F7F\u7528\u53E6\u4E00\u80A4\u8272\u5916\u89C2"
+    decisionGuidance: "\u64C5\u957F\u9690\u85CF\u8EAB\u4EFD\u548C\u5236\u9020\u8BEF\u5224\uFF0C\u504F\u597D
+      TALK\u3001SEEK_COOPERATION\u3001FOLLOW_TARGET \u4E0E AMBUSH\uFF0C\u4E5F\u53EF\u80FD\u4E3A\u4E86\u957F\u671F\u5229\u76CA\u6682\u65F6\u53CB\u5584\u3002"
+  - trait: 6
+    displayName: "\u6F5C\u9003"
+    description: "\u591C\u5E55\u964D\u4E34\u65F6\u4E0D\u5F3A\u5236\u56DE\u5BB6"
+    decisionGuidance: "\u591C\u5E55\u5F00\u59CB\u4E0D\u4F1A\u88AB\u5F3A\u5236\u9001\u56DE\u5BB6\uFF0C\u64C5\u957F\u9009\u62E9
+      FLEE\u3001HIDE\u3001PATROL \u6216\u8FDC\u79BB\u5371\u9669\u7684\u5730\u70B9\u3002"
+  - trait: 7
+    displayName: "\u52AB\u532A"
+    description: "\u770B\u5230\u547D\u8FD0\u5206\u7EA7"
+    decisionGuidance: "\u80FD\u7C97\u7565\u5224\u65AD\u4ED6\u4EBA\u547D\u8FD0\u538B\u529B\uFF0C\u503E\u5411\u6311\u9009\u6536\u76CA\u9AD8\u4E14\u98CE\u9669\u53EF\u63A7\u7684\u76EE\u6807\uFF0C\u4E0D\u4EE3\u8868\u5FC5\u987B\u4E3B\u52A8\u653B\u51FB\u3002"
+  - trait: 8
+    displayName: "\u6A21\u4EFF"
+    description: "\u53D7\u5230\u4F24\u5BB3\xD70.75"
+    decisionGuidance: "\u627F\u53D7\u7684\u4F24\u5BB3\u8F83\u4F4E\uFF0C\u53EF\u4EE5\u6BD4\u540C\u7B49\u751F\u547D\u7684\u4EBA\u7565\u591A\u627F\u62C5\u98CE\u9669\uFF0C\u4E5F\u9002\u5408\u4FDD\u62A4\u76DF\u53CB\u6216\u62D6\u5EF6\u654C\u4EBA\u3002"
+  - trait: 9
+    displayName: "\u7A83\u8D3C"
+    description: "\u767D\u5929\u53EF\u5077\u94B1"
+    decisionGuidance: "\u767D\u5929\u793E\u4EA4\u63A5\u89E6\u53EF\u80FD\u5E26\u6765\u5077\u7A83\u673A\u4F1A\uFF0CTALK\u3001FOLLOW_KNOWN_PERSON
+      \u548C ASK_NAME \u7684\u8D44\u6E90\u4EF7\u503C\u66F4\u9AD8\uFF0C\u4F46\u5173\u7CFB\u4E0E\u62A5\u590D\u98CE\u9669\u4ECD\u5B58\u5728\u3002"
+  - trait: 10
+    displayName: "\u7EBF\u4EBA"
+    description: "\u8FA8\u8BA4\u6D3B\u5C38\u548C\u5B7D\u79CD"
+    decisionGuidance: "\u80FD\u8FA8\u8BA4\u7279\u6B8A\u8EAB\u4EFD\uFF0CINVESTIGATE\u3001OBSERVE\u3001WARN
+      \u548C\u57FA\u4E8E\u53EF\u9760\u60C5\u62A5\u7684\u76EE\u6807\u9009\u62E9\u66F4\u6709\u4EF7\u503C\u3002"
+  - trait: 11
+    displayName: "\u5B88\u95E8"
+    description: "\u53EF\u5728\u5BB6\u8DF3\u8FC7\u591C\u665A"
+    decisionGuidance: "\u5728\u5BB6\u80FD\u5B89\u5168\u8DF3\u8FC7\u591C\u665A\uFF0C\u4F4E\u751F\u547D\u3001\u547D\u8FD0\u538B\u529B\u4E0D\u9AD8\u6216\u7F3A\u4E4F\u76EE\u6807\u65F6
+      HIDE/GO_HOME \u7684\u4EF7\u503C\u5F88\u9AD8\u3002"
+  personalities:
+  - personality: 0
+    displayName: "\u5584\u826F"
+    preferredWeapon: 2
+    decisionGuidance: "\u91CD\u89C6\u4E92\u60E0\u3001\u6C9F\u901A\u548C\u907F\u514D\u65E0\u8C13\u4F24\u5BB3\uFF1B\u4F1A\u5E2E\u52A9\u53EF\u4FE1\u7684\u4EBA\uFF0C\u4F46\u906D\u5230\u80CC\u53DB\u6216\u547D\u8FD0\u6FD2\u5371\u65F6\u4E5F\u4F1A\u81EA\u4FDD\uFF0C\u4E0D\u4F1A\u65E0\u6761\u4EF6\u4FE1\u4EFB\u3002"
+    aggression: 0.22
+    caution: 0.58
+    sociability: 0.78
+    altruism: 0.72
+    opportunism: 0.22
+    unpredictability: 0.12
+    survivalPriority: 0.62
+  - personality: 1
+    displayName: "\u52C7\u6562"
+    preferredWeapon: 1
+    decisionGuidance: "\u613F\u610F\u627F\u62C5\u7ECF\u8FC7\u5224\u65AD\u7684\u98CE\u9669\u3001\u4FDD\u62A4\u76DF\u53CB\u5E76\u6B63\u9762\u89E3\u51B3\u5A01\u80C1\uFF1B\u52C7\u6562\u4E0D\u7B49\u4E8E\u9C81\u83BD\uFF0C\u91CD\u4F24\u6216\u60C5\u62A5\u4E0D\u8DB3\u65F6\u4F1A\u51C6\u5907\u6216\u64A4\u79BB\u3002"
+    aggression: 0.62
+    caution: 0.36
+    sociability: 0.55
+    altruism: 0.58
+    opportunism: 0.32
+    unpredictability: 0.18
+    survivalPriority: 0.56
+  - personality: 2
+    displayName: "\u66B4\u529B"
+    preferredWeapon: 3
+    decisionGuidance: "\u66F4\u5BB9\u6613\u7528\u5A01\u80C1\u548C\u6218\u6597\u89E3\u51B3\u51B2\u7A81\uFF0C\u504F\u7231\u9AD8\u6536\u76CA\u76EE\u6807\uFF1B\u4ECD\u4F1A\u8003\u8651\u4F24\u52BF\u3001\u88C5\u5907\u3001\u4EBA\u6570\u5DEE\u548C\u547D\u8FD0\u538B\u529B\uFF0C\u4E0D\u5E94\u6C38\u8FDC\u9009\u62E9\u730E\u6740\u3002"
+    aggression: 0.86
+    caution: 0.22
+    sociability: 0.28
+    altruism: 0.12
+    opportunism: 0.66
+    unpredictability: 0.26
+    survivalPriority: 0.48
+  - personality: 3
+    displayName: "\u61E6\u5F31"
+    preferredWeapon: 5
+    decisionGuidance: "\u4F18\u5148\u964D\u4F4E\u66B4\u9732\u548C\u53D7\u4F24\u98CE\u9669\uFF0C\u504F\u7231\u8FDC\u7A0B\u6B66\u5668\u3001\u9690\u85CF\u3001\u89C2\u5BDF\u4E0E\u6709\u9000\u8DEF\u7684\u5408\u4F5C\uFF1B\u547D\u8FD0\u5371\u6025\u65F6\u53EF\u80FD\u4F0F\u51FB\u5F31\u8005\u800C\u975E\u6B63\u9762\u5BF9\u6297\u3002"
+    aggression: 0.24
+    caution: 0.9
+    sociability: 0.42
+    altruism: 0.28
+    opportunism: 0.58
+    unpredictability: 0.16
+    survivalPriority: 0.92
+  - personality: 4
+    displayName: "\u90AA\u6076"
+    preferredWeapon: 0
+    decisionGuidance: "\u91CD\u89C6\u4E2A\u4EBA\u5229\u76CA\u548C\u53EF\u5426\u8BA4\u6027\uFF0C\u5584\u7528\u865A\u5047\u5408\u4F5C\u3001\u5C3E\u968F\u3001\u4F0F\u51FB\u4E0E\u80CC\u53DB\uFF1B\u5728\u516C\u5F00\u98CE\u9669\u9AD8\u6216\u6536\u76CA\u4E0D\u8DB3\u65F6\u4F1A\u514B\u5236\u3002"
+    aggression: 0.68
+    caution: 0.48
+    sociability: 0.5
+    altruism: 0.08
+    opportunism: 0.92
+    unpredictability: 0.3
+    survivalPriority: 0.66
+  - personality: 5
+    displayName: "\u75AF\u72C2"
+    preferredWeapon: 6
+    decisionGuidance: "\u60C5\u7EEA\u548C\u4F4E\u7406\u667A\u4F1A\u653E\u5927\u5192\u9669\u4E0E\u7A81\u7136\u6539\u53D8\u8BA1\u5212\uFF0C\u4F46\u4ECD\u53D7\u771F\u5B9E\u77E5\u8BC6\u548C\u751F\u5B58\u6761\u4EF6\u7EA6\u675F\uFF1B\u7406\u667A\u8F83\u9AD8\u65F6\u4E5F\u80FD\u77ED\u6682\u7406\u6027\u51C6\u5907\u3002"
+    aggression: 0.72
+    caution: 0.22
+    sociability: 0.44
+    altruism: 0.24
+    opportunism: 0.54
+    unpredictability: 0.94
+    survivalPriority: 0.38
+  - personality: 6
+    displayName: "\u6C42\u751F"
+    preferredWeapon: 4
+    decisionGuidance: "\u6301\u7EED\u6BD4\u8F83\u8D44\u6E90\u3001\u4F24\u52BF\u3001\u547D\u8FD0\u548C\u64A4\u9000\u8DEF\u7EBF\uFF0C\u504F\u7231\u51C6\u5907\u5145\u5206\u540E\u884C\u52A8\uFF1B\u5371\u673A\u8D8A\u9AD8\u8D8A\u52A1\u5B9E\uFF0C\u53EF\u80FD\u5408\u4F5C\u4E5F\u53EF\u80FD\u53CA\u65F6\u6B62\u635F\u3002"
+    aggression: 0.42
+    caution: 0.78
+    sociability: 0.4
+    altruism: 0.26
+    opportunism: 0.7
+    unpredictability: 0.12
+    survivalPriority: 0.96
+  - personality: 7
+    displayName: "\u65E0\u79C1"
+    preferredWeapon: 2
+    decisionGuidance: "\u628A\u76DF\u53CB\u548C\u5F31\u8005\u7684\u5B89\u5168\u7F6E\u4E8E\u4E2A\u4EBA\u6536\u76CA\u4E4B\u524D\uFF0C\u503E\u5411\u5E2E\u52A9\u3001\u8B66\u544A\u548C\u627F\u62C5\u98CE\u9669\uFF1B\u82E5\u727A\u7272\u6BEB\u65E0\u4F5C\u7528\u4E5F\u4F1A\u5148\u6062\u590D\u6216\u5BFB\u627E\u63F4\u52A9\u3002"
+    aggression: 0.4
+    caution: 0.46
+    sociability: 0.7
+    altruism: 0.96
+    opportunism: 0.08
+    unpredictability: 0.1
+    survivalPriority: 0.48
+  agentActionRules:
+  - action: 1
+    actionId: WORK
+    allowDay: 1
+    allowNight: 0
+    requiresTarget: 0
+    targetMustBeKnown: 0
+    targetMustBeAlly: 0
+    targetMustBeRevenge: 0
+    minimumMoney: 0
+    minHoldSeconds: 7
+    maxHoldSeconds: 14
+    description: "\u524D\u5F80\u81EA\u5DF1\u7684\u5DE5\u4F5C\u5730\u70B9\u6362\u53D6\u7A33\u5B9A\u6536\u5165\uFF1B\u9002\u5408\u8D44\u91D1\u4E0D\u8DB3\u3001\u98CE\u9669\u51C6\u5907\u6216\u6D17\u94B1\u547D\u683C\u3002"
+    allowedLocations: []
+    parameterHints: "commitment \u51B3\u5B9A\u505C\u7559\u6295\u5165\uFF0Curgency
+      \u51B3\u5B9A\u8D76\u8DEF\u901F\u5EA6"
+  - action: 2
+    actionId: SHOP
+    allowDay: 1
+    allowNight: 0
+    requiresTarget: 0
+    targetMustBeKnown: 0
+    targetMustBeAlly: 0
+    targetMustBeRevenge: 0
+    minimumMoney: 35
+    minHoldSeconds: 5
+    maxHoldSeconds: 11
+    description: "\u8D2D\u4E70\u771F\u5B9E\u76EE\u5F55\u4E2D\u7684\u53EF\u8D1F\u62C5\u88C5\u5907\uFF1BresourceBudget
+      \u9650\u5236\u613F\u610F\u52A8\u7528\u7684\u73B0\u91D1\u6BD4\u4F8B\u3002"
+    allowedLocations:
+    - Shop
+    parameterHints: "resourceBudget \u5FC5\u987B\u4E0E\u8D2D\u4E70\u5FC5\u8981\u6027\u4E00\u81F4"
+  - action: 3
+    actionId: HEAL
+    allowDay: 1
+    allowNight: 0
+    requiresTarget: 0
+    targetMustBeKnown: 0
+    targetMustBeAlly: 0
+    targetMustBeRevenge: 0
+    minimumMoney: 60
+    minHoldSeconds: 6
+    maxHoldSeconds: 13
+    description: "\u53BB\u9910\u5385\u6CBB\u7597\u5DF2\u6709\u4F24\u52BF\uFF1B\u6EE1\u751F\u547D\u65F6\u65E0\u6548\uFF0C\u91CD\u4F24\u6216\u51C6\u5907\u591C\u6218\u65F6\u4F18\u5148\u7EA7\u4E0A\u5347\u3002"
+    allowedLocations:
+    - Restaurant
+    parameterHints: "\u53D7\u4F24\u8D8A\u91CD\u901A\u5E38 commitment \u8D8A\u9AD8"
+  - action: 4
+    actionId: ENTERTAIN
+    allowDay: 1
+    allowNight: 0
+    requiresTarget: 0
+    targetMustBeKnown: 0
+    targetMustBeAlly: 0
+    targetMustBeRevenge: 0
+    minimumMoney: 30
+    minHoldSeconds: 6
+    maxHoldSeconds: 12
+    description: "\u4ED8\u8D39\u6062\u590D\u7406\u667A\uFF1B\u4F4E\u7406\u667A\u3001\u75AF\u72C2\u51B2\u52A8\u6216\u8FDE\u7EED\u521B\u4F24\u540E\u66F4\u6709\u4EF7\u503C\u3002"
+    allowedLocations:
+    - Entertainment
+    parameterHints: "\u4F4E\u7406\u667A\u53EF\u63D0\u9AD8 commitment\uFF0C\u4F46\u4E0D\u80FD\u5FFD\u7565\u547D\u8FD0\u5371\u673A"
+  - action: 18
+    actionId: TRAIN_STRENGTH
+    allowDay: 1
+    allowNight: 0
+    requiresTarget: 0
+    targetMustBeKnown: 0
+    targetMustBeAlly: 0
+    targetMustBeRevenge: 0
+    minimumMoney: 50
+    minHoldSeconds: 8
+    maxHoldSeconds: 15
+    description: "\u82B1\u94B1\u8BAD\u7EC3\u529B\u91CF\uFF0C\u6539\u5584\u8FD1\u6218\u4E0E\u4F24\u5BB3\u80FD\u529B\uFF1B\u9002\u5408\u6709\u4F59\u94B1\u4E14\u77ED\u671F\u5A01\u80C1\u8F83\u4F4E\u65F6\u3002"
+    allowedLocations:
+    - Campus
+    parameterHints: "\u8FD1\u6218\u6B66\u5668\u548C\u52C7\u6562/\u66B4\u529B\u503E\u5411\u53EF\u63D0\u9AD8\u4EF7\u503C"
+  - action: 19
+    actionId: TRAIN_AGILITY
+    allowDay: 1
+    allowNight: 0
+    requiresTarget: 0
+    targetMustBeKnown: 0
+    targetMustBeAlly: 0
+    targetMustBeRevenge: 0
+    minimumMoney: 50
+    minHoldSeconds: 8
+    maxHoldSeconds: 15
+    description: "\u82B1\u94B1\u8BAD\u7EC3\u654F\u6377\uFF0C\u6539\u5584\u79FB\u52A8\u548C\u8131\u79BB\u80FD\u529B\uFF1B\u9002\u5408\u8C28\u614E\u3001\u8FDC\u7A0B\u6216\u6C42\u751F\u8BA1\u5212\u3002"
+    allowedLocations:
+    - Campus
+    parameterHints: "\u8C28\u614E\u3001\u9003\u8DD1\u6216\u8FFD\u8E2A\u8BA1\u5212\u53EF\u63D0\u9AD8\u4EF7\u503C"
+  - action: 6
+    actionId: INVESTIGATE
+    allowDay: 1
+    allowNight: 0
+    requiresTarget: 0
+    targetMustBeKnown: 0
+    targetMustBeAlly: 0
+    targetMustBeRevenge: 0
+    minimumMoney: 40
+    minHoldSeconds: 6
+    maxHoldSeconds: 13
+    description: "\u8D2D\u4E70\u6216\u641C\u7D22\u59D3\u540D\u4E0E\u516C\u5F00\u60C5\u62A5\uFF1B\u53EA\u6709\u60C5\u62A5\u4E0D\u8DB3\u4E14\u8D44\u91D1\u5141\u8BB8\u65F6\u624D\u503C\u5F97\u3002"
+    allowedLocations:
+    - InternetCafe
+    parameterHints: "Tracking/Informant \u6216\u7F3A\u5C11\u76EE\u6807\u65F6\u63D0\u9AD8
+      commitment"
+  - action: 7
+    actionId: TALK
+    allowDay: 1
+    allowNight: 0
+    requiresTarget: 1
+    targetMustBeKnown: 1
+    targetMustBeAlly: 0
+    targetMustBeRevenge: 0
+    minimumMoney: 0
+    minHoldSeconds: 5
+    maxHoldSeconds: 12
+    description: "\u4E0E\u5DF2\u5B9E\u9645\u63A5\u89E6\u6216\u8BA4\u8BC6\u7684\u4EBA\u4EA4\u6D41\uFF0C\u4EE5\u6539\u5584\u5173\u7CFB\u3001\u8BD5\u63A2\u610F\u56FE\u6216\u4EA4\u6362\u4FE1\u606F\u3002"
+    allowedLocations:
+    - Home
+    - Work
+    - Shop
+    - Restaurant
+    - Entertainment
+    - Danger
+    - Campus
+    - InternetCafe
+    parameterHints: "approach \u8868\u8FBE\u8C28\u614E\u3001\u5747\u8861\u6216\u5927\u80C6\u7684\u793E\u4EA4\u59FF\u6001"
+  - action: 20
+    actionId: ASK_NAME
+    allowDay: 1
+    allowNight: 0
+    requiresTarget: 1
+    targetMustBeKnown: 1
+    targetMustBeAlly: 0
+    targetMustBeRevenge: 0
+    minimumMoney: 0
+    minHoldSeconds: 5
+    maxHoldSeconds: 11
+    description: "\u5411\u5DF2\u63A5\u89E6\u4F46\u59D3\u540D\u672A\u77E5\u7684\u4EBA\u8BE2\u95EE\u59D3\u540D\uFF1B\u5BF9\u65B9\u53EF\u4EE5\u62D2\u7EDD\uFF0C\u4E0D\u80FD\u628A\u672A\u77E5\u59D3\u540D\u5F53\u6210\u5DF2\u77E5\u3002"
+    allowedLocations:
+    - Home
+    - Work
+    - Shop
+    - Restaurant
+    - Entertainment
+    - Danger
+    - Campus
+    - InternetCafe
+    parameterHints: "\u4F4E\u5173\u7CFB\u65F6\u5B9C\u8C28\u614E\uFF0C\u9AD8\u9B45\u529B\u53EF\u66F4\u76F4\u63A5"
+  - action: 21
+    actionId: SEEK_COOPERATION
+    allowDay: 1
+    allowNight: 0
+    requiresTarget: 1
+    targetMustBeKnown: 1
+    targetMustBeAlly: 0
+    targetMustBeRevenge: 0
+    minimumMoney: 0
+    minHoldSeconds: 6
+    maxHoldSeconds: 13
+    description: "\u5411\u5DF2\u77E5\u5BF9\u8C61\u63D0\u51FA\u4E34\u65F6\u5408\u4F5C\uFF1B\u5BF9\u65B9\u4F1A\u72EC\u7ACB\u5224\u65AD\u63A5\u53D7\u3001\u62D2\u7EDD\u6216\u65E5\u540E\u80CC\u53DB\u3002"
+    allowedLocations:
+    - Home
+    - Work
+    - Shop
+    - Restaurant
+    - Entertainment
+    - Danger
+    - Campus
+    - InternetCafe
+    parameterHints: "commitment \u8868\u8FBE\u5408\u4F5C\u6295\u5165\uFF0CriskTolerance
+      \u4F53\u73B0\u5BF9\u80CC\u53DB\u98CE\u9669\u7684\u63A5\u53D7\u5EA6"
+  - action: 22
+    actionId: FOLLOW_KNOWN_PERSON
+    allowDay: 1
+    allowNight: 0
+    requiresTarget: 1
+    targetMustBeKnown: 1
+    targetMustBeAlly: 0
+    targetMustBeRevenge: 0
+    minimumMoney: 0
+    minHoldSeconds: 6
+    maxHoldSeconds: 15
+    description: "\u5BFB\u627E\u6216\u5C3E\u968F\u5DF2\u77E5\u4EBA\u7269\u4EE5\u4EA4\u8C08\u3001\u89C2\u5BDF\u6216\u7EF4\u6301\u63A5\u89E6\uFF1B\u767D\u5929\u4E0D\u4F1A\u81EA\u52A8\u653B\u51FB\u3002"
+    allowedLocations:
+    - Home
+    - Work
+    - Shop
+    - Restaurant
+    - Entertainment
+    - Danger
+    - Campus
+    - InternetCafe
+    parameterHints: "\u8C28\u614E approach \u4FDD\u6301\u66F4\u8FDC\u8DDD\u79BB"
+  - action: 9
+    actionId: GO_HOME
+    allowDay: 1
+    allowNight: 0
+    requiresTarget: 0
+    targetMustBeKnown: 0
+    targetMustBeAlly: 0
+    targetMustBeRevenge: 0
+    minimumMoney: 0
+    minHoldSeconds: 8
+    maxHoldSeconds: 18
+    description: "\u8FD4\u56DE\u81EA\u5DF1\u7684\u4F4F\u5B85\uFF0C\u9002\u5408\u7ED3\u675F\u767D\u5929\u3001\u964D\u4F4E\u66B4\u9732\u6216\u4E3A\u591C\u665A\u505A\u51C6\u5907\u3002"
+    allowedLocations:
+    - Home
+    parameterHints: "commitment \u51B3\u5B9A\u5728\u5BB6\u505C\u7559\u65F6\u95F4"
+  - action: 0
+    actionId: WANDER
+    allowDay: 1
+    allowNight: 0
+    requiresTarget: 0
+    targetMustBeKnown: 0
+    targetMustBeAlly: 0
+    targetMustBeRevenge: 0
+    minimumMoney: 0
+    minHoldSeconds: 4
+    maxHoldSeconds: 11
+    description: "\u5728\u57CE\u5E02\u4E2D\u63A2\u7D22\u5E76\u5BFB\u627E\u65B0\u7684\u63A5\u89E6\u673A\u4F1A\uFF1B\u7F3A\u4E4F\u660E\u786E\u76EE\u6807\u65F6\u4F7F\u7528\u3002"
+    allowedLocations:
+    - Home
+    - Work
+    - Shop
+    - Restaurant
+    - Entertainment
+    - Danger
+    - Campus
+    - InternetCafe
+    parameterHints: "targetLocation \u53EF\u6307\u5B9A\u5408\u6CD5\u533A\u57DF\uFF0Curgency
+      \u901A\u5E38\u8F83\u4F4E"
+  - action: 10
+    actionId: HUNT
+    allowDay: 0
+    allowNight: 1
+    requiresTarget: 1
+    targetMustBeKnown: 1
+    targetMustBeAlly: 0
+    targetMustBeRevenge: 0
+    minimumMoney: 0
+    minHoldSeconds: 4
+    maxHoldSeconds: 13
+    description: "\u4E3B\u52A8\u8FFD\u51FB\u5DF2\u77E5\u4E14\u5B58\u6D3B\u7684\u76EE\u6807\u5E76\u8FDB\u5165\u6218\u6597\uFF1B\u5E94\u6743\u8861\u751F\u547D\u3001\u6B66\u5668\u3001\u5173\u7CFB\u3001\u76EE\u51FB\u548C\u547D\u8FD0\u538B\u529B\u3002"
+    allowedLocations:
+    - Home
+    - Work
+    - Shop
+    - Restaurant
+    - Entertainment
+    - Danger
+    - Campus
+    - InternetCafe
+    parameterHints: "riskTolerance\u3001commitment \u548C approach \u63A7\u5236\u8FFD\u51FB\u6295\u5165\u4E0E\u4EA4\u6218\u8DDD\u79BB"
+  - action: 23
+    actionId: HIDE
+    allowDay: 0
+    allowNight: 1
+    requiresTarget: 0
+    targetMustBeKnown: 0
+    targetMustBeAlly: 0
+    targetMustBeRevenge: 0
+    minimumMoney: 0
+    minHoldSeconds: 8
+    maxHoldSeconds: 20
+    description: "\u524D\u5F80\u4F4F\u5B85\u6216\u6240\u9009\u5730\u70B9\u9690\u85CF\uFF0C\u964D\u4F4E\u4E3B\u52A8\u63A5\u89E6\uFF1B\u9002\u5408\u91CD\u4F24\u3001\u7F3A\u4E4F\u88C5\u5907\u6216\u7B49\u5F85\u5C40\u52BF\u53D8\u5316\u3002"
+    allowedLocations:
+    - Home
+    - Work
+    - Shop
+    - Restaurant
+    - Entertainment
+    - Danger
+    - Campus
+    - InternetCafe
+    parameterHints: "\u4F4E riskTolerance \u548C\u9AD8 commitment \u8868\u793A\u66F4\u5F7B\u5E95\u8EB2\u907F"
+  - action: 24
+    actionId: PATROL
+    allowDay: 0
+    allowNight: 1
+    requiresTarget: 0
+    targetMustBeKnown: 0
+    targetMustBeAlly: 0
+    targetMustBeRevenge: 0
+    minimumMoney: 0
+    minHoldSeconds: 7
+    maxHoldSeconds: 17
+    description: "\u5728\u9009\u5B9A\u533A\u57DF\u5DE1\u67E5\uFF0C\u5BFB\u627E\u906D\u9047\u4E0E\u60C5\u62A5\uFF0C\u4F46\u4E0D\u9884\u5148\u6307\u5B9A\u653B\u51FB\u5BF9\u8C61\u3002"
+    allowedLocations:
+    - Home
+    - Work
+    - Shop
+    - Restaurant
+    - Entertainment
+    - Danger
+    - Campus
+    - InternetCafe
+    parameterHints: "urgency \u63A7\u5236\u5DE1\u903B\u901F\u5EA6\uFF0CriskTolerance
+      \u5F71\u54CD\u533A\u57DF\u9009\u62E9"
+  - action: 12
+    actionId: AMBUSH
+    allowDay: 0
+    allowNight: 1
+    requiresTarget: 0
+    targetMustBeKnown: 0
+    targetMustBeAlly: 0
+    targetMustBeRevenge: 0
+    minimumMoney: 0
+    minHoldSeconds: 7
+    maxHoldSeconds: 18
+    description: "\u5728\u5DF2\u77E5\u5730\u70B9\u7B49\u5F85\u673A\u4F1A\uFF0C\u9002\u5408\u8FD1\u6218\u3001\u8BC8\u9A97\u6216\u7F3A\u4E4F\u53EF\u9760\u5B9E\u65F6\u76EE\u6807\u65F6\u3002"
+    allowedLocations:
+    - Home
+    - Work
+    - Shop
+    - Restaurant
+    - Entertainment
+    - Danger
+    - Campus
+    - InternetCafe
+    parameterHints: "commitment \u51B3\u5B9A\u7B49\u5F85\u591A\u4E45\uFF0Capproach
+      \u51B3\u5B9A\u4F0F\u51FB\u5927\u80C6\u7A0B\u5EA6"
+  - action: 25
+    actionId: FOLLOW_TARGET
+    allowDay: 0
+    allowNight: 1
+    requiresTarget: 1
+    targetMustBeKnown: 1
+    targetMustBeAlly: 0
+    targetMustBeRevenge: 0
+    minimumMoney: 0
+    minHoldSeconds: 5
+    maxHoldSeconds: 16
+    description: "\u8DDF\u8E2A\u5DF2\u77E5\u76EE\u6807\u5E76\u4FDD\u6301\u8DDD\u79BB\u4EE5\u83B7\u53D6\u673A\u4F1A\uFF1B\u4E0D\u4F1A\u81EA\u52A8\u653B\u51FB\uFF0C\u540E\u7EED\u9700\u91CD\u65B0\u51B3\u7B56\u4E3A
+      HUNT\u3002"
+    allowedLocations:
+    - Home
+    - Work
+    - Shop
+    - Restaurant
+    - Entertainment
+    - Danger
+    - Campus
+    - InternetCafe
+    parameterHints: "approach \u548C riskTolerance \u51B3\u5B9A\u8DDF\u8E2A\u8DDD\u79BB"
+  - action: 14
+    actionId: HELP_ALLY
+    allowDay: 0
+    allowNight: 1
+    requiresTarget: 1
+    targetMustBeKnown: 1
+    targetMustBeAlly: 1
+    targetMustBeRevenge: 0
+    minimumMoney: 0
+    minHoldSeconds: 5
+    maxHoldSeconds: 14
+    description: "\u9760\u8FD1\u771F\u5B9E\u76DF\u53CB\u5E76\u5728\u76DF\u53CB\u53D7\u5A01\u80C1\u65F6\u4ECB\u5165\uFF1B\u6CA1\u6709\u5A01\u80C1\u65F6\u4FDD\u62A4\u6027\u8DDF\u968F\u3002"
+    allowedLocations:
+    - Home
+    - Work
+    - Shop
+    - Restaurant
+    - Entertainment
+    - Danger
+    - Campus
+    - InternetCafe
+    parameterHints: "altruism\u3001\u5173\u7CFB\u548C\u81EA\u8EAB\u4F24\u52BF\u51B3\u5B9A
+      commitment"
+  - action: 13
+    actionId: FLEE
+    allowDay: 0
+    allowNight: 1
+    requiresTarget: 1
+    targetMustBeKnown: 1
+    targetMustBeAlly: 0
+    targetMustBeRevenge: 0
+    minimumMoney: 0
+    minHoldSeconds: 4
+    maxHoldSeconds: 11
+    description: "\u8FDC\u79BB\u4E00\u4E2A\u5DF2\u77E5\u7684\u73B0\u5B9E\u5A01\u80C1\uFF1B\u76EE\u6807\u8868\u793A\u4ECE\u8C01\u8EAB\u8FB9\u64A4\u79BB\uFF0C\u800C\u975E\u653B\u51FB\u76EE\u6807\u3002"
+    allowedLocations:
+    - Home
+    - Work
+    - Shop
+    - Restaurant
+    - Entertainment
+    - Danger
+    - Campus
+    - InternetCafe
+    parameterHints: "urgency \u8D8A\u9AD8\u79FB\u52A8\u8D8A\u5FEB\uFF0CriskTolerance
+      \u8D8A\u4F4E\u64A4\u79BB\u8DDD\u79BB\u8D8A\u8FDC"
+  - action: 26
+    actionId: HEAL_OR_AVOID_COMBAT
+    allowDay: 0
+    allowNight: 1
+    requiresTarget: 0
+    targetMustBeKnown: 0
+    targetMustBeAlly: 0
+    targetMustBeRevenge: 0
+    minimumMoney: 0
+    minHoldSeconds: 8
+    maxHoldSeconds: 19
+    description: "\u907F\u514D\u6218\u6597\u5E76\u53BB\u5B89\u5168\u5730\u70B9\u7B49\u5F85\uFF1B\u591C\u95F4\u4E0D\u51ED\u7A7A\u6CBB\u7597\uFF0C\u53EA\u4FDD\u5B58\u751F\u547D\u7B49\u5F85\u767D\u5929\u6062\u590D\u3002"
+    allowedLocations:
+    - Home
+    - Restaurant
+    parameterHints: "\u91CD\u4F24\u65F6\u4F7F\u7528\u9AD8 commitment \u548C\u9AD8
+      urgency"
+  - action: 27
+    actionId: GO_TO_KNOWN_LOCATION
+    allowDay: 0
+    allowNight: 1
+    requiresTarget: 0
+    targetMustBeKnown: 0
+    targetMustBeAlly: 0
+    targetMustBeRevenge: 0
+    minimumMoney: 0
+    minHoldSeconds: 6
+    maxHoldSeconds: 16
+    description: "\u524D\u5F80\u4E00\u4E2A\u771F\u5B9E\u5730\u70B9\u5BFB\u627E\u7EBF\u7D22\u3001\u4F1A\u5408\u6216\u6539\u53D8\u8DEF\u7EBF\uFF0C\u4E0D\u81EA\u52A8\u653B\u51FB\u3002"
+    allowedLocations:
+    - Home
+    - Work
+    - Shop
+    - Restaurant
+    - Entertainment
+    - Danger
+    - Campus
+    - InternetCafe
+    parameterHints: "\u5FC5\u987B\u7ED9\u51FA availableLocations \u4E2D\u7684 targetLocation"
+  - action: 28
+    actionId: OBSERVE
+    allowDay: 0
+    allowNight: 1
+    requiresTarget: 0
+    targetMustBeKnown: 0
+    targetMustBeAlly: 0
+    targetMustBeRevenge: 0
+    minimumMoney: 0
+    minHoldSeconds: 6
+    maxHoldSeconds: 16
+    description: "\u5728\u9009\u5B9A\u5730\u70B9\u89C2\u5BDF\u5C40\u52BF\uFF0C\u6536\u96C6\u4EB2\u773C\u53EF\u89C1\u7684\u4FE1\u606F\uFF0C\u4E0D\u81EA\u52A8\u4ECB\u5165\u3002"
+    allowedLocations:
+    - Home
+    - Work
+    - Shop
+    - Restaurant
+    - Entertainment
+    - Danger
+    - Campus
+    - InternetCafe
+    parameterHints: "\u8C28\u614E\u89D2\u8272\u5E94\u964D\u4F4E riskTolerance \u5E76\u4FDD\u6301\u8DDD\u79BB"
+  - action: 15
+    actionId: PLACE_MINE
+    allowDay: 0
+    allowNight: 1
+    requiresTarget: 0
+    targetMustBeKnown: 0
+    targetMustBeAlly: 0
+    targetMustBeRevenge: 0
+    minimumMoney: 0
+    minHoldSeconds: 5
+    maxHoldSeconds: 12
+    description: "\u643A\u5E26\u5730\u96F7\u65F6\u524D\u5F80\u5730\u70B9\u5E03\u7F6E\u4E00\u679A\u5730\u96F7\uFF1B\u53D7\u540C\u65F6\u5E03\u7F6E\u6570\u91CF\u9650\u5236\uFF0C\u5E03\u96F7\u672C\u8EAB\u4E0D\u4F1A\u8FFD\u51FB\u76EE\u6807\u3002"
+    allowedLocations:
+    - Home
+    - Work
+    - Shop
+    - Restaurant
+    - Entertainment
+    - Danger
+    - Campus
+    - InternetCafe
+    parameterHints: "\u8C28\u614E\u65F6\u4F18\u5148\u5728\u4F4F\u5B85\u9644\u8FD1\u8BBE\u9632\uFF0C\u8D44\u6E90\u7D27\u5F20\u65F6\u63A7\u5236\u5E03\u7F6E\u9891\u7387"
+  - action: 29
+    actionId: REVENGE
+    allowDay: 0
+    allowNight: 1
+    requiresTarget: 1
+    targetMustBeKnown: 1
+    targetMustBeAlly: 0
+    targetMustBeRevenge: 1
+    minimumMoney: 0
+    minHoldSeconds: 5
+    maxHoldSeconds: 15
+    description: "\u53EA\u8FFD\u51FB\u7CFB\u7EDF\u8BB0\u5F55\u7684\u771F\u5B9E\u590D\u4EC7\u76EE\u6807\uFF1B\u4ECD\u53EF\u56E0\u91CD\u4F24\u6682\u7F13\uFF0C\u4F46\u4E0D\u80FD\u66F4\u6362\u590D\u4EC7\u5BF9\u8C61\u3002"
+    allowedLocations:
+    - Home
+    - Work
+    - Shop
+    - Restaurant
+    - Entertainment
+    - Danger
+    - Campus
+    - InternetCafe
+    parameterHints: "commitment \u53EF\u5F88\u9AD8\uFF0C\u4F46\u4F24\u52BF\u548C\u88C5\u5907\u4ECD\u51B3\u5B9A
+      riskTolerance"

@@ -1,0 +1,85 @@
+# ==============================================================================
+# Unity Generated & Local Cache
+# ==============================================================================
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Asset Store & Addressables Cache
+/[Aa]ssets/AssetStoreTools*
+/[Aa]ssets/AddressableAssetsData/*/*.bin*
+/[Aa]ssets/StreamingAssets/aa.meta
+/[Aa]ssets/StreamingAssets/aa/*
+
+# Visual Studio / Rider / VS Code / IDE files
+.gradle/
+ExportedObj/
+.consulo/
+.vs/
+.vscode/
+.idea/
+.vsconfig
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity3D generated meta & crash files
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+
+# Builds
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+
+# OS Junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==============================================================================
+# Large Replay Trace Data (ignored to keep repo lightweight; offline sim works)
+# ==============================================================================
+*.jsonl
+*.jsonl.meta
+
+# ==============================================================================
+# Security Redline: Never commit API keys, tokens, or local secrets
+# ==============================================================================
+Assets/Game/Resources/CareHomeDemoApi.txt
+Assets/Game/Resources/CareHomeDemoApi.txt.meta
+**/CareHomeDemoApi.txt
+**/CareHomeDemoApi.txt.meta
+.env
+.env.*
+*.pem
+*.pfx
+*.p12
+*.keystore
+
+# ==============================================================================
+# Legacy Local Packaging Artifacts
+# ==============================================================================
+/SOURCE_PACKAGE_MANIFEST.json
+/打开项目说明.txt

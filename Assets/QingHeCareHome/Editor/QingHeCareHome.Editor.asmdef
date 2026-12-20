@@ -1,0 +1,21 @@
+{
+    "name": "QingHeCareHome.Editor",
+    "rootNamespace": "QingHeCareHome.Editor",
+    "references": [
+        "QingHeCareHome.Core",
+        "QingHeCareHome.Bridge",
+        "QingHeCareHome.World",
+        "QingHeCareHome.UI"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

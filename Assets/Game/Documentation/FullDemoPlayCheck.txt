@@ -1,0 +1,165 @@
+FULL DEMO ACTUAL PLAY MODE • 2026-09-27T03:12:56
+PASS: FullDemoManager bootstrapped in existing CityDemo scene.
+PASS: Easy mayor mode removes the previous job bonus before assigning the mayor's office job.
+PASS: Normal mode restores exactly one AI mayor for the campaign.
+PASS: Player + 23 NPC participants + 6 world witnesses exist.
+PASS: Eight weapons load from configurable data asset.
+PASS: Smart-agent data schema version five is active.
+PASS: Twelve jobs, twelve traits and eight personalities load from data.
+PASS: Day and night high-level actions load from one data-driven policy table without duplicate IDs.
+PASS: Policy table exposes thirteen day actions and twelve night actions.
+PASS: All eight personalities provide distinct multidimensional behavior profiles instead of fixed action scripts.
+PASS: All twelve fate traits provide explicit situational decision guidance.
+PASS: Configured campaign contains seven complete days and nights.
+PASS: Crime, alarm and remote-combat values remain configurable.
+PASS: Directed trust and suspicion relationships exist for all twenty-four participants.
+PASS: Learning a name from records does not reveal the person's current or last seen position.
+PASS: Model context does not turn a newly learned name into a fictitious sighting or location.
+PASS: A guarded contact cannot turn an unseen person's live coordinates into a follow plan.
+PASS: Visible group testimony can implicate a known player, while a fully masked appearance cannot.
+PASS: Observed event text respects each observer's name knowledge instead of leaking raw identities.
+PASS: Overview map exists and hides the character layer.
+PASS: Twenty-four A-1 through K-3 identities are unique and the player is A-2.
+PASS: All participants have unique real names independent from internal appearance codes.
+PASS: Player-facing unknown-character labels use visible roles and never expose internal letter codes.
+PASS: The bundled Source Han Sans SC font is importable from Resources.
+PASS: Low-trust dialogue cannot leak a real name or internal identity code even when the provider tries to reveal both.
+PASS: Low-trust plan questions are answered with guarded counterplay instead of direct factual disclosure.
+PASS: Speaking the exact player name deterministically updates NPC memory without relying on the LLM intent classification.
+PASS: An NPC that learned the player's name can recall it on the next turn.
+PASS: At least three appearance groups include all three skin identities.
+PASS: Twenty-three non-functional buildings are assigned as NPC homes.
+PASS: Every participant starts unarmed.
+PASS: Player and all twenty-three participant sprites render from the cropped catalog.
+PASS: Player static facing (0.00, 1.00) follows WASD direction.
+PASS: Player static facing (0.00, -1.00) follows WASD direction.
+PASS: Player static facing (-1.00, 0.00) follows WASD direction.
+PASS: Player static facing (1.00, 0.00) follows WASD direction.
+PASS: All twenty-three NPC agents independently queued a high-level decision request.
+PASS: AgentContext exposes only currently executable action IDs with personality, fate-trait and projected-fate pressure.
+PASS: AgentContext bounds memory and supplies exact time and resource pressure without frame-level noise.
+PASS: AgentContext withholds actions blocked by job, money, full health or inventory capacity before calling DeepSeek.
+PASS: DeepSeek context uses the persistent directed trust and suspicion graph instead of rebuilding opinion from affinity alone.
+PASS: Important memories merge repeated events and preserve high salience instead of filling the history with duplicates.
+PASS: Validated JSON parameters change bounded commitment and urgency while remaining under Unity control.
+PASS: Validated decisions retain strategic goal, confidence and bounded recheck timing for the debug overlay.
+PASS: WASD movement uses configured base speed multiplied by player agility.
+PASS: Existing building collider blocks player movement.
+PASS: Work at the correct job location pays salary, including trait modifiers, and consumes configured time.
+PASS: Player time-consuming actions advance NPC work, social and investigation simulation instead of skipping the world.
+PASS: A long accelerated interval lets nearby, mutually visible NPCs meet without teleporting a hidden target.
+PASS: An NPC approaching the player does not invent a reply or reveal either person's name without player input.
+PASS: Shop purchase updates backpack, money and time.
+PASS: Configured consumable purchase updates backpack, money and time.
+PASS: Bandage consumes itself and heals by its configured amount.
+PASS: Armor purchase equips its configured daily protection.
+PASS: Armor absorbs damage before HP.
+PASS: Painkiller applies the configured temporary movement bonus.
+PASS: A full backpack rejects new weapon and consumable purchases before charging money or time.
+PASS: Boss work pays once and preserves its configured busy time instead of repeating every frame.
+PASS: An injured NPC uses a purchased bandage and synchronizes combat health.
+PASS: A murder witness marks the victim as dead without falsely marking the killer dead.
+PASS: Mutual cooperation masks prevent friendly fire.
+PASS: Service-point bribe performs a paid yes/no identity check.
+PASS: Danger-area information synchronizes the displayed name and relationship graph.
+PASS: A day action is rejected when remaining time is insufficient.
+PASS: Day murder gives no fate reward and applies fate and sanity penalties.
+PASS: Unity rejects an illegal daytime hunt returned by an AI provider.
+PASS: Hidden known targets use remembered areas instead of live coordinates.
+PASS: A stale sighting no longer supplies a current pursuit destination.
+PASS: Dagger lunges and damages the short front semicircle.
+PASS: Machete keeps the requested forward 180-degree hit area.
+PASS: Baton reaches the requested medium-long distance.
+PASS: Hammer damages the front area without lunging.
+PASS: Pistol standard projectile reaches and damages the first unobstructed target.
+PASS: Blowdart uses its faster projectile and damages the first unobstructed target.
+PASS: Shotgun launches five standard bullets.
+PASS: Shotgun spread is -22 to +22 degrees.
+PASS: Save/load restores a placed mine at its location without refunding or consuming stock twice.
+PASS: Mine observes arming protection, consumes inventory and explodes on a target.
+PASS: Civilian begins the eight-second alarm after witnessing a player crime.
+PASS: Completed civilian alarm blocks the following day's salary.
+PASS: Day transitions to 180-second night.
+PASS: Unity rejects an illegal nighttime work action returned by an AI provider.
+PASS: Night hearing records neither the real speaker nor target ID in knowledge or long-term memory.
+PASS: Mutual cooperation masks preserve an ally's exact identity in the player's night knowledge.
+PASS: Invisible mask removes the player from enemy target selection.
+PASS: First attack immediately breaks the invisible mask.
+PASS: Invisible-player sound test places a live listener inside hearing range (distance=1.0, active=True, alive=True).
+PASS: An already selected NPC cannot visually reacquire the invisible player.
+PASS: An invisible player leaves only a nearby sound clue, not a visual identity or location.
+PASS: Normal visual perception resumes after invisibility ends.
+PASS: Killing the mayor, who counts as law enforcement, immediately sets fate to zero.
+PASS: Boss participants can damage each other with real combat.
+PASS: Enemy attack shows preparation 1, 2 and 3 before release.
+PASS: Off-screen Boss combat uses the two-second simplified damage step within actual weapon reach.
+PASS: Off-screen melee combat does not hit a target beyond weapon reach.
+PASS: Off-screen revenge uses the same combat settlement as pursuit.
+PASS: Street corpse looting takes money and a key without prematurely identifying the victim or awarding fate.
+PASS: Inspecting a corpse key identifies its matching home for the map.
+PASS: Daytime home search reveals the resident name and records that the home was searched.
+PASS: A reported body identified later in the mortuary awards the killer's fate without requiring prior mutual acquaintance.
+PASS: Forensic report uses the actual lethal hit's weapon and can be opened at the mortuary.
+PASS: A witnessed matching weapon purchase becomes a qualified case statement after autopsy.
+PASS: Autopsy keeps a broad near-scene sighting as a weaker lead when it falls outside the precise death window.
+PASS: A sighting inside the forensic death window upgrades to a precise scene lead.
+PASS: A reported case is visible in the journal and the player can reach its scene.
+PASS: A discovered scene can be inspected for directional and footwear traces.
+PASS: The player can stand at the shop entrance to inspect its records.
+PASS: The daytime shop ledger can be checked without assuming that a buyer is guilty.
+PASS: Close conversation can record a suspect's shoe pattern for later comparison.
+PASS: Agent case context contains only the observer's recognized purchase lead and published forensic facts.
+PASS: Matching weapon purchases alone cannot clear the conviction threshold.
+PASS: Seeing someone enter the mortuary is not scored as witnessing a murder.
+PASS: An identified direct murder witness supplies a decisive case link.
+PASS: Surveillance from another case with the same victim cannot convict someone here.
+PASS: Surveillance tied to this case remains decisive.
+PASS: A personal near-scene sighting raises suspicion without proving guilt alone.
+PASS: A physically distant same-time sighting rebuts a suspect after forensic timing is known.
+PASS: Interior and street coordinates cannot create a false travel-time alibi.
+PASS: A first night death waits for settlement instead of ending the run.
+PASS: Night settlement enters the next day.
+PASS: Successful alarm penalty carries into the next day.
+PASS: A living participant whose settled fate falls below zero becomes a zombie.
+PASS: A murdered player skips the following day and enters the public verdict flow with last words.
+PASS: A majority vote for the true killer executes the killer and revives the player.
+PASS: Verdict execution records a permanent daytime execution immediately.
+PASS: Save/load restores player and twenty-three participant runtime states.
+PASS: Save/load resumes the live random sequence rather than restarting it from the opening seed.
+PASS: Save/load preserves a permanent verdict execution.
+PASS: Save/load keeps both player and NPC sighting histories for later case reconstruction.
+PASS: Save/load preserves the complete twenty-four-participant relationship graph.
+PASS: Player can enter the starting home interior and camera unclamps from the city.
+PASS: Save/load preserves the home interior state and visible camera position.
+PASS: Home-invasion damage resolves on an inactive resident without starting an invalid visual coroutine.
+PASS: Night save/load keeps a home-staying NPC hidden from the street.
+PASS: Night save/load restores unknown identity sprites instead of exposing real skin.
+PASS: A home-staying inactive NPC cannot observe street events through its stale exterior position.
+PASS: Night witness test positions have unobstructed line of sight to killer and victim.
+PASS: Seeing an attacker without seeing the victim cannot become direct murder testimony.
+PASS: A night attack records an unknown attacker instead of leaking the real player ID.
+PASS: A facing night witness receives the murder event.
+PASS: A night witness does not receive the killer's real entity ID.
+PASS: A night witness does not receive the victim's real entity ID.
+PASS: Witnessing a night murder does not teach the player's name.
+PASS: Law witness blocks fate even when the body is later identified in the mortuary.
+PASS: Peeping trait gains ten percent and joins the victim's revenge-target pool.
+PASS: A nighttime target inside the player's 120-degree sight cone is visible.
+PASS: A nearby target behind the player is outside visual sight and can only produce a hearing shadow.
+PASS: Night knowledge settlement survives a hot-reload style missing combatant cache without blocking the day transition.
+PASS: A killer executed by majority verdict stays dead instead of incorrectly reviving as a revenant.
+PASS: Night victim revives with either the killer or valid peeper as revenge target.
+PASS: A separate corpse evidence marker remains after the victim revives as a revenant.
+PASS: Unavenged revenant expires after its one-day and one-night window.
+PASS: The post-verdict alarm save check begins during daytime.
+PASS: The civilian alarm is active before saving.
+PASS: Save/load preserves an active civilian alarm and its remaining countdown (before=8.00, after=8.00).
+PASS: Save/load keeps a dead world witness dead at its recorded location.
+PASS: The seventh night settles and opens the final campaign result.
+PASS: Existing follow camera remains active.
+PASS: Twenty-three independent NPC decision requests complete through LLM or graceful Local fallback.
+LLM runtime result: success=26, fallback=0, tokens=102397, lastLatencyMs=11984, averageLatencyMs=6012
+PASS: Game over preserves the latest usable save instead of overwriting it with a dead run.
+PASS: Restart reloads a clean title state with a fresh manager instead of exposing the prototype debug scene.
+PASS: No runtime Console errors during full flow.
+Runtime Console errors: 0

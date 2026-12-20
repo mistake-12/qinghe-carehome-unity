@@ -1,0 +1,25 @@
+ONLINE NATURAL PLAY MODE • 2026-09-27T02:45:08.8062868+08:00
+Normal citizen; seven days and nights advance through FullDemoManager.Update, without debug phase skips. Time scale=6 when gameplay is active.
+02:45:08 day=1 phase=Day clock=480 nightLeft=180 living=23 decisions=46 LLM=0/0 tokens=0 cases=0 moved=0 scale=0.0
+02:45:28 day=1 phase=Day clock=586 nightLeft=180 living=23 decisions=110 LLM=33/0 tokens=109374 cases=0 moved=23 scale=6.0
+02:45:48 day=1 phase=Day clock=826 nightLeft=180 living=23 decisions=196 LLM=75/0 tokens=280766 cases=0 moved=23 scale=6.0
+02:46:08 day=1 phase=Day clock=1066 nightLeft=180 living=23 decisions=431 LLM=114/0 tokens=471342 cases=0 moved=23 scale=6.0
+02:46:20 day=1 phase=Night clock=1200 nightLeft=180 living=23 decisions=643 LLM=134/0 tokens=572563 cases=0 moved=23 scale=0.0
+02:46:28 day=1 phase=Night clock=1200 nightLeft=180 living=23 decisions=643 LLM=152/0 tokens=667328 cases=0 moved=23 scale=0.0
+02:46:48 day=1 phase=Night clock=1200 nightLeft=86 living=23 decisions=785 LLM=186/0 tokens=857156 cases=0 moved=23 scale=6.0
+02:47:03 day=2 phase=Day clock=480 nightLeft=0 living=23 decisions=916 LLM=214/0 tokens=1006953 cases=0 moved=23 scale=0.0
+02:47:08 day=2 phase=Day clock=480 nightLeft=0 living=23 decisions=916 LLM=225/0 tokens=1069993 cases=0 moved=23 scale=0.0
+02:47:28 day=2 phase=Day clock=629 nightLeft=0 living=22 decisions=1281 LLM=262/0 tokens=1285286 cases=1 moved=23 scale=6.0
+02:47:48 day=2 phase=Day clock=660 nightLeft=0 living=22 decisions=1301 LLM=280/0 tokens=1396561 cases=1 moved=23 scale=6.0
+02:48:08 day=2 phase=Day clock=660 nightLeft=0 living=22 decisions=1301 LLM=280/0 tokens=1396561 cases=1 moved=23 scale=6.0
+02:48:28 day=2 phase=Day clock=660 nightLeft=0 living=22 decisions=1301 LLM=280/0 tokens=1396561 cases=1 moved=23 scale=6.0
+02:48:48 day=2 phase=Day clock=704 nightLeft=0 living=22 decisions=1335 LLM=284/0 tokens=1420278 cases=1 moved=23 scale=6.0
+02:49:08 day=2 phase=Day clock=834 nightLeft=0 living=22 decisions=1734 LLM=308/0 tokens=1567775 cases=1 moved=23 scale=6.0
+02:49:28 day=2 phase=Day clock=985 nightLeft=0 living=22 decisions=2209 LLM=341/0 tokens=1783321 cases=1 moved=23 scale=6.0
+02:49:48 day=2 phase=Day clock=1045 nightLeft=0 living=22 decisions=2562 LLM=353/0 tokens=1863440 cases=1 moved=23 scale=6.0
+02:50:08 day=2 phase=Day clock=1196 nightLeft=0 living=20 decisions=3051 LLM=384/0 tokens=2079478 cases=3 moved=23 scale=6.0
+02:50:12 day=2 phase=Night clock=1200 nightLeft=180 living=18 decisions=3087 LLM=387/0 tokens=2100642 cases=3 moved=23 scale=0.0
+02:50:29 day=2 phase=Night clock=1200 nightLeft=180 living=18 decisions=3087 LLM=405/0 tokens=2228148 cases=3 moved=23 scale=0.0
+02:50:49 day=2 phase=Night clock=1200 nightLeft=180 living=18 decisions=3087 LLM=405/0 tokens=2228148 cases=3 moved=23 scale=0.0
+FAIL: Play Mode exited before the natural run finished.
+Runtime Console errors: 0

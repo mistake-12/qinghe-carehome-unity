@@ -1,0 +1,13 @@
+CITY DEMO — EDITOR VALIDATION
+2026-09-21T18:57:37
+Connected cells: 30653
+InternetCafe: reachable
+Campus: reachable
+Danger: reachable
+Entertainment: reachable
+Restaurant: reachable
+Shop: reachable
+Work: reachable
+Home: reachable
+Three arenas, three bent main roads and five cross/back lanes; collision flood fill uses 0.32 radius.
+Nominal east-west path is ~114 units / 2.2 speed. Actual play-mode test is recorded separately.

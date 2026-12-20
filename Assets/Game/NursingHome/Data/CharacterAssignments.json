@@ -1,0 +1,433 @@
+{
+    "slots": [
+        {
+            "id": "E01",
+            "role": "Resident",
+            "roomId": "R01",
+            "bedId": "R01-B1",
+            "characterIndex": 0,
+            "skinIndex": 0,
+            "level": 0,
+            "position": {
+                "x": -43.5,
+                "y": 29.0
+            }
+        },
+        {
+            "id": "E02",
+            "role": "Resident",
+            "roomId": "R02",
+            "bedId": "R02-B1",
+            "characterIndex": 0,
+            "skinIndex": 1,
+            "level": 0,
+            "position": {
+                "x": -29.5,
+                "y": 29.0
+            }
+        },
+        {
+            "id": "E03",
+            "role": "Resident",
+            "roomId": "R02",
+            "bedId": "R02-B2",
+            "characterIndex": 0,
+            "skinIndex": 2,
+            "level": 0,
+            "position": {
+                "x": -24.5,
+                "y": 29.0
+            }
+        },
+        {
+            "id": "E04",
+            "role": "Resident",
+            "roomId": "R04",
+            "bedId": "R04-B1",
+            "characterIndex": 1,
+            "skinIndex": 0,
+            "level": 0,
+            "position": {
+                "x": 10.5,
+                "y": 29.0
+            }
+        },
+        {
+            "id": "E05",
+            "role": "Resident",
+            "roomId": "R05",
+            "bedId": "R05-B1",
+            "characterIndex": 1,
+            "skinIndex": 1,
+            "level": 0,
+            "position": {
+                "x": 24.5,
+                "y": 29.0
+            }
+        },
+        {
+            "id": "E06",
+            "role": "Resident",
+            "roomId": "R06",
+            "bedId": "R06-B1",
+            "characterIndex": 1,
+            "skinIndex": 2,
+            "level": 0,
+            "position": {
+                "x": 38.5,
+                "y": 29.0
+            }
+        },
+        {
+            "id": "E07",
+            "role": "Resident",
+            "roomId": "R06",
+            "bedId": "R06-B2",
+            "characterIndex": 2,
+            "skinIndex": 0,
+            "level": 0,
+            "position": {
+                "x": 43.5,
+                "y": 29.0
+            }
+        },
+        {
+            "id": "E08",
+            "role": "Resident",
+            "roomId": "R07",
+            "bedId": "R07-B1",
+            "characterIndex": 2,
+            "skinIndex": 1,
+            "level": 0,
+            "position": {
+                "x": -43.5,
+                "y": 15.0
+            }
+        },
+        {
+            "id": "E09",
+            "role": "Resident",
+            "roomId": "R08",
+            "bedId": "R08-B1",
+            "characterIndex": 2,
+            "skinIndex": 2,
+            "level": 0,
+            "position": {
+                "x": -29.5,
+                "y": 15.0
+            }
+        },
+        {
+            "id": "E10",
+            "role": "Resident",
+            "roomId": "R09",
+            "bedId": "R09-B1",
+            "characterIndex": 3,
+            "skinIndex": 0,
+            "level": 0,
+            "position": {
+                "x": -15.5,
+                "y": 15.0
+            }
+        },
+        {
+            "id": "E11",
+            "role": "Resident",
+            "roomId": "R09",
+            "bedId": "R09-B2",
+            "characterIndex": 3,
+            "skinIndex": 1,
+            "level": 0,
+            "position": {
+                "x": -10.5,
+                "y": 15.0
+            }
+        },
+        {
+            "id": "E12",
+            "role": "Resident",
+            "roomId": "R11",
+            "bedId": "R11-B1",
+            "characterIndex": 3,
+            "skinIndex": 2,
+            "level": 0,
+            "position": {
+                "x": 24.5,
+                "y": 15.0
+            }
+        },
+        {
+            "id": "E13",
+            "role": "Resident",
+            "roomId": "R12",
+            "bedId": "R12-B1",
+            "characterIndex": 5,
+            "skinIndex": 0,
+            "level": 0,
+            "position": {
+                "x": 38.5,
+                "y": 15.0
+            }
+        },
+        {
+            "id": "E14",
+            "role": "Resident",
+            "roomId": "R13",
+            "bedId": "R13-B1",
+            "characterIndex": 5,
+            "skinIndex": 1,
+            "level": 0,
+            "position": {
+                "x": -43.5,
+                "y": -16.0
+            }
+        },
+        {
+            "id": "E15",
+            "role": "Resident",
+            "roomId": "R13",
+            "bedId": "R13-B2",
+            "characterIndex": 5,
+            "skinIndex": 2,
+            "level": 0,
+            "position": {
+                "x": -38.5,
+                "y": -16.0
+            }
+        },
+        {
+            "id": "E16",
+            "role": "Resident",
+            "roomId": "R14",
+            "bedId": "R14-B1",
+            "characterIndex": 7,
+            "skinIndex": 0,
+            "level": 0,
+            "position": {
+                "x": -29.5,
+                "y": -16.0
+            }
+        },
+        {
+            "id": "E17",
+            "role": "Resident",
+            "roomId": "R16",
+            "bedId": "R16-B1",
+            "characterIndex": 7,
+            "skinIndex": 1,
+            "level": 0,
+            "position": {
+                "x": 10.5,
+                "y": -16.0
+            }
+        },
+        {
+            "id": "E18",
+            "role": "Resident",
+            "roomId": "R18",
+            "bedId": "R18-B1",
+            "characterIndex": 7,
+            "skinIndex": 2,
+            "level": 0,
+            "position": {
+                "x": 38.5,
+                "y": -16.0
+            }
+        },
+        {
+            "id": "E19",
+            "role": "Resident",
+            "roomId": "R18",
+            "bedId": "R18-B2",
+            "characterIndex": 8,
+            "skinIndex": 0,
+            "level": 0,
+            "position": {
+                "x": 43.5,
+                "y": -16.0
+            }
+        },
+        {
+            "id": "E20",
+            "role": "Resident",
+            "roomId": "R19",
+            "bedId": "R19-B1",
+            "characterIndex": 8,
+            "skinIndex": 1,
+            "level": 0,
+            "position": {
+                "x": -43.5,
+                "y": -30.0
+            }
+        },
+        {
+            "id": "E21",
+            "role": "Resident",
+            "roomId": "R21",
+            "bedId": "R21-B1",
+            "characterIndex": 8,
+            "skinIndex": 2,
+            "level": 0,
+            "position": {
+                "x": -15.5,
+                "y": -30.0
+            }
+        },
+        {
+            "id": "E22",
+            "role": "Resident",
+            "roomId": "R22",
+            "bedId": "R22-B1",
+            "characterIndex": 9,
+            "skinIndex": 0,
+            "level": 0,
+            "position": {
+                "x": 10.5,
+                "y": -30.0
+            }
+        },
+        {
+            "id": "E23",
+            "role": "Resident",
+            "roomId": "R22",
+            "bedId": "R22-B2",
+            "characterIndex": 9,
+            "skinIndex": 1,
+            "level": 0,
+            "position": {
+                "x": 15.5,
+                "y": -30.0
+            }
+        },
+        {
+            "id": "E24",
+            "role": "Resident",
+            "roomId": "R23",
+            "bedId": "R23-B1",
+            "characterIndex": 9,
+            "skinIndex": 2,
+            "level": 0,
+            "position": {
+                "x": 24.5,
+                "y": -30.0
+            }
+        },
+        {
+            "id": "C01",
+            "role": "RecruitableCaregiver",
+            "roomId": "G01",
+            "bedId": "",
+            "characterIndex": 4,
+            "skinIndex": 0,
+            "level": 1,
+            "position": {
+                "x": -3.0999999046325685,
+                "y": -26.799999237060548
+            }
+        },
+        {
+            "id": "C02",
+            "role": "RecruitableCaregiver",
+            "roomId": "G01",
+            "bedId": "",
+            "characterIndex": 4,
+            "skinIndex": 1,
+            "level": 2,
+            "position": {
+                "x": 0.0,
+                "y": -26.799999237060548
+            }
+        },
+        {
+            "id": "C03",
+            "role": "RecruitableCaregiver",
+            "roomId": "G01",
+            "bedId": "",
+            "characterIndex": 4,
+            "skinIndex": 2,
+            "level": 3,
+            "position": {
+                "x": 3.0999999046325685,
+                "y": -26.799999237060548
+            }
+        },
+        {
+            "id": "C04",
+            "role": "RecruitableCaregiver",
+            "roomId": "G01",
+            "bedId": "",
+            "characterIndex": 6,
+            "skinIndex": 0,
+            "level": 4,
+            "position": {
+                "x": -3.0999999046325685,
+                "y": -28.899999618530275
+            }
+        },
+        {
+            "id": "C05",
+            "role": "RecruitableCaregiver",
+            "roomId": "G01",
+            "bedId": "",
+            "characterIndex": 6,
+            "skinIndex": 1,
+            "level": 5,
+            "position": {
+                "x": 0.0,
+                "y": -28.899999618530275
+            }
+        },
+        {
+            "id": "C06",
+            "role": "RecruitableCaregiver",
+            "roomId": "G01",
+            "bedId": "",
+            "characterIndex": 6,
+            "skinIndex": 2,
+            "level": 1,
+            "position": {
+                "x": 3.0999999046325685,
+                "y": -28.899999618530275
+            }
+        },
+        {
+            "id": "C07",
+            "role": "RecruitableCaregiver",
+            "roomId": "G01",
+            "bedId": "",
+            "characterIndex": 10,
+            "skinIndex": 0,
+            "level": 2,
+            "position": {
+                "x": -3.0999999046325685,
+                "y": -31.0
+            }
+        },
+        {
+            "id": "C08",
+            "role": "RecruitableCaregiver",
+            "roomId": "G01",
+            "bedId": "",
+            "characterIndex": 10,
+            "skinIndex": 1,
+            "level": 3,
+            "position": {
+                "x": 0.0,
+                "y": -31.0
+            }
+        },
+        {
+            "id": "C09",
+            "role": "RecruitableCaregiver",
+            "roomId": "G01",
+            "bedId": "",
+            "characterIndex": 10,
+            "skinIndex": 2,
+            "level": 4,
+            "position": {
+                "x": 3.0999999046325685,
+                "y": -31.0
+            }
+        }
+    ]
+}
